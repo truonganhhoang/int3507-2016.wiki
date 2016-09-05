@@ -1,0 +1,5 @@
+Một số điểm chú ý:
+
+- Tạo các issues để thông tin công việc từng nhóm/người đang làm, dùng nó để thảo luận các nội dung chính, và đóng issue khi hoàn thành công việc đó.
+- Khi các nhóm tạo issue, thì gắn label của nhóm đó vào issue.
+- Trước khi commit/push, nên pull/merge để tránh bị conflict.
