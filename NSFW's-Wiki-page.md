@@ -1,0 +1,49 @@
+# Football chatbot - Nhóm NSFW
+### Mô tả
+>Football Chatbot trả lời các thông tin về bóng đá ví dụ như tra cứu tỷ số, lịch thi đấu, bảng xếp hạng, dự đoán tỷ số,....  
+Chatbot sử dụng [Microsoft Bot Framework](https://dev.botframework.com/).  
+Chatbot có thể được tích hợp vào các channel như Skype, Slack, Facebook Messenger, Kik, Group Me, ....  
+
+### Bot Framework Overview
+>Microsoft Bot Framework là một cung cấp toàn diện để xây dựng và triển khai bots chất lượng cao cho người dùng của bạn để tận hưởng những trải nghiệm hội thoại yêu thích của họ. Các nhà phát triển khi viết bots đều phải đối mặt với cùng các vấn đề: bots yêu cầu cơ bản I/O; chúng phải có kỹ năng ngôn ngữ và đối thoại; chúng phải hiệu quả, nhanh nhạy và khéo léo; và chúng phải kết nối với người sử dụng - lý tưởng trong bất kỳ cuộc hội thoại và ngôn ngữ người dùng chọn. Bot Framework cung cấp những gì bạn cần để xấy dựng, kết nối, quản lý và công bố bot thông minh: tương tác tự nhiên bất cứ khi nào người dùng đang nói chuyện - từ văn bản/sms đến Skype, Slack, Facebook Messenger, Kik, Office 365 mail và các dịch vụ phổ biến khác.
+
+![Bot Framework Diagram](http://docs.botframework.com/en-us/images/faq-overview/botframework_overview_july.png)
+
+### Bot Builder SDK
+>Bot Builder SDK là một SDK mã nguồn mở được lưu trữ trên [Github](https://github.com/Microsoft/BotBuilder) cung cấp mọi thứ bạn cần để xây dựng những đoạn thoại tuyệt vời với Nodejs, .Net, hoặc các API về bot khác.
+
+![Bot Builder SDK](https://docs.botframework.com/en-us/images/faq-overview/bot_builder_sdk_july.png)
+
+### Bot Framework Developer Portal
+>Bot Framework Developer Portal cho phép bạn kết nối bot của bạn trực tiếp từ text/sms tới Skype, Slack, Facebook Messenger, Kik, Office 365 mail và các dịch vụ khác. Chỉ cần đăng ký bot của bạn, cấu hình các kênh mong muốn cà công bố chúng trong mục Bot Directory. Tất cả bot đã đăng ký với Bot Framework được tự động cấu hình làm việc với Skype và Web.
+
+![Bot Framework Developer Portal](https://docs.botframework.com/en-us/images/faq-overview/developer_portal_july.png)
+
+### Cài đặt Bot Application Templates (.NET)
+1. Cài đặt phần mềm
+ * Visual Studio 2015 (bản mới nhất) - có thể download bản community miễn phí tại [đây](www.visualstudio.com)
+ * Quan trọng: cập nhật tất cả VS extension đến bản mới nhất Tools->Extensions and Updates->Updates
+2. Download và cài đặt Bot Application template
+ * Download file template tại [đây](http://aka.ms/bf-bc-vstemplate).
+ * Lưu file zip vừa download vào đường dẫn  
+ "%USERPROFILE%\Documents\Visual Studio 2015\Templates\ProjectTemplates\Visual C#\"
+3. Mở Visual Studio
+4. Tạo 1 project C# mới sử dụng Bot Application template
+ ![](https://docs.botframework.com/en-us/images/connector/connector-getstarted-create-project.png)
+ 
+5. Templates có chức năng của Echo Bot: nhận text từ người dùng và trả về độ dài của đoạn text
+ ### Emulator
+ Sử dụng Bot Framework Emulator để test Bot của bạn  
+ Download và cài đặt tài [đây](https://aka.ms/bf-bc-emulator)  
+ Sau khi cài đặt, khởi động Bot của bạn trong Visual Studio sử dụng trình duyệt làm Application host.( như trong hình sử dụng Microsoft Edge)
+  
+  ![](https://docs.botframework.com/en-us/images/connector/connector-getstarted-start-bot-locally.png)
+
+  Đây là  file Default.htm trên MS Edge
+  ![](https://docs.botframework.com/en-us/images/connector/connector-getstarted-bot-running-localhost.png)
+
+  Khởi động Bot Framework Emulator lên
+  ![](https://docs.botframework.com/en-us/images/connector/connector-getstarted-test-conversation-emulator.png)
+
+**Tìm hiểu kỹ hơn về Bot Framework tại [đây](http://docs.botframework.com/).**  
+**Xem slide online tại [đây](https://sway.com/6ApyolUYm4tv76HA).**
