@@ -19,6 +19,11 @@ Chatbot có thể được tích hợp vào các channel như Skype, Slack, Face
 
 ![Bot Framework Developer Portal](https://docs.botframework.com/en-us/images/faq-overview/developer_portal_july.png)
 
+### Bot Directory
+>Bot Directory là danh mục công khai các bot đã đăng ký thông qua Developer Portal. Người dùng có thể khám phá, tìm kiếm và thêm bot vào hội thoại từ Bot Directory. Hiện tại có khoảng hơn 35 bot trên Bot Directory.
+
+![Bot Directory](https://docs.botframework.com/en-us/images/faq-overview/bot_directory_july.png)
+
 ### Cài đặt Bot Application Templates (.NET)
 1. Cài đặt phần mềm
  * Visual Studio 2015 (bản mới nhất) - có thể download bản community miễn phí tại [đây](www.visualstudio.com)
