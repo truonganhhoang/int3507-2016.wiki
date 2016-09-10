@@ -48,7 +48,7 @@ AngularJS tương tự như Ajax, nó sử dụng cơ chế data binding, hoạt
 * Nếu người sử dụng ứng dụng của vô hiệu hóa JavaScript thì sẽ chỉ nhìn thấy trang cơ bản.
 
 ### 1.4 Dowload và cài đặt
-Trước khi cài đặt AngularJS máy tính bạn cần phải cài đặt Node.js và npm.
+Trước khi cài đặt AngularJS máy tính bạn cần phải cài đặt [Node.js](https://nodejs.org/en/download/) và npm.
 
 * Để download bạn lên trang chủ AngularJS bấm vào nút màu xanh để download file angulajs.min.js phiên bản mới nhất về (đây chính là bộ thư viện của AngularJS) và include vào phần header:
 
@@ -261,3 +261,9 @@ Trên đây là tổng quan về AngularJS 2.0.
 Để tìm hiểu kỹ hơn về Angular 2 xem tại [đây](https://angular.io/docs/ts/latest/quickstart.html).
 
 Xem slide online về AngularJS 2.0 tại [đây](https://sway.com/6733Bx9Pu2NgeSFT?play).
+
+***
+Tài liệu tham khảo:
+
+https://angular.io/docs/ts/latest/quickstart.html
+***
