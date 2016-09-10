@@ -258,6 +258,7 @@ Ví dụ với chương trình đầu tiên in ra dòng chữ "Helllo! Welcome t
 `</html>`
 
 Trên đây là tổng quan về AngularJS 2.0.
+
 Để tìm hiểu kỹ hơn về Angular 2 xem tại [đây](https://angular.io/docs/ts/latest/quickstart.html).
 
 Xem slide online về AngularJS 2.0 tại [đây](https://sway.com/6733Bx9Pu2NgeSFT?play).
