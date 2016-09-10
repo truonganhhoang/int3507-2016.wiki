@@ -7,7 +7,7 @@
 Mở đầu về AngularJS 2.0, ở phần này nhóm mình sẽ nói qua các khái niệm về Angular JS, các thành phần trong Angular JS, phân tích ưu và nhược điểm của nó.
 ## 1. Giới thiệu về AngularJS
 ### 1.1. AngularJs là gì ?
-AnglarJS là một Framework của Javascripts.Đây là một mã nguồn mở, 1 framwork cho các ứng dụng web. Được phát triển từ năm 2009, hiện tại được duy trì bởi google và đã ra mắt phiên bản 2.0.
+AnglarJS là một Framework của Javascripts.Đây là một mã nguồn mở, 1 framework cho các ứng dụng web. Được phát triển từ năm 2009, hiện tại được duy trì bởi Google và đã ra mắt phiên bản 2.0.
  
 ![](https://viblo.asia/uploads/images/ae335feaa22a947570f8d5bac3063dec9d3628b3/c19441269ac000c2bcf728ffd115cdc323509e1f.png)
 
