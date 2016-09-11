@@ -28,10 +28,13 @@ Ngoài ra, chức năng Customer Matching giúp tăng người sử dụng thôn
 ![Structured Templates](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12679454_1026083487461743_881543663_n.png)
 * User Controls: người dùng cũng hoàn toàn có thể kiểm soát cuộc hội thoại, chấp nhận hoặc từ chối tiếp tục nhận các tin nhắn, lời mời quảng cáo, tiếp thị.
 ![User Controls](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12057143_198218393902993_755928037_n.png)
+
 ##II. Cách tạo 1 chat bot
+
 ###1. Tạo 1 Facebook App và Page
 Bạn có thể tạo mới 1 Facebook App bằng cách vào Facebook Developer, tạo mới 1 Page hoặc sử dụng App và Page đã phát triển từ trước.
 ![Facebook app and Page](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12995587_195576307494663_824949235_n.png)
+
 ###2. Cài đặt Webhook
 Tại mục Webhook, chọn Setup Webhooks
 ![Webhook](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/13331609_660771177408445_306127577_n.png)
