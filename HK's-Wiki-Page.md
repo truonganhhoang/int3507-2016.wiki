@@ -261,7 +261,7 @@ Trên đây là tổng quan về AngularJS 2.0.
 
 Để tìm hiểu kỹ hơn về Angular 2 xem tại [đây](https://angular.io/docs/ts/latest/).
 
-Xem slide online về AngularJS 2.0 tại [đây](https://sway.com/6733Bx9Pu2NgeSFT?play).
+Xem slide online về AngularJS 2.0 tại [đây](https://sway.com/hyG0CyoYlHuw8Dr8).
 
 ***
 Tài liệu tham khảo:
