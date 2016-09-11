@@ -23,12 +23,11 @@ Facebook cũng đã phát triển Web Plugins để nhúng vào các trang web, 
 Ngoài ra, chức năng Customer Matching giúp tăng người sử dụng thông qua việc tìm kiếm người dùng thông qua số điện thoại(thông tin khách hàng) nếu người dùng đó cũng sử dụng facebook. Khi đó một yêu cầu tương tác sẽ được gửi tới người dùng, nếu được chấp thuận cuộc hội thoại sẽ bắt đầu!
 ###Nội dung cuộc hội thoại
 * Welcome Screen: khi người dùng bắt đầu tương tác, một lời chào được cài đặt từ trước sẽ hiển thị cho người dùng
-![Welcom Screen](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12995546_473451206187753_917419200_n.png)
-<img src="https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12995546_473451206187753_917419200_n.png" width="360">
+<img src="https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12995546_473451206187753_917419200_n.png" width="360" align="center">
 * Structured Templates: như đã nói ở trên, khi tương tác với người dùng, bot của Facebook Messenger không chỉ đơn thuần trả lời cho bạn bằng những đoạn văn bản thô nhàm chán. Nó có thể gửi đến bạn những mẫu thông tin có hình ảnh sinh động, lại có cả link để mở ra xem hoặc nhấn các nút để bot tiếp tục gửi thêm thông tin cụ thể hơn.
 ![Structured Templates](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12679454_1026083487461743_881543663_n.png)
 * User Controls: người dùng cũng hoàn toàn có thể kiểm soát cuộc hội thoại, chấp nhận hoặc từ chối tiếp tục nhận các tin nhắn, lời mời quảng cáo, tiếp thị.
-![User Controls](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12057143_198218393902993_755928037_n.png)
+<img src="https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12057143_198218393902993_755928037_n.png" width="720" align="center">
 
 ##II. Cách tạo 1 chat bot
 
