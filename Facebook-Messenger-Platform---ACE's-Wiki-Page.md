@@ -129,7 +129,7 @@ Chatting bằng bot không phải là mới với các doanh nghiệp, thậm ch
 
 Facebook Messenger Platform là một nền tảng rất có tiềm năng. Tuy khó có thể thay đổi hoàn toàn cách tương tác giữa người mua và người bán, nhưng ít nhất, Messenger Platform sẽ giúp người dùng tiết kiệm được thời gian, doanh nghiệp thì có thêm được sự hài lòng từ người dùng, Facebook thì có thêm thứ để giữ người dùng lại với mình và theo thời gian Facebook có thể học hỏi được thói quen, sở thích của bạn để bán quảng cáo hiệu quả hơn. Messenger Platform vẫn đang trong giai đoạn beta, vẫn còn một con đường rất dài ở phía trước để xem thử kết quả của con bot này sẽ ra sao.
 
-Nguồn tài liệu tham khảo và sử dụng:
+**Nguồn tài liệu tham khảo và sử dụng:**
 
 [Messenger Platform](https://developers.facebook.com/docs/messenger-platform/)
 
