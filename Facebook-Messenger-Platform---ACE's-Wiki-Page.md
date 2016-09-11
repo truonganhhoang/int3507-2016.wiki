@@ -41,6 +41,7 @@ Tại mục Webhook, chọn Setup Webhooks
 Điền link dẫn đến bot của bạn cũng như Verify Token(Dùng để xác minh webhook), chọn messages ở phần Subscription Fields, các quyền còn lại có thể chọn sau khi tìm hiểu thêm. Ấn Verify and Save để lưu, facebook sẽ gửi đến link chat bot của bạn 1 Get request để xác minh.
 ![Subcription Feilds](https://scontent-hkg3-1.xx.fbcdn.net/t39.2178-6/12057143_211110782612505_894181129_n.png)
 Ở phần code chat bot, thêm đoạn code sau để xác minh webhook
+
 `if (!empty($_REQUEST['hub_mode']) && $_REQUEST['hub_mode'] == 'subscribe' && $_REQUEST['hub_verify_token'] == (Verify Token điền ở trên)) {
     // Webhook setup request
     echo $_REQUEST['hub_challenge'];
@@ -127,3 +128,9 @@ Chatting bằng bot không phải là mới với các doanh nghiệp, thậm ch
 > Chatbot mở ra một kênh tiếp cận mới cho các doanh nghiệp, đây có thể là một sự kiện trọng đại không kém push notification của các app platforms. Qua kênh này, doanh nghiệp có thể phục vụ nhều khách hàng hơn với phương thức tương tác ngày càng tiếp kiệm và thân thiện. Và đây là điều cần có nếu bạn muốn có cái nhìn sâu sắc hơn về doanh nghiệp của mình, từ đó cung cấp trải nghiệm khách hàng tuyệt vời hơn.
 
 Facebook Messenger Platform là một nền tảng rất có tiềm năng. Tuy khó có thể thay đổi hoàn toàn cách tương tác giữa người mua và người bán, nhưng ít nhất, Messenger Platform sẽ giúp người dùng tiết kiệm được thời gian, doanh nghiệp thì có thêm được sự hài lòng từ người dùng, Facebook thì có thêm thứ để giữ người dùng lại với mình và theo thời gian Facebook có thể học hỏi được thói quen, sở thích của bạn để bán quảng cáo hiệu quả hơn. Messenger Platform vẫn đang trong giai đoạn beta, vẫn còn một con đường rất dài ở phía trước để xem thử kết quả của con bot này sẽ ra sao.
+
+Nguồn tài liệu tham khảo và sử dụng:
+
+[https://developers.facebook.com/docs/messenger-platform/](Messenger Platform)
+[http://techtalk.vn/facebook-chinh-thuc-ra-mat-messenger-platform-chatbot-api-cho-developer.html](TechTalk - Facebook chính thức ra mắt Messenger Platform chatbot API cho developer)
+[https://tinhte.vn/threads/dung-thu-messenger-chat-bot-va-chia-se-ve-tiem-nang-cua-viec-reply-tu-dong.2571305/](TinhTe - Dùng thử Messenger chat bot và chia sẻ về tiềm năng của việc reply tự động)
