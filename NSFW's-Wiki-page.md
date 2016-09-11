@@ -24,6 +24,21 @@ Chatbot có thể được tích hợp vào các channel như Skype, Slack, Face
 
 ![Bot Directory](https://docs.botframework.com/en-us/images/faq-overview/bot_directory_july.png)
 
+### Why should i write a bot?
+> Conversational User Interface(CUI) -Giao diện người dùng bằng hội thoại đã xuất hiện.  
+CUI hiện nay cho phép làm mọi thứ từ gọi taxi, thanh toán hóa đơn tiền điện hay gửi tiền cho một người bạn. Cortana, Siri, Google Now đã chứng minh giá trị cho hàng triệu người mỗi ngày, đặc biệt là trên các thiết bị di động, nơi CUI có thể tốt hơn GUI hoặc bổ sung cho nó.  
+Bot đang nhanh chóng trở thành một phần không thể tách rời của trải nghiệm kỹ thuật số của mỗi người. Chúng tồn tại như một cách để người dùng tương tác với một dịch vụ hay ứng dụng như là một trang web hay một trải nghiệm di động.
+
+### Who are the target users for the Bot Framework? How will they benefit?
+> Bot Framework là mục tiêu của những người phát triển muốn tạo ra một dịch vụ với giao diện bot tuyệt vời.  
+Là một người tham gia vào Bot Framework, bạn có thể tận dụng:
+- Tự động cấu hình trên Skype và web.
+- Có thể nhúng bot vào một trang web.
+- Bình thường hóa thẻ tự động để bot của bạn đáp ứng qua các kênh khác nhau.
+- Direct Line API có thể sử dụng để kết nối bot của bạn với ứng dụng của bạn.
+- Công cụ gỡ lỗi Bot Framework Emulator (online/offline).
+- Dịch vụ mở rộng mạnh mẽ để làm cho bot của bạn thông minh hơn thông qua Cognitive Services ví dụ như LUIS cho sự hiểu biết ngôn ngữ, Translation để dịch tự động cho 30 ngôn ngữ, FormFlow tạo ra dòng suy tư cho bot.
+
 ### Cài đặt Bot Application Templates (.NET)
 1. Cài đặt phần mềm
  * Visual Studio 2015 (bản mới nhất) - có thể download bản community miễn phí tại [đây](www.visualstudio.com)
