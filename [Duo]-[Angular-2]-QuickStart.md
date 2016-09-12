@@ -1,16 +1,33 @@
-QuickStart này mô tả cách xây dựng và chạy ứng dụng Angular 2 đơn giản bằng TypeScript.
+Hướng dẫn QuickStart này mô tả cách xây dựng và chạy ứng dụng Angular 2 đơn giản bằng TypeScript, đồng thời thiết lập môi trường phát triển được sử dụng trong các đoạn code ví dụ trong các hướng dẫn khác sau này.
+
 Xem bài viết gốc tại [đây](https://angular.io/docs/ts/latest/quickstart.html).
 
-# Tổng quan
+## Tổng quan
 Ứng dụng QuickStart có cấu trúc của ứng dụng Angular thực tế và hiển thị thông báo đơn giản:
 
 ![My First Angular 2 App](https://angular.io/resources/images/devguide/quickstart/my-first-app.png)
 
-# Xây dựng ứng dụng
+**Thử ngay**. Đây là link của [ví dụ thực tế](https://angular.io/resources/live-examples/quickstart/ts/plnkr.html).
+
+Bạn cũng có thể [clone ứng dụng QuickStart](https://github.com/angular/quickstart/blob/master/README.md) từ GitHub.
+
+### Xây dựng ứng dụng!
+- Cài đặt ban đầu: Cài đặt Node.js và npm.
+- Bước 1: Tạo và config project.
+- Bước 2: Tạo app.
+- Bước 3: Tạo component và thêm vào app.
+- Bước 4: Chạy app.
+- Bước 5: Xác định trang web host app.
+- Bước 6: Chạy app.
+
 ## Cài đặt ban đầu
-Cài đặt Node.js và npm. Ví dụ dưới đây cần node **v5.x.x** hoặc cao hơn, và npm **3.x.x** hoặc cao hơn. Để kiểm tra version, chạy `node -v` và `npm -v` trên terminal.
+Cài đặt Node.js và npm. Ví dụ dưới đây cần node **v5.x.x** hoặc cao hơn, và npm **3.x.x** hoặc cao hơn. Để kiểm tra version, chạy dòng lệnh `node -v` và `npm -v` trên terminal.
+
 ## Bước 1: Tạo và config project
-### Tạo folder `angular2-quickstart` cho project.
+### Tạo folder cho project.
+    mkdir angular2-quickstart
+    cd angular2-quickstart
+
 ### Tạo file config
 Project Angular cần các file config sau:
 - package.json
