@@ -29,7 +29,7 @@ Cài đặt Node.js và npm. Ví dụ dưới đây cần node **v5.x.x** hoặc
     cd angular2-quickstart
 
 ### Tạo file config
-Project Angular cần các file config sau:
+Project Angular thông thường cần các file config sau:
 - package.json
 `{
   "name": "angular2-quickstart",
@@ -131,45 +131,88 @@ Project Angular cần các file config sau:
   });
 })(this);
 `
+
+Tạo các file này trong folder gốc của project.
+
+Tìm hiểu thêm về file config tại [Npm Package Configuration](https://angular.io/docs/ts/latest/guide/npm-packages.html) và [TypeScript Configuration](https://angular.io/docs/ts/latest/guide/typescript-configuration.html#tsconfig)
+
 ### Cài đặt các package
-Sử dụng npm từ command line:
-`npm install`
+Sử dụng npm từ command line, cài đặt các package được liệt kê trong `package.json`:
 
-## Bước 2: Tạo ứng dụng
-Tạo folder `app`.
-Tạo file `app/app.module.ts`:
-`import { NgModule }      from '@angular/core';
-import { BrowserModule } from '@angular/platform-browser';
+    npm install
 
-@NgModule({
-  imports:      [ BrowserModule ]
-})
-export class AppModule { }
-`
+Thông báo lỗi - màu đỏ - có thể xuất hiện trong khi cài đặt, và bạn có thể thấy thông báo `npm WARN` nữa. Miễn là không có thông báo `npm ERR!` ở cuối, bạn được cho là đã cài đặt thành công.
 
-## Bước 3: Tạo component
-Tạo file component `app/app.component.ts` sau:
-`import { Component } from '@angular/core';
-@Component({
-  selector: 'my-app',
-  template: '<h1>My First Angular 2 App</h1>'
-})
-export class AppComponent { }
-`
+Nếu không có folder `typings` tại thư mục gốc sau khi chạy `npm install`, bạn cần cài với dòng lệnh sau:
 
-Sửa file `app/app.module.ts` để import `AppComponent` và thêm vào trường declarations và bootstrap trong `NgModule`:
-`import { NgModule }      from '@angular/core';
-import { BrowserModule } from '@angular/platform-browser';
-import { AppComponent }   from './app.component';
-@NgModule({
-  imports:      [ BrowserModule ],
-  declarations: [ AppComponent ],
-  bootstrap:    [ AppComponent ]
-})
-export class AppModule { }
-`
+    npm run typings install
 
-## Bước 4: Chạy ứng dụng
+Giờ bạn đã sẵn sàng để code!
+
+## Bước 2: Tạo app
+Bạn tạo app Angular từ các khối chức năng liên hệ gần nhau với [NgModules](https://angular.io/docs/ts/latest/guide/ngmodule.html). Angular bản thân tự chia thành các Angular Module. Điều này giúp cho giữ kích thước payload nhỏ vì chỉ cần import các phần của Angular mà app cần.
+
+Mỗi app Angular cần có ít nhất một module: _root module_, ở đây là `AppModule`.
+
+**Tạo folder app** trong folder gốc:
+
+    mkdir app
+
+
+Tạo file `app/app.module.ts` với nội dung sau:
+
+    import { NgModule }      from '@angular/core';
+    import { BrowserModule } from '@angular/platform-browser';
+    
+    @NgModule({
+        imports:      [ BrowserModule ]
+    })
+    export class AppModule { }
+
+Đây là đầu vào của app.
+
+Vì app QuickStart là một web app chạy trên trên browser, root module cần import `BrowserModule` từ `@angular/platform-browser` trong mảng `imports`.
+
+Đây là lượng code nhỏ nhất cần cho một app siêu nhỏ chạy trên browser.
+
+App QuickStart không làm gì khác nữa, nên bạn không cần các module khác. Trong thực tế, bạn sẽ cần import `FormModule` cũng như `RouteModule` hay `HttpModule`. Chúng được giới thiệu trong [Tour of Heroes Tutorial](https://angular.io/docs/ts/latest/tutorial/).
+
+## Bước 3: Tạo component và thêm vào app
+Mọi app Angular cần ít nhất một component: _root component_, ở đây là `AppComponent`.
+
+Component là những khối cơ bản tạo nên app Angular. Một component điều khiển một phần màn hình - một _view_ - thông qua các template liên kết.
+
+**Tạo file component** `app/app.component.ts` với nội dung sau:
+
+    import { Component } from '@angular/core';
+
+    @Component({
+        selector: 'my-app',
+        template: '<h1>My First Angular 2 App</h1>'
+    })
+    export class AppComponent { }
+
+App QuickStart có cấu trúc cần thiết với bất kỳ các component Angular nào khác:
+- **import**
+- **@Component decorator**
+- **Component class**
+
+Bạn _export_ class `AppComponent` để bạn có thể _import_ nó vào app bạn vừa tạo.
+
+Sửa file `app/app.module.ts` để import `AppComponent` và thêm vào trường declarations và bootstrap trong `NgModule` decorator:
+
+    import { NgModule }      from '@angular/core';
+    import { BrowserModule } from '@angular/platform-browser';
+    import { AppComponent }   from './app.component';
+    @NgModule({
+        imports:      [ BrowserModule ],
+        declarations: [ AppComponent ],
+        bootstrap:    [ AppComponent ]
+    })
+
+    export class AppModule { }
+
+## Bước 4: Chạy app
 Tạo file `app/main.ts` sau:
 `import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { AppModule } from './app.module';
