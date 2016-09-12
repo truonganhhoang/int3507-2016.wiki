@@ -1,5 +1,8 @@
- 
+
+![](http://www.tech-recipes.com/wp-content/uploads/2014/01/construct-2-feature-618x350.png) 
+
 #1.	Tìm hiểu về phần mềm làm game Construct2
+
 ##1.1	Construct2 là gì?
 
 *	Construct 2 (viết tắt C2) là một game engine của công ty Scirra
@@ -7,7 +10,6 @@
 *	Construct 2 là phần mềm làm game trên nền tảng HTML5, được thiết kế đặc biệt
 dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà không cần mã hóa.
 *	C2 có thể xuất ra:
-     
     •	HTML5 website
     •	Chrome Web Store
     •	PhoneGap
@@ -15,8 +17,8 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
     •	iOS
     •	Desktop
     •	Facebook
-##1.2	Các tính năng nổi bật
 
+##1.2	Các tính năng nổi bật
 *	Quick & Easy: nhanh và dễ
 *	Powerful Event System: hệ thống sự kiện mạnh, hỗ trợ nhiều
 *	Flexible Bahaviors: hành vi linh hoạt
@@ -26,7 +28,6 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
 *	Easy Extensibility : dễ dàng phát triển và mở rộng
 
 ##1.3	Ưu điểm
-
 *	Là một trong số ít những HTML5 Game Engine mạnh mẽ nhất có mặt hiện nay trên thế giới
 *	Việc làm game rất nhanh chóng và dễ dàng
 *	Giao diện trực quan
@@ -42,13 +43,13 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
 *	Đội nguz Scirra chỉ có 2 người, trong đó chỉ 1 người là phát triển engine.
 *	Trình duyệt Web chưa hỗ trợ HTML5 một cách tốt nhất, nên những dự án to thường gây tình trạng lag
 
-#1.5	Các trình duyệt tốt để chơi game làm bằng C2
+#1.5	      Các trình duyệt tốt để chơi game làm bằng C2
 *	Google Chrome (nhanh nhất)
 *	Mozzila Firefox (Firefox xử lý rác khá chậm, nên không mượt như Chorme)
 *	IE 9 (Window 7 trở lên)
 *	Opera
 
-##1.6 Dowload cài đặt
+##1.6    Dowload cài đặt
 *     Linkdown https://www.scirra.com/construct2/releases/r233
 *     Giao diện cài đặt thành công
  
