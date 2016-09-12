@@ -1,7 +1,7 @@
 #Giới thiệu về Messenger Platform của Facebook
 
 ##I. Giới thiệu chung
-![F8](http://static.techtalk.vn/wp-content/uploads/2016/04/FacebookVideoTNW-796x410-696x358.jpg)
+![F8](http://static.techtalk.vn/wp-content/uploads/2016/04/FacebookVideoTNW-796x410.jpg)
 Tại sự kiện F8 của Facebook diễn ra vào ngày 12/04/2016, Mark Zuckerber đã giới thiệu và cho ra mắt chính thức chatbot API trên Messenger, với tên gọi Messenger Platform.
 
 Messenger Platform cung cấp cho người phát triển, doanh nghiệp hay các công ty, cửa hàng, người kinh doanh lớn, vừa và nhỏ
