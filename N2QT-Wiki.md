@@ -43,7 +43,7 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
 *	Đội nguz Scirra chỉ có 2 người, trong đó chỉ 1 người là phát triển engine.
 *	Trình duyệt Web chưa hỗ trợ HTML5 một cách tốt nhất, nên những dự án to thường gây tình trạng lag
 
-#1.5	      Các trình duyệt tốt để chơi game làm bằng C2
+##1.5	      Các trình duyệt tốt để chơi game làm bằng C2
 *	Google Chrome (nhanh nhất)
 *	Mozzila Firefox (Firefox xử lý rác khá chậm, nên không mượt như Chorme)
 *	IE 9 (Window 7 trở lên)
@@ -52,6 +52,7 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
 ##1.6    Dowload cài đặt
 *     Linkdown https://www.scirra.com/construct2/releases/r233
 *     Giao diện cài đặt thành công
- 
+ ![](https://static2.scirra.net/images/fresh/c2/gallery/fullsize/jpg/start-page-01.jpg) 
+
 #2.	Các tài liệu tham khảo về Construct2
-*Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
+*    Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
