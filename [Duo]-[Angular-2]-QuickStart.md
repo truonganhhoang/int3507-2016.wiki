@@ -2,6 +2,8 @@ Hướng dẫn QuickStart này mô tả cách xây dựng và chạy ứng dụn
 
 Xem bài viết gốc tại [đây](https://angular.io/docs/ts/latest/quickstart.html).
 
+Xem slide của nhóm tại [đây](https://drive.google.com/drive/u/0/folders/0B4-b8_Zs1dR-SFV0Uk9BZmkxYzg).
+
 ## Tổng quan
 Ứng dụng QuickStart có cấu trúc của ứng dụng Angular thực tế và hiển thị thông báo đơn giản:
 
