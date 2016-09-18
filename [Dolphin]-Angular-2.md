@@ -49,7 +49,7 @@ Mặc dù angular có nhiều lợi thế ưu điểm nhưng nó cũng có mặt
 
 Không an toàn: Được phát triển từ javascript nên nó không an toàn, phía máy chủ phải thường xuyên xác nhận quyền để hệ thống chạy trơn tru.
 Phụ thuộc: Nếu người dùng vô hiệu hóa javascript thì coi như đi tong con long bong.
-## 7. Các Components chính trong AngularJS[sửa | sửa mã nguồn]
+## 7. Các Components chính trong AngularJS
 Angular JS được chia làm ba thành phần chính sau đây:
 
 ng-app: định nghĩa này chỉ thị một kết nối ứng dụng Angular JS tới HTML
