@@ -166,3 +166,5 @@ Một số ứng dụng của Angluar2 component cho các loại câu hỏi tr�
 
 ·       Phát triển website ngân hàng đề thi trắc nghiệm lấy bằng lái xe máy,ôtô:  A1,A2,B1,B2,C1 cũng những đề thi trắc nghiệm an toàn giao thông đường bộ,đường biển,đường hàng không .
 
+
+# Slide online của nhóm tại [đây](https://sway.com/mlJJz860JoOlOFDJ)
