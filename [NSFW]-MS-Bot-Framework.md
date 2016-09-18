@@ -10,7 +10,7 @@ Chatbot có thể được tích hợp vào các channel như Skype, Slack, Face
 ![Bot Framework Diagram](http://docs.botframework.com/en-us/images/faq-overview/botframework_overview_july.png)
 
 ### Bot Builder SDK
->Bot Builder SDK là một SDK mã nguồn mở được lưu trữ trên [Github](https://github.com/Microsoft/BotBuilder) cung cấp mọi thứ bạn cần để xây dựng những đoạn hội thoại tuyệt vời với Nodejs, .Net, hoặc các API về bot khác.
+>Bot Builder SDK là một SDK mã nguồn mở được lưu trữ trên [Github](https://github.com/Microsoft/BotBuilder) cung cấp mọi thứ bạn cần để xây dựng những đoạn hội thoại tuyệt vời với Nodejs, .Net và REST API.
 
 ![Bot Builder SDK](https://docs.botframework.com/en-us/images/faq-overview/bot_builder_sdk_july.png)
 
