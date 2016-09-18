@@ -1,3 +1,5 @@
+
+![](https://www.devbattles.com/images/upload/sand/2015-08/1438677279.jpg)
 # Tổng quan về AngularJS
 
 ## 1. Angular JS là gì ?
