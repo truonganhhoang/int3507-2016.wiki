@@ -17,11 +17,10 @@ Angular 2 là một  framework được dùng để xây dựng  client applicat
 Bản beta của Angular 2 được đưa ra vào  tháng 3 năm 2014. Và chỉ cách đây vài ngày, ngày 15 tháng 9 năm 2016 bản chính thức đã được tung ra [\[2\]](https://github.com/angular/angular).
 
 ##Tại sao sử dụng Angular 2?
-* Angular 2 đơn giản và ít khái niệm hơn nên  hơn Angular 1 nên sẽ dễ học hơn.
 * Bạn có thể cập nhật một lượng lớn dữ liệu với lượng bộ nhớ tối thiểu.
 * Angular 2 giúp tăng tốc độ tải ban đầu.
 
-##Đặc điểm nổi bật
+##Đặc điểm
 * Angular 2 nhanh hơn, dễ sử dụng hơn so với Angular 1
 * Nó không chỉ hỗ trợ các phiên bản hiện tại của trình duyệt mà còn cả các phiên bản trước đó (bao gồm cả IE9+ và Android 4.1+)
 * Angular 2 hỗ trợ mạnh mẽ cho việc xây dựng các ứng dụng mobile.
