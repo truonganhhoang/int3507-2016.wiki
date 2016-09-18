@@ -1,6 +1,6 @@
 
 ![](https://www.devbattles.com/images/upload/sand/2015-08/1438677279.jpg)
-# Tổng quan về AngularJS
+#  A.Tổng quan về AngularJS
 
 ## 1. Angular JS là gì ?
 Angular là một bộ Javascript Framework rất mạnh và thường được sử dụng để xây dựng project Single Page Application (SPA). Nó hoạt động dựa trên các thuộc tính mở rộng HTML (các atributes theo quy tắc của Angular). Đây là một Framework mã nguồn mở hoàn toàn miễn phí và được hàng ngàn các lập trình viên trên thế giới ưa chuộng và sử dụng. Framework này được thế hệ Web 2.0 phát triển khá mạnh ở nước ngoài, tuy nhiên ở Việt Nam thì vẫn chưa thông dụng lắm.
@@ -60,7 +60,7 @@ ng-bind: chỉ thị này dùng đưa dữ liệu vào HTML tags
 .....
 
 
-# Có gì mới trong AngularJS 2 ?
+# B.Có gì mới trong AngularJS 2 ?
 
 Nếu bạn đã trực tiếp làm các dự án trên AngularJS 1.0 thì chắc chắn bạn đã thấy rất nhiều kiến trúc, tư tưởng và các kỹ thuật được áp dụng, công việc phát triển ứng dụng trở nên nhẹ nhàng và dễ dàng hơn bao giờ hết! 
 
@@ -72,7 +72,7 @@ Vậy, AngularJS 2.0 đã làm được gì? Có gì mới trong phiên bản n�
 
 Tư tưởng của Angular 2 đó là: 1 nền tảng cho cả Mobile và Desktop !
 
-# Một số tính năng mới trong AngularJS 2.0
+# C.Một số tính năng mới trong AngularJS 2.0
 
 ## 1. Tập trung vào Mobile
 Đây là một hướng phát triển khá là táo bạo của AngularJS Team khi họ hướng đến bài toán thiết kế cho ứng dụng di động, giải quyết các vấn đề về thời gian tải, hiệu năng và các thách thức lớn trên nền tảng di dộng trước khi quay lại với Desktop và biến nó trở thành một bài toán đơn giản.
@@ -124,7 +124,7 @@ Ngoài ra bạn còn có thể vào 2 trang này để tìm hiểu về AngularJ
 [Link 1](http://www.angular2.com/)
 [Link 2](https://angular.io/)
 
-# Tổng quan về đề tài của nhóm:
+# D.Tổng quan về đề tài của nhóm:
 
 Thông qua nghiên cứu về AngularJS 2 nhóm sẽ làm Component cho các loại câu hỏi trắc nghiệm để có thể demo những gì mình tự tìm hiểu được về AngularJS 2
 
@@ -133,10 +133,10 @@ Có trên:
 [Link 1](http://demo.edustore.com.vn/)
 [Link 2](http://www.ucan.vn/)
 
-# Cách cài đặt Angular2 và Hello world ban đầu
+# E.Cách cài đặt Angular2 và Hello world ban đầu
 Link hướng dẫn cài đặt và hello world ban đầu tại [đây](https://drive.google.com/file/d/0B4NElxA7qC4STENSc2d4ZmxDR1E/view)
 
-# Ứng dụng Angluar2 component cho các loại câu hỏi trắc nghiệm
+# F.Ứng dụng Angluar2 component cho các loại câu hỏi trắc nghiệm
 AngularJS  2 là một framework nguồn mở được phát triển từ năm 2009 bởi Misko Hevery and Adam Abrons có khá nhiều ưu điểm như :
 
 + code sạch ( dễ đọc hiểu , quản lý ), code khá ngắn gọn chú trọng tới phần thiết kế fontend
