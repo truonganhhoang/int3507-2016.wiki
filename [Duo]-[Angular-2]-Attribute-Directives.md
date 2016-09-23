@@ -33,6 +33,42 @@ Chúng ta sẽ tự tạo attribute directive để đặt background color khi 
 > Hơn nữa, chúng ta không chỉ cài background color; mà ta sẽ _thay đổi_ màu dựa trên tác động của người dùng, mouse hover.
 
 ### Tạo attribute directive đơn giản
+Một attribute directive tối thiểu cần một controller class với `@Directive`, xác định selector gắn với directive. Controller class cài đặt hành vi mong muốn cho directive.
+
+#### Bản nháp
+Tạo một folder cho project (`attribute-directives`) và theo các bước trong [QuickStart](https://github.com/truonganhhoang/int3507-2016/wiki/%5BDuo%5D-%5BAngular-2%5D-QuickStart).
+
+> Hoặc, bắt đầu bằng cách [download QuickStart](https://github.com/angular/quickstart/blob/master/README.md).
+
+Tạo file `highlight.directive.ts` trong folder `app` với đoạn code sau:
+
+    import { Directive, ElementRef, Input, Renderer } from '@angular/core';
+
+    @Directive({ selector: '[myHighlight]' })
+    export class HighlightDirective {
+        constructor(el: ElementRef, renderer: Renderer) {
+            renderer.setElementStyle(el.nativeElement, 'backgroundColor', 'yellow');
+        }
+    }
+
+Chúng ta bắt đầu bằng việc import từ Angular `core`. Ta cần `Directive` cho `@Directive` decorator, `ElementRef` để [inject](https://angular.io/docs/ts/latest/guide/dependency-injection.html) tới constructor truy cập tới DOM element, `Renderer` để thay đổi style cho DOM element. Ta chưa cần `Input` ngay nhưng ta sẽ cần nó ở phần sau.
+
+Sau đó ta khai báo directive metadata theo một object như một tham số cho hàm `@Directive` decorator.
+
+`@Directive` cần CSS selector để xác định HTML trong template gắn với directive. [CSS selector cho một attribute](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors) là tên của attribute trong ngoặc vuông. Selector cho directive của ta là `[myHighlight]`. Angular sẽ tìm các element trong template có attribute là `myHighlight`.
+
+> **Sao không gọi là "highlight"?**
+
+> _highlight_ là cái tên nghe thuận hơn so với _myHighlight_ và nó cũng sẽ hoạt động nếu ta đặt tên như thế.
+
+> Tuy nhiên, chúng tôi khuyến cáo chọn tên cho selector với một tiền tố (prefix) để đảm bảo nó không bị xung đột với các HTML attribute khác. Điều này cũng giúp tránh rủi ro xung đột với tên directive từ bên thứ ba.
+
+> Ta **không** đặt prefix cho `highlight` với `**ng**`. Nó dành riêng cho Angular
+
+> Ta cần prefix của riêng mình, thường ngắn gọn, nên tạm thời đặt là `my`.
+
+Sau `@Directive` metadata là controller class, bao gồm logic cho directive. Ta export `HighlightDirective` để cho phép truy cập từ các component khác.
+
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
