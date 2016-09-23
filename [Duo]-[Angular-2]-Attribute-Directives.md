@@ -78,9 +78,19 @@ Chũng ta sẽ đưa template vào file `app.component.html` như sau:
 
     <h1>My First Attribute Directive</h1>
     <p myHighlight>Highlight me!</p>
-    We'll put the template in its own app.component.htmlfile that looks like this:
 
-end
+Trong lúc này, file AppComponent sẽ như sau:
+
+    import { Component } from '@angular/core';
+      @Component({
+      selector: 'my-app',
+      templateUrl: 'app/app.component.html'
+    })
+    
+    export class AppComponent { }
+
+
+A separate template file is clearly overkill for a 2-line template. Hang in there; we're going to expand it later. Meanwhile, we'll revise the AppComponent to reference this template.
 
 
 ### Phản hồi với tác động từ người dùng
