@@ -69,6 +69,10 @@ Sau đó ta khai báo directive metadata theo một object như một tham số 
 
 Sau `@Directive` metadata là controller class, bao gồm logic cho directive. Ta export `HighlightDirective` để cho phép truy cập từ các component khác.
 
+Angular tạo ra một biến từ directive controller class đối với mỗi phần tử phù hợp, đưa Angular ElementRef và Renderer vào trong hàm khởi tạo(constructor). ElementRef là service mà cho chúng ta có thể truy cập trực tiếp vào phần tử DOM thông qua các biến nativeElement và với Renderer thì chúng ta có thể thiết kế style cho từng các phần tử. 
+
+Angular creates a new instance of the directive's controller class for each matching element, injecting an Angular ElementRef and Renderer into the constructor. ElementRef is a service that grants us direct access to the DOM element through its nativeElement property and with Renderer we can set the element style.
+
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
