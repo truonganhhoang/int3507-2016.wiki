@@ -74,8 +74,16 @@ Angular tạo ra một biến từ directive controller class đối với mỗi
 # Sử Dụng Attribute Directive
 File AppComponent có thể sử dụng để test `HighlightDirective`. Ta đưa ra một template mà sử dụng bên directive như 1 thuộc tính đối với phần tử paragraph (p). Trong angular, thẻ <p> sẽ được dùng như một thuộc tính host.
 
+Chũng ta sẽ đưa template vào file `app.component.html` như sau:
+    <h1>My First Attribute Directive</h1>
+    <p myHighlight>Highlight me!</p>
+    We'll put the template in its own app.component.htmlfile that looks like this:
+
+
+
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
+
 
 Tham khảo bài viết gốc tại [đây](https://angular.io/docs/ts/latest/guide/attribute-directives.html#!#respond-to-user).
