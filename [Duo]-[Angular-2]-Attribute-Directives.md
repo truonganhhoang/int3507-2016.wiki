@@ -89,7 +89,23 @@ Trong lúc này, file AppComponent sẽ như sau:
     
     export class AppComponent { }
 
-Ta thêm import để có thể bắt được 'Highlight' directive, sau đó thêm class đó vào phần declarations NgModule metadata để Angular có thể nhận biết được directive và gọi myHighlight ở trong template đó ra
+Ta thêm import vào file `app.module.ts` để có thể bắt được 'Highlight' directive, sau đó thêm class đó vào phần declarations NgModule metadata để Angular có thể nhận biết được directive và gọi myHighlight ở trong template đó ra:
+
+    import { NgModule } from '@angular/core';
+    import { BrowserModule } from '@angular/platform-browser';
+    import { AppComponent } from './app.component';
+    import { HighlightDirective } from './highlight.directive';
+    @NgModule({
+      imports: [ BrowserModule ],
+      declarations: [
+        AppComponent,
+        HighlightDirective
+      ],
+      bootstrap: [ AppComponent ]
+    })
+    export class AppModule { }
+ 
+
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
