@@ -89,10 +89,7 @@ Trong lúc này, file AppComponent sẽ như sau:
     
     export class AppComponent { }
 
-
-A separate template file is clearly overkill for a 2-line template. Hang in there; we're going to expand it later. Meanwhile, we'll revise the AppComponent to reference this template.
-
-
+Ta thêm import để có thể bắt được 'Highlight' directive, sau đó thêm class đó vào phần declarations NgModule metadata để Angular có thể nhận biết được directive và gọi myHighlight ở trong template đó ra
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
