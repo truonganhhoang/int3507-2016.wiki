@@ -107,9 +107,9 @@ Ta thêm import vào file `app.module.ts` để có thể bắt được 'Highli
  
 Sau đó, ta chạy chương trình và thấy được directive `highlights` trong paragraph. 
 
-![Màn hình](http://c8.staticflickr.com/6/5700/29812598431_403a4e1c4c.jpg)
+![Màn hình](https://angular.io/resources/images/devguide/attribute-directives/first-highlight.png)
 
-Angular tìm thấy thuộc tính `myHighlight` ở trong thẻ `<p>`. Angular đã tảo một biến của `HighlightDirective` class, lấy tham chiếu đến phần tử mà ta đã đặt thẻ `<p>` background là màu vàng và đưa nó vào hàm khởi tạo(constructor).
+Angular tìm thấy thuộc tính `myHighlight` ở trong thẻ `<p>`. Angular đã tảo một biến của `HighlightDirective` class, lấy tham chiếu đến phần tử mà ta đã đặt thẻ `<p>` background là màu vàng và đưa nó![HighLight hover](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-anim.gif) vào hàm khởi tạo(constructor).
 
 ### Phản hồi với tác động từ người dùng
 
@@ -128,6 +128,52 @@ Ta sẽ cài đặt biến `@HostListener` gọi methods khi event đó xảy ra
     @HostListener('mouseleave') onMouseLeave() {
     /* . . . */
     }
+
+> @HostListener decorator sẽgọi đến phần tử DOM của thuộc tính directive, trường hợp này là thẻ `<p>`.
+
+> Ta có thể bắt được sự kiện bằng cách truy cập trực tiếp vào phần tử host DOM, nhưng có ít nhất 3 vấn đề với cách tiếp cận đó:
+> - Ta phải viết hàm bắt sự kiện chính xác.
+> - Ta phải tách sự kiện đó khi mà directive bị hủy để tránh tràn bộ nhớ.
+> - Gọi DOM API trực tiếp, là điều mà cần phải tránh.
+
+Ta sẽ viết hành động để bắt 2 sự kiện đối với mouse:
+ 
+    @HostListener('mouseenter') onMouseEnter() {
+      this.highlight('yellow');
+    }
+
+    @HostListener('mouseleave') onMouseLeave() {
+      this.highlight(null);
+    }
+
+    private highlight(color: string) {
+      this.renderer.setElementStyle(this.el.nativeElement, 'backgroundColor', color);
+    }
+
+Lưu ý rằng một helper method sẽ thiết lập màu thông qua một số biến private local. Ta sẽ khai báo những biến `ElementRef.nativeElement` thông qua hàm khởi tạo:
+
+    constructor(private el: ElementRef, private renderer: Renderer) { }
+
+Đây là những directive đã được bổ sung trong file `highlight.directive.ts`:
+
+    import { Directive, ElementRef, HostListener, Input, Renderer } from '@angular/core';
+    @Directive({
+      selector: '[myHighlight]'
+    })
+    export class HighlightDirective {
+      constructor(private el: ElementRef, private renderer: Renderer) { }
+      @HostListener('mouseenter') onMouseEnter() {
+        this.highlight('yellow');
+      }
+      @HostListener('mouseleave') onMouseLeave() {
+        this.highlight(null);
+      }
+      private highlight(color: string) {
+        this.renderer.setElementStyle(this.el.nativeElement, 'backgroundColor', color);
+      }
+    }    
+
+![HightLight hover](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-anim.gif)
 
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
