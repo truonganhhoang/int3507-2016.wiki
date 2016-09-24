@@ -71,7 +71,7 @@ Sau `@Directive` metadata là controller class, bao gồm logic cho directive. T
 
 Angular tạo ra một biến từ directive controller class đối với mỗi phần tử phù hợp, đưa Angular ElementRef và Renderer vào trong hàm khởi tạo(constructor). ElementRef là service mà cho chúng ta có thể truy cập trực tiếp vào phần tử DOM thông qua các biến nativeElement và với Renderer thì chúng ta có thể thiết kế style cho từng các phần tử. 
 
-# Sử Dụng Attribute Directive
+### Sử Dụng Attribute Directive
 File AppComponent có thể sử dụng để test `HighlightDirective`. Ta đưa ra một template mà sử dụng bên directive như 1 thuộc tính đối với phần tử paragraph (p). Trong angular, thẻ <p> sẽ được dùng như một thuộc tính host.
 
 Chũng ta sẽ đưa template vào file `app.component.html` như sau:
@@ -105,12 +105,25 @@ Ta thêm import vào file `app.module.ts` để có thể bắt được 'Highli
     })
     export class AppModule { }
  
-Sau đó, ta chạy chương trình và thấy được directive ``highlights` trong paragraph. 
+Sau đó, ta chạy chương trình và thấy được directive `highlights` trong paragraph. 
 
 ![Màn hình](http://c8.staticflickr.com/6/5700/29812598431_403a4e1c4c.jpg)
 
-Angular tìm thấy thuộc tính `myHighlight` ở trong thẻ `<p>`. Angular đã tảo một biến của `HighlightDirective` class, tìm kiếm những phần tử bên trong hàm khởi tạo  
+Angular tìm thấy thuộc tính `myHighlight` ở trong thẻ `<p>`. Angular đã tảo một biến của `HighlightDirective` class, lấy tham chiếu đến phần tử mà ta đã đặt thẻ `<p>` background là màu vàng và đưa nó vào hàm khởi tạo(constructor).
 
+### Phản hồi với tác động từ người dùng
+
+Ta chưa hài lòng về việc đơn giản chỉ đặt màu cho phần tử. Directive còn có thể đặt màu đối với tác động của người dùng. Cụ thể hơn là việc ta muốn đổi màu khi mà người dùng hovers phần tử đó.
+
+Để làm điều này, ta cần:
+ - xác định khi nào người dùng hovers trong hoặc ngoài phần tử.
+ - trả lại những hành động tương ứng bằng việc cài đặt và xóa đi màu sách color đó.
+
+We'll need to
+
+detect when the user hovers into and out of the element,
+respond to those actions by setting and clearing the highlight color, respectively.
+We apply the @HostListener decorator to methods which are called when an event is raised.
 
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
