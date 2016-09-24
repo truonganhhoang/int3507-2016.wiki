@@ -118,7 +118,14 @@ Ta chưa hài lòng về việc đơn giản chỉ đặt màu cho phần tử. 
 Để làm điều này, ta cần:
  - xác định khi nào người dùng hovers trong hoặc ngoài phần tử.
  - trả lại những hành động tương ứng bằng việc cài đặt và xóa đi màu sách color đó.
-
+Ta sẽ cài đặt biến `@HostListener` gọi methods khi event đó xảy ra
+    @HostListener('mouseenter') onMouseEnter() {
+    /* . . . */
+    }
+    
+    @HostListener('mouseleave') onMouseLeave() {
+    /* . . . */
+    }
 We'll need to
 
 detect when the user hovers into and out of the element,
