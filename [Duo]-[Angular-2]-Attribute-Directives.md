@@ -105,6 +105,12 @@ Ta thêm import vào file `app.module.ts` để có thể bắt được 'Highli
     })
     export class AppModule { }
  
+Sau đó, ta chạy chương trình và thấy được directive ``highlights` trong paragraph. 
+
+![Màn hình](http://c8.staticflickr.com/6/5700/29812598431_403a4e1c4c.jpg)
+
+Angular tìm thấy thuộc tính `myHighlight` ở trong the <p>. Angular đã tảoa một biến của `HighlightDirective` class, tìm kiếm những phần tử bên trong hàm khởi tạo  
+
 
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
