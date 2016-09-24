@@ -174,9 +174,45 @@ Lưu ý rằng một helper method sẽ thiết lập màu thông qua một số
     }    
 
 Ta chạy app và đảm bảo rằng hình nền sẽ hiện ra khi mà chũng ta di chuột qua thẻ chữ và sẽ biến mất khi ta di chuyển chuột ra.
+
 ![HightLight hover](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-anim.gif)
 
-### Configure the directive with binding
+### Thiết lập directive với binding
+Hiện tại thì highlight color là hard-coded trong directive nên không linh hoạt. Ta nên thiết lập màu ở bên ngoài directive cùng với binding như sau:
+
+    <p [myHighlight]="color">Highlight me!</p>
+
+Ta sẽ mở rộng directive class với 1 tính chất bindable input `highlightColor` và dùng nó khi ta highlight đoạn text.
+
+Đây là phần chỉnh sửa cuối cùng của class:
+
+    export class HighlightDirective {
+      private _defaultColor = 'red';
+
+      constructor(private el: ElementRef, private renderer: Renderer) { }
+
+      @Input('myHighlight') highlightColor: string;
+
+      @HostListener('mouseenter') onMouseEnter() {
+        this.highlight(this.highlightColor || this._defaultColor);
+      }
+      @HostListener('mouseleave') onMouseLeave() {
+        this.highlight(null);
+      }
+
+      private highlight(color: string) {
+        this.renderer.setElementStyle(this.el.nativeElement, 'backgroundColor', color);
+      }
+    }
+
+Tính chất mới của `highlightColor` sẽ được gọi qua input bởi luồng dữ liệu từ biêủ hiện của binding vào directive. Lưu ý 
+tính chất sẽ được dùng bằng @Input() decorator.
+
+    @Input('myHighlight') highlightColor: string;
+
+@Input sẽ thêm metadata vào class để có thể làm cho tính chất của `highlightColor` có thể dùng bới tính chất binding trong  `myHighlight` alias. Ta phải thêm biến input metadata không thì Angular sẽ từ chối binding. 
+
+
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
