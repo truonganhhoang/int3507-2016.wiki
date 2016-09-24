@@ -109,7 +109,7 @@ Sau đó, ta chạy chương trình và thấy được directive `highlights` t
 
 ![Màn hình](https://angular.io/resources/images/devguide/attribute-directives/first-highlight.png)
 
-Angular tìm thấy thuộc tính `myHighlight` ở trong thẻ `<p>`. Angular đã tảo một biến của `HighlightDirective` class, lấy tham chiếu đến phần tử mà ta đã đặt thẻ `<p>` background là màu vàng và đưa nó![HighLight hover](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-anim.gif) vào hàm khởi tạo(constructor).
+Angular tìm thấy thuộc tính `myHighlight` ở trong thẻ `<p>`. Angular đã tảo một biến của `HighlightDirective` class, lấy tham chiếu đến phần tử mà ta đã đặt thẻ `<p>` background là màu vàng và đưa nó vào hàm khởi tạo(constructor).
 
 ### Phản hồi với tác động từ người dùng
 
@@ -173,8 +173,10 @@ Lưu ý rằng một helper method sẽ thiết lập màu thông qua một số
       }
     }    
 
+Ta chạy app và đảm bảo rằng hình nền sẽ hiện ra khi mà chũng ta di chuột qua thẻ chữ và sẽ biến mất khi ta di chuyển chuột ra.
 ![HightLight hover](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-anim.gif)
 
+### Configure the directive with binding
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
