@@ -46,6 +46,12 @@ Mỗi Event Sheet có một danh sách các sự kiện, trong đó chứa thôn
 
 ![](https://static2.scirra.net/images/fresh/c2/gallery/fullsize/jpg/eventsheet-select-01.jpg)
 
+### Hành động nhân vật (Behavior)
+
+Hành động nhân vật trong game được thiết kế bởi Construct 2 hoạt động như một chức năng có sẵn. Tức là người dùng sẽ chọn các chuyển động được phần mềm đưa ra theo 8 hướng di chuyển, theo hướng rẽ của ô tô, theo nền tảng hoặc các tiêu chí khác. Ví dụ như khi thêm hành động nhân vật dựa trên nền tảng (Platform Behavior), nhân vật có thể chạy, nhảy trên vật thể được đánh dấu là "rắn". Người dùng cũng có thể thay đổi tốc độ, gia tốc, độ mạnh của bước nhảy, trọng lực và nhiều yếu tố khác. Tất cả các lựa chọn đều rất trực quan và bạn sẽ thấy ngay kết quả.
+
+![](http://www.timosterbuhr.com/wp-content/uploads/2014/08/behaviors-panels-01.jpg)
+
 ### Khả năng xem trước (Instant Preview)
 Thiết kế game với Construct 2, bạn có thể xem trước thành quả của mình bất cứ lúc nào. Không cần phải chờ quá trình xử lý hay biên dịch... Chỉ cần một nút bấm trên giao diện là có thể kiểm tra game trên trình duyệt ngay lập tức. Tính năng tuyệt vời của Construct 2 là Preview Over Wifi. Nó cho phép bất kì điện thoại, máy tính bảng, laptop hay máy tính cá nhân khác có kết nối chung mạng LAN/Wifi có thể xem game ngay lập tức. Điều đó khiến việc thử nghiệm game diễn ra vô cùng dễ dàng.
 
@@ -61,7 +67,6 @@ Với hơn 70 hiệu ứng điểm ảnh dựa trên WebGL, việc hòa trộn, 
 
 Nếu có hiệu ứng nào không được hỗ trợ, Construct 2 sẽ cho phép sử dụng hiệu ứng trước đó. Ví dụ như hiệu ứng Screen WebGL có thể được thay thế bằng chế độ hòa trộn Additive nếu máy tính người dùng không hỗ trợ, mang đến trải nghiệm tốt nhất dựa trên phần cứng và hệ thống của máy tính người dùng.
 
-Plugin mang tên Particles sẽ giúp tạo các hiệu ứng khói, phun xịt, hạt bụi... bằng cách tạo và di chuyển những tấm ảnh nhỏ một cách độc lập.
 
 ### Đa nền tảng (Multiplatform Export)
 
@@ -70,7 +75,7 @@ Plugin mang tên Particles sẽ giúp tạo các hiệu ứng khói, phun xịt,
 Không cần sử dụng nhiều codebase, việc xuất game được tạo từ Construct 2 có thể thực hiện trên nhiều nền tảng khác nhau. Người dùng có thể lựa chọn xuất game trên website, Chrome Web Store, Facebook... trên nền tảng máy tính PC, ứng dụng Mac hay Linux bằng cách sử dụng Node-Webkit wrapper.
 Game cũng có thể được đưa lên Windows 8 Store hoặc phát hành như một ứng dụng gốc của Windows Phone 8. Người dùng iOS và Android cũng có thể tiếp cận game với wrapper được hỗ trợ (wrapper có thể được hiểu là cầu nối giữa hai giao diện). Người dùng có thể đến với game của bạn cho dù họ ở bất kì nơi đâu và sử dụng bất kì thiết bị nào.
 
-![](http://s2.glbimg.com/lPwREEzu_DZSEZHL-cLhd9IVWTo=/695x0/s.glbimg.com/po/tt2/f/original/2015/01/26/construct-2-export-modules-e1422196005299.jpg)
+![](https://static1.scirra.net/images/fresh/c2/gallery/fullsize/jpg/export-panel-01.jpg)
 
 ### Các tiện ích mở rộng
 Construct 2 mang đến hơn 20 plugin, hơn 20 behavior và hơn 70 hiệu ứng hình ảnh khác nhau, từ những đoạn văn bản hiển thị cho tới âm nhạc nền, hiệu ứng particle, hiệu ứng như Photoshop và rất nhiều những hiệu ứng khác. Nếu là người dùng chuyên nghiệp, bạn cũng có thể tự tạo plugin và behavior riêng cho mình với Javascript SDK, hiệu ứng đồ họa riêng với ngôn ngữ GLSL. Cộng đồng người dùng đã tạo hơn 150 plugin và behavior, tất cả những gì bạn cần chỉ là một trình soạn thảo và chút ít kiến thức về Javascript hoặc GLSL.
