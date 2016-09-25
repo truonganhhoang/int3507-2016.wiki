@@ -54,5 +54,6 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
 *     Giao diện cài đặt thành công
  ![](https://static2.scirra.net/images/fresh/c2/gallery/fullsize/jpg/start-page-01.jpg) 
 
+![](https://lh5.googleusercontent.com/J6qED4lGtI42OAF0yNHOvKVAtvVd2cASk_cYmho1YkLHzBZovcKutVpAzGppsqKgMkwpFeRCch2Uu8s=w1366-h621-rw) 
 #2.	Các tài liệu tham khảo về Construct2
 *    Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
