@@ -28,7 +28,8 @@ Construct 2 là một sản phẩm hoàn toàn khác. Nó cho phép người dù
 
 ### Video giới thiệu phần mềm thiết kế game 2D Construct 2
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/j9or9t4Ixsw" frameborder="0" allowfullscreen></iframe>
+https://www.youtube.com/embed/j9or9t4Ixsw
+
  
 ## 1.2	Các tính năng nổi bật
 
@@ -81,11 +82,21 @@ Nói chung thì phần mềm tạo game HTML5 Construct 2 chưa thể giúp bạ
 
  
 ## 1.3 Ưu điểm
- *	Là một trong số ít những HTML5 Game Engine mạnh mẽ nhất có mặt hiện nay trên thế giới
- @@ -54,15 +107,5 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
- *     Giao diện cài đặt thành công
-  ![](https://static2.scirra.net/images/fresh/c2/gallery/fullsize/jpg/start-page-01.jpg) 
- 
+*  Là một trong số ít những HTML5 Game Engine mạnh mẽ nhất có mặt hiện nay trên thế giới
+* Việc làm game rất nhanh chóng và dễ dàng
+* Giao diện trực quan
+* Hiệu ứng hình ảnh phong phú
+* Engine đang được phát triển tích cực, trung bình khoảng nửa tháng sẽ có đợt update một lần với những tính năng vô cùng mới mẻ
+* Không cần tới kiến thức lập trình cao cấp, chỉ cần có ý tưởng, tư duy logic và kiến thức toán học, biến, mảng, hàm…
+* Nếu thích lập trình, bạn có thể dung SDK của nhà phát triển để tự viết plugin cho dự án.
+* Sản phẩm game hoàn thiện hoàn toàn được phép thương mại hóa trên các cửa hang ứng dụng trực tuyến khi bạn đã tuân thủ luật bản quyền được đề ra.
 
- #2.	Các tài liệu tham khảo về Construct2
- *    Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
+## 1.4 Nhược điểm
+* Hiện chỉ có thể làm game 2D, 2.5D, isometric
+* Engine vẫn chưa thực sự hoàn thiện
+* Đội nguz Scirra chỉ có 2 người, trong đó chỉ 1 người là phát triển engine.
+* Trình duyệt Web chưa hỗ trợ HTML5 một cách tốt nhất, nên những dự án lớn thường chạy không ổn định.
+
+#2. Các tài liệu tham khảo về Construct2
+* Download: https://www.scirra.com/construct2/releases/r233
+* Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
