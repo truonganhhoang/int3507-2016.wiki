@@ -54,6 +54,15 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
 *     Giao diện cài đặt thành công
  ![](https://static2.scirra.net/images/fresh/c2/gallery/fullsize/jpg/start-page-01.jpg) 
 
+##1.7   Cách sử dụng
+
+*   Thành phần công cụ
 ![](https://lh5.googleusercontent.com/J6qED4lGtI42OAF0yNHOvKVAtvVd2cASk_cYmho1YkLHzBZovcKutVpAzGppsqKgMkwpFeRCch2Uu8s=w1366-h621-rw) 
+* Object : Người dùng có thể tự tạo các object và định nghĩa chúng hoặc dùng các đối tượng có sẵn trong hệ thống 
+* Behavior :Xây dựng logic cho các Object
+      VD:
+     + Bullet – di chuyển một góc nhất định.
+     + Scoll To – focus vào tâm điểm các object có behavior
+
 #2.	Các tài liệu tham khảo về Construct2
 *    Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
