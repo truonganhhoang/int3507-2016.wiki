@@ -235,8 +235,23 @@ Ta đã cập nhật AppComponent template và để người dùng chọn màu 
 
 ![](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-v2-anim.gif)
 
+### Bind to a second property
 
-Here is our second version of the directive in action.
+Directive chỉ có 1 property tự điều chỉnh. Nếu ta có 2 properties thì điều gì sẽ xảy ra?
+
+
+
+Our directive only has a single, customizable property. What if we had two properties?
+
+Hãy thử cho template thiết lập màu mặc định. Ta sẽ thêm input property thứ 2 vào HighlightDirective gọi là defaultColor:
+
+    @Input() set defaultColor(colorName: string){
+      this._defaultColor = colorName || this._defaultColor;
+    }
+
+
+
+
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
