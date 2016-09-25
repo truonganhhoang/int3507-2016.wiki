@@ -58,15 +58,17 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
 
 *   Thành phần công cụ
 ![](https://lh5.googleusercontent.com/J6qED4lGtI42OAF0yNHOvKVAtvVd2cASk_cYmho1YkLHzBZovcKutVpAzGppsqKgMkwpFeRCch2Uu8s=w1366-h621-rw) 
+
 * Object : Người dùng có thể tự tạo các object và định nghĩa chúng hoặc dùng các đối tượng có sẵn trong hệ thống 
 * Behavior :Xây dựng logic cho các Object
       VD:
      + Bullet – di chuyển một góc nhất định.
      + Scoll To – focus vào tâm điểm các object có behavior
 ![](https://lh3.googleusercontent.com/cCiOb7LjsBkXcoVHAx8AUH8YKRS2Sz2yHx90FZuYgVtYXZRh0_wfEk2ingEdF7ZpVRvGkCBaqycbdQs=w1366-h621) 
+
 * Event Sheet : 
      +Các sự kiện được định nghĩa là các logic của Game.
-    +Ở mỗi sự kiện là một list các Action.
+     +Ở mỗi sự kiện là một list các Action.
 ![](https://lh6.googleusercontent.com/u11_pJaYYJdTEON5RLR6NeXli2i4p3NzwIaZRQha-o80PVyWRRVLpnoEOVLlC4IDGhAt5gtnQ0oUAUM=w1366-h621) 
 
 #2.	Các tài liệu tham khảo về Construct2
