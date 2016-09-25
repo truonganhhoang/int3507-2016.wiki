@@ -28,7 +28,7 @@ Construct 2 là một sản phẩm hoàn toàn khác. Nó cho phép người dù
 
 ### Video giới thiệu phần mềm thiết kế game 2D Construct 2
 
-https://www.youtube.com/embed/j9or9t4Ixsw
+[![Construct 2 Intro Video](https://i.ytimg.com/vi/cvItNHEMB80/hqdefault.jpg)](https://www.youtube.com/watch?v=r45t8CgSBeA)
 
  
 ## 1.2	Các tính năng nổi bật
