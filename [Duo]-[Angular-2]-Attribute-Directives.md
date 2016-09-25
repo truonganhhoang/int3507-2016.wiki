@@ -264,9 +264,6 @@ Ta làm tương tự dối với thuộc tính directive.
 
 ![](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-final-anim.gif)
 
-### Phản hồi với tác động từ người dùng
-### Bind to a second property
-### Tổng kết
 
 
 Tham khảo bài viết gốc tại [đây](https://angular.io/docs/ts/latest/guide/attribute-directives.html#!#respond-to-user).
