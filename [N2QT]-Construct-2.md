@@ -64,11 +64,13 @@ dành cho các trò chơi 2D. Nó cho phép bất kì ai xây dựng game mà kh
       VD:
      + Bullet – di chuyển một góc nhất định.
      + Scoll To – focus vào tâm điểm các object có behavior
+
 ![](https://lh3.googleusercontent.com/cCiOb7LjsBkXcoVHAx8AUH8YKRS2Sz2yHx90FZuYgVtYXZRh0_wfEk2ingEdF7ZpVRvGkCBaqycbdQs=w1366-h621) 
 
 * Event Sheet : 
      +Các sự kiện được định nghĩa là các logic của Game.
      +Ở mỗi sự kiện là một list các Action.
+
 ![](https://lh6.googleusercontent.com/u11_pJaYYJdTEON5RLR6NeXli2i4p3NzwIaZRQha-o80PVyWRRVLpnoEOVLlC4IDGhAt5gtnQ0oUAUM=w1366-h621) 
 
 #2.	Các tài liệu tham khảo về Construct2
