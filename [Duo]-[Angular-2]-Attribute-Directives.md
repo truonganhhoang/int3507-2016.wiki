@@ -212,7 +212,31 @@ tính chất sẽ được dùng bằng @Input() decorator.
 
 @Input sẽ thêm metadata vào class để có thể làm cho tính chất của `highlightColor` có thể dùng bới tính chất binding trong  `myHighlight` alias. Ta phải thêm biến input metadata không thì Angular sẽ từ chối binding. 
 
+Ta đã đưa hightlight color như là một input, ta xác định khi dùng onMouseEnter() method chứ không phải là màu theo hard-coded. Ta cung định nghĩa ràng đỏ là màu mặc định trong trường hợp người dùng bỏ qua việc bind màu.
 
+    @HostListener('mouseenter') onMouseEnter() {
+      this.highlight(this.highlightColor || this._defaultColor);
+    }
+
+Ta đã cập nhật AppComponent template và để người dùng chọn màu highlight và truyền lựa chọn của họ vào directive của mình. 
+
+Đây là template:
+
+    <h1>My First Attribute Directive</h1>
+    <h4>Pick a highlight color</h4>
+    <div>
+      <input type="radio" name="colors" (click)="color='lightgreen'">Green
+      <input type="radio" name="colors" (click)="color='yellow'">Yellow
+      <input type="radio" name="colors" (click)="color='cyan'">Cyan
+    </div>
+    <p [myHighlight]="color">Highlight me!</p>
+
+Đây là phiên bản 2 của directive:
+
+![](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-v2-anim.gif)
+
+
+Here is our second version of the directive in action.
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
 ### Tổng kết
