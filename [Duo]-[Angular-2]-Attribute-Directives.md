@@ -243,14 +243,26 @@ Directive chỉ có 1 property tự điều chỉnh. Nếu ta có 2 properties t
 
 Our directive only has a single, customizable property. What if we had two properties?
 
-Hãy thử cho template thiết lập màu mặc định. Ta sẽ thêm input property thứ 2 vào HighlightDirective gọi là defaultColor:
+Hãy thử cho template thiết lập màu mặc định. Ta sẽ thêm input property thứ 2 vào HighlightDirective gọi là `defaultColor`:
 
     @Input() set defaultColor(colorName: string){
       this._defaultColor = colorName || this._defaultColor;
     }
 
+`defaultColor` có setter cài đè vào màu mặc địnhhard-coded, "red". Ta không cần hàm getter.
 
+Làm sao để bind các biến? Ta đã "burned" tên thuộc tính myHighlight như một binding target.
 
+Nên nhớ rằng component cũng là 1 directive. Ta có thể thêm nhiều component property bindings như ta cần bằng cách xâu chuỗi chúng cùng với template chẳng hạn như ví dụ dưới đây đặt các biến a, b, c với các chữ 'a', 'b', và 'c'.
+
+    <my-component [a]="'a'" [b]="'b'" [c]="'c'"><my-component>
+
+Ta làm tương tự dối với thuộc tính directive.
+    <p [myHighlight]="color" [defaultColor]="'violet'">
+      Highlight me too!
+    </p>
+
+![](https://angular.io/resources/images/devguide/attribute-directives/highlight-directive-final-anim.gif)
 
 ### Phản hồi với tác động từ người dùng
 ### Bind to a second property
