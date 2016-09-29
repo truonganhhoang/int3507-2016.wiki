@@ -109,11 +109,68 @@ Lưu ý:
 - Ta sử dụng pipe tự tạo tương tự như pipe dựng sẵn.
 - Phải thêm pipe vào trong mảng `declarations` của AppModule.
 
-## Pipes and Change Detection
-### No pipe
-### Flying Heroes pipe
+## Pipe và Phát hiện Thay đổi
+Component trong ví dụ này phát hiện sự thay đổi và hiển thị danh sách flying hero trong mảng `heroes`.
 
-##Pure and Impure Pipes
+    // app/flying-heroes.component.html
+    New hero:
+    <input type="text" #box
+            (keyup.enter)="addHero(box.value); box.value=''"
+            placeholder="hero name">
+    <button (click)="reset()">Reset</button>
+    <div *ngFor="let hero of heroes">
+      {{hero.name}}
+    </div>
+
+Component thêm hero vào mảng, và có thể reset mảng đó.
+
+    //app/flying-heroes.component.ts
+    export class FlyingHeroesComponent {
+      heroes: any[] = [];
+      canFly = true;
+      constructor() { this.reset(); }
+
+      addHero(name: string) {
+        name = name.trim();
+        if (!name) { return; }
+        let hero = {name, canFly: this.canFly};
+        this.heroes.push(hero);
+      }
+
+      reset() { this.heroes = HEROES.slice(); }
+    }
+
+Đây là `FlyingHeroesPipe` theo mẫu pipe tự tạo ta đã biết.
+
+    // app/flying-heroes.pipe.ts
+    import { Pipe, PipeTransform } from '@angular/core';
+
+    import { Flyer } from './heroes';
+
+    @Pipe({ name: 'flyingHeroes' })
+    export class FlyingHeroesPipe implements PipeTransform {
+      transform(allHeroes: Flyer[]) {
+        return allHeroes.filter(hero => hero.canFly);
+      }
+    }
+
+Khi ta chạy ví dụ trên, mọi hero ta thêm đều là flying hero nhưng không có hero nào hiển thị.
+
+Dù ta không có kết quả mong muốn, nhưng lý do không phải là do Angular. Nó chỉ sử dụng thuật toán phát hiện thay đổi khác - cái mà bỏ qua những thay đổi trong một danh sách hay bất kì phần tử nào trong đó.
+
+Ta đang thêm hero mới vào mảng `heroes`. Tham chiếu tới mảng không thay đổi, vẫn là mảng đó. Đó là những gì Angular quan tâm. Từ góc nhìn của nó, _cùng mảng, không thay đổi, không cập nhật hiển thị_.
+
+Ta có thể sửa nó. Hãy tạo một mảng mới với hero mới được thêm vào và gán lại cho `heroes`. Lần này Angular phát hiện tham chiếu cho mảng thay đổi. Nó thực hiện pipe và cập nhật hiển thị mảng mới bao gồm flying hero mới.
+
+_Nếu ta **thay đổi** mảng, pipe không thực hiện và cập nhật hiển thị; nếu ta **thay thế** mảng, pipe sẽ thực thi và cập nhật hiển thị.
+
+![](https://angular.io/resources/images/devguide/pipes/flying-heroes-anim.gif)
+
+Thông thường ta không biết khi nào dữ liệu thay đổi, nhất là khi ứng dụng thay đổi dữ liệu theo nhiều cách. Hơn nữa, không nên phá vỡ thiết kế của cả một component để hỗ trợ pipe. Ta làm mọi cách để giữ cho component class độc lập với HTML.
+
+Lúc này ta nên xem xét kiểu pipe khác để lọc flying hero, _impure pipe_.
+
+## Pure and Impure Pipes
 ### Pure pipes
 ### Impure pipes
 ### An impure _FlyingHeroesPipe_
