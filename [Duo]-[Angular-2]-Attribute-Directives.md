@@ -1,5 +1,3 @@
-_Bài viết này chưa hoàn chỉnh._
-
 Một **Attribute** directive thay đổi giao diện hoặc hành vi của một DOM element.
 
 Trong bài viết này chúng ta sẽ
