@@ -11,6 +11,7 @@ Angular pipes là một cách thay đổi giá trị hiển thị mà ta có th�
 ## Sử dụng Pipes
 Một pipe lấy dữ liệu như đầu vào và biến đổi nó thành đầu ra mong muốn. Chúng ta sẽ minh họa bằng việc biến đổi ngày sinh của một component thành một định dạng ngày thân thiện với người dùng hơn.
 
+    // app/hero-birthday1.component.ts
     import { Component } from '@angular/core';
 
     @Component({
@@ -31,15 +32,84 @@ Angular đi kèm với với các pipe như `DatePipe`, `UpperCasePipe`, `LowerC
 
 > Angular không có `FilterPipe` hay `OrderByPipe` vì một vài lý do được giải thích ở phụ lục bên dưới.
 
-## Parameterizing a Pipe
+## Đặt tham số cho một pipe
+Một pipe có thể nhận các tham số để điều chỉnh đầu ra của nó. Ta thêm tham số cho pipe với dấu hai chấm ( : ) và theo sau bởi giá trị tham số (ví dụ, `currency:'EUR'`). Nếu pipe nhận nhiều tham số, ta tách biệt chúng bằng các dấu hai chấm (ví dụ, `slice:1:5`).
 
-## Chaining pipes
+Ta sẽ thay đổi template của ngày sinh để cho date pipe tham số định dạng. Sau khi định dạng ngày sinh April 15th, nó sẽ render thành **04/15/88**:
 
-## Custom pipes
+    <p>The hero's birthday is {{ birthday | date:"MM/dd/yy" }} </p>
 
-##Power Boost Calculator (extra-credit)
+Giá trị tham số có thể là bất kì [template expression](https://angular.io/docs/ts/latest/guide/template-syntax.html#template-expressions) hợp lệ nào như một string hay một component property. Nói cách khác, ta có thể điều khiển định dạng thông qua binding tương tự như việc điều khiển giá trị ngày sinh.
 
-##Pipes and Change Detection
+    app/hero-birthday2.component.ts (template)
+    template: `
+      <p>The hero's birthday is {{ birthday | date:format }}</p>
+      <button (click)="toggleFormat()">Toggle Format</button>
+    `
+
+Ta cũng sẽ thêm button cho template để gắn sự kiện click tới phương thức `toggleFormat()` của component. Phương thức này chuyển đổi `format` của component giữa `shortDate` và `fullDate`.
+
+    // app/hero-birthday2.component.ts (class)
+    export class HeroBirthday2Component {
+      birthday = new Date(1988, 3, 15); // April 15, 1988
+      toggle = true; // start with true == shortDate
+   
+      get format()   { return this.toggle ? 'shortDate' : 'fullDate'; }
+      toggleFormat() { this.toggle = !this.toggle; }
+    }
+
+Khi click button, ngày hiển thị sẽ thay đôi giữa "**04/15/1999**" và "**Friday, April 15, 1988**".
+
+![](https://angular.io/resources/images/devguide/pipes/date-format-toggle-anim.gif)
+
+Tìm hiểu thêm về tùy chọn định dạng `DatePipes` tại [API Docs](https://angular.io/docs/ts/latest/api/common/index/DatePipe-class.html).
+
+## Liên kết các pipe
+Ta có thể liên kết các pipe với nhau. Trong ví dụ dưới đây, ta liên kết ngày sinh cho `DatePipe` rồi tới `UpperCasePipe` để có thể hiển thị ngày sinh dạng in hoa `**APR 15, 1988**`.
+
+    {{ birthday | date:'fullDate' | uppercase }}
+
+## Pipe tự tạo
+Ta có thể tự tạo pipe. Dưới đây là pipe tự tạo `ExponentialStrengthPipe`:
+
+    // app/exponential-strength.pipe.ts
+    import { Pipe, PipeTransform } from '@angular/core';
+    /*
+     * Raise the value exponentially
+     * Takes an exponent argument that defaults to 1.
+     * Usage:
+     *   value | exponentialStrength:exponent
+     * Example:
+     *   {{ 2 |  exponentialStrength:10}}
+     *   formats to: 1024
+    */
+    @Pipe({name: 'exponentialStrength'})
+    export class ExponentialStrengthPipe implements PipeTransform {
+      transform(value: number, exponent: string): number {
+        let exp = parseFloat(exponent);
+        return Math.pow(value, isNaN(exp) ? 1 : exp);
+      }
+    }
+
+Lưu ý:
+- Pipe là một class với pipe metadata.
+- Pipe class implements phương thức `transform` của interface `PipeTransform`, nhận giá trị đầu vào và theo sau bởi các tham số rồi trả về giá trị đã được thay đổi.
+- Mỗi đối số trong phương thức `transform` tương ứng với một tham số được truyền vào pipe. Trong ví dụ trên là `exponent`.
+- Ta cho Angular biết đây là pipe bằng `@Pipe` decorator được import từ thư viện core.
+- `@Pipe` decorator cho phép định nghĩa tên pipe ta sẽ sử dụng. Trong ví dụ trên là `exponentialStrength`.
+
+Giờ ta cần component để mô tả pipe.
+
+    //app/power-booster.component.ts (template)
+    <p>Super power boost: {{ 2 | exponentialStrength: 10 }}</p>
+
+![](https://angular.io/resources/images/devguide/pipes/power-booster.png)
+
+Lưu ý:
+- Ta sử dụng pipe tự tạo tương tự như pipe dựng sẵn.
+- Phải thêm pipe vào trong mảng `declarations` của AppModule.
+
+## Pipes and Change Detection
 ### No pipe
 ### Flying Heroes pipe
 
