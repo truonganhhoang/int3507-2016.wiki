@@ -171,6 +171,15 @@ Thông thường ta không biết khi nào dữ liệu thay đổi, nhất là k
 Lúc này ta nên xem xét kiểu pipe khác để lọc flying hero, _impure pipe_.
 
 ## Pure and Impure Pipes
+Có hai loại pipe: **pure** và **impure**. Pipe mặc định là pure. Ta xác định một pipe là impure bằng việc cài pure flag là false.
+
+    @Pipe({
+      name: 'flyingHeroesImpure',
+      pure: false
+    })
+
+Nhưng trước hết hãy tìm hiểu sự khác biệt giữa _pure_ và _impure_.
+
 ### Pure pipes
 ### Impure pipes
 ### An impure _FlyingHeroesPipe_
