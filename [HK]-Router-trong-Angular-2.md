@@ -15,7 +15,7 @@ Một router không có đường đi cho đến khi ta cấu hình nó. Ta boot
 ![](https://scontent-sit4-1.xx.fbcdn.net/v/t35.0-12/14536852_635993509913176_37111206_o.png?oh=bc01c91007f856c160186c1a1a398f9a&oe=57F35617)
 
 ## Routes
-Routes dùng để định nghĩa các tuyến đường , lập thành phần một đường dẫn URL cho một thành phần.
+ Các Routes là mảng các tuyến đường dùng để định nghĩa các tuyến đường , lập thành phần một đường dẫn URL cho một component.
 
 ![](https://scontent-sit4-1.xx.fbcdn.net/v/t34.0-12/14528222_635993666579827_500185893_n.png?oh=0678ffe950a1b9b1b491ed600fc1eb81&oe=57F31F33)
 
