@@ -2,6 +2,7 @@
 # A.Tổng quan về NodeJs
 ## NodeJS là gì?
 Node.js là một nền tảng máy chủ bên xây dựng trên JavaScript  Engine của Google Chrome (V8 Engine). Node.js được phát triển bởi Ryan Dahl vào năm 2009 và phiên bản mới nhất của nó là v0.10.36. Định nghĩa của Node.js như được cung cấp bởi các tài liệu chính thức của nó là như sau:
+
 •	Node.js là một nền tảng được xây dựng trên thời gian chạy JavaScript của Chrome để dễ dàng xây dựng các ứng dụng mạng nhanh và khả năng mở rộng. Node.js sử dụng một hướng sự kiện, non-blocking I / O mô hình hướng sự kiện mà làm cho nó nhẹ và hiệu quả, hoàn hảo cho các ứng dụng thời gian thực dữ liệu chuyên sâu mà chạy trên các thiết bị phân phối.
 
 •	Node.js là một mã nguồn mở, cross-nền tảng môi trường thời gian chạy cho phát triển phía máy chủ và các ứng dụng mạng. ứng dụng Node.js được viết bằng JavaScript, và có thể chạy trong thời gian chạy Node.js trên OS X, Microsoft Windows, và Linux.
