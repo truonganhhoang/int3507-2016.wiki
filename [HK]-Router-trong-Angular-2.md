@@ -3,7 +3,7 @@
 Trình duyệt là một mô hình của ứng dụng chuyển hướng. Khi nhập vào một URL trên thanh địa chỉ của trình duyệt và điều hướng tới trang khác của ứng dụng. Ta bấm vào liên kết trên trang và trình duyệt điều hướng tới một trang mới. Khi muốn trở lại trang trước đó , nhấn nút trở lại,  trình duyệt sẽ điều hướng và chuyển tiếp thông qua lịch sử của trang mà ta thấy.
 Trong Angular 2, Router cho phép chuyển hướng từ khung nhìn này sang khung nhìn khác như người sử dụng thao tác trên các ứng dụng. Nó có thể thể hiện một URL của trình duyệt như một chỉ dẫn để hướng đến một khung nhìn của client và truyền tham số tùy chọn với sự hỗ trợ của View component để quyết định những nội dung hiển thị.
 ## Import Router
-Router là một dịch vụ tùy chọn, vì không phải tất cả các ứng dụng đều cần định tuyến . Tùy thuộc vào yêu cầu của người lập trình. Router trình bày các thành phần đặc biệt của một URL nhất định. Nó không phải là thành phần cốt lõi của Angular. Nó nằm trong  gói thư viện riêng,@angular/router. Ta import những gì cần giống như từ một số Angular package khác.
+Router là một dịch vụ tùy chọn, vì không phải tất cả các ứng dụng đều cần định tuyến.Tùy thuộc vào yêu cầu của người lập trình mà cần thư viện Router khác nhau. Router trình bày các thành phần đặc biệt của một URL nhất định. Nó không phải là thành phần cốt lõi của Angular. Nó nằm trong  gói thư viện riêng,@angular/router. Ta import những gì cần giống như từ một số Angular package khác.
 
 ![](https://scontent-sit4-1.xx.fbcdn.net/v/t35.0-12/14536675_635993513246509_483862536_o.png?oh=2d46c57fe05a7964ae5b0d80b8ee5997&oe=57F355F3)
 
