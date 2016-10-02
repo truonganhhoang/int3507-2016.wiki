@@ -20,7 +20,7 @@ Routes dùng để định nghĩa các tuyến đường , lập thành phần m
 ![](https://scontent-sit4-1.xx.fbcdn.net/v/t34.0-12/14528222_635993666579827_500185893_n.png?oh=0678ffe950a1b9b1b491ed600fc1eb81&oe=57F31F33)
 
 ## Router Outlet
-Router Outlet là một thành phần của  thư viện router
+Router Outlet là một thành phần của  thư viện router.
  Các Router Outlet chỉ thị cho router nơi đưa ra nội dung của khung nhìn.
 
 ![](https://scontent-sit4-1.xx.fbcdn.net/v/t34.0-12/14569773_635993626579831_232096159_n.png?oh=d8b1d74888fd77c1d09b92675edf812b&oe=57F33C24)
