@@ -16,7 +16,7 @@
   * [Các thành phần cần thiết](https://github.com/trieudh58/int3507-2016/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-messenger-chatbot-platform---%28T%C3%A1c-gi%E1%BA%A3%3A-nh%C3%B3m-NaVi%29/_edit#31-c%C3%A1c-th%C3%A0nh-ph%E1%BA%A7n-c%E1%BA%A7n-thi%E1%BA%BFt)
   * [Cơ chế hoạt động của Chatbot](https://github.com/trieudh58/int3507-2016/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-messenger-chatbot-platform---%28T%C3%A1c-gi%E1%BA%A3%3A-nh%C3%B3m-NaVi%29/_edit#32-c%C6%A1-ch%E1%BA%BF-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-c%E1%BB%A7a-chatbot)
   * [Cách xây dựng từng thành phần nhỏ](https://github.com/trieudh58/int3507-2016/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-messenger-chatbot-platform---%28T%C3%A1c-gi%E1%BA%A3%3A-nh%C3%B3m-NaVi%29/_edit#33-c%C3%A1ch-x%C3%A2y-d%E1%BB%B1ng-t%E1%BB%ABng-th%C3%A0nh-ph%E1%BA%A7n-nh%E1%BB%8F)
-  * [Hướng dẫn chi tiết](https://github.com/trieudh58/int3507-2016/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-messenger-chatbot-platform---%28T%C3%A1c-gi%E1%BA%A3%3A-nh%C3%B3m-NaVi%29/_edit#33-c%C3%A1ch-x%C3%A2y-d%E1%BB%B1ng-t%E1%BB%ABng-th%C3%A0nh-ph%E1%BA%A7n-nh%E1%BB%8F)
+  * [Hướng dẫn chi tiết](https://github.com/truonganhhoang/int3507-2016/wiki/%5BNaVi-Team%5D--Messenger-Chatbot#34-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-chi-ti%E1%BA%BFt)
 * [Tài liệu tham khảo](https://github.com/trieudh58/int3507-2016/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-messenger-chatbot-platform---%28T%C3%A1c-gi%E1%BA%A3%3A-nh%C3%B3m-NaVi%29/_edit#4-t%C3%A0i-li%E1%BB%87u-tham-kh%E1%BA%A3o)
 
 ## 2. Giới thiệu về nền tảng Messenger Chatbot
