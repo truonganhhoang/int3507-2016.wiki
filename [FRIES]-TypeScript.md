@@ -51,3 +51,46 @@ tsc
 - "target": phiên bản JavaScript theo chuẩn ECMA Script muốn dịch
 - "sourceMap": true/false định nghĩa tùy chọn muốn tạo ra tệp .map (tệp .map này dùng để khai báo những tệp .ts sang tệp .js, các IDE dùng tệp này để nhận biết các tệp .js hỗ trợ các nhà phát triển trong quá trình debug)
 - "removeComments": true/false xóa các dòng bình luận (comment) trong.
+
+
+###Cài đặt tệp typings:
+Rất nhiều thư viện JavaScript thông dụng (jQuery, Lodash, Jasmine) không chứa tệp d.ts trong gói npm. May mắn thay, những tác giả của những bộ thư viện này đã cung cấp tệp riêng biệt d.ts. Tool typings có thể tìm và nạp những tệp .js giúp bạn
+
+Sau khi cài đặt typings tool bằng npm, thêm một câu script (postinstall) để tool chạy tự động, sau khi npm cài đặt kết thúc.
+
+`package.json`
+```
+{
+  "scripts": {
+    "postinstall": "typings install"
+  }
+}
+```
+Ví dụ, ta tạo một project demo chứa các thư viện liên quan:
+
+`typings.json`
+```
+{
+  "globalDependencies": {
+    "core-js": "registry:dt/core-js#0.0.0+20160725163759",
+    "jasmine": "registry:dt/jasmine#2.2.0+20160621224255",
+    "node": "registry:dt/node#6.0.0+20160909174046"
+  }
+}
+```
+
+Project demo bao gồm 3 typings (d.ts):
+
+* core-js dịch ES2015/2016 phù hợp với các phiên bản trình duyệt
+* jasmine: Cung cấp test framework
+* node: Cung cấp môi trường nodejs
+
+Nếu postintall đã được khai báo trong package.json, bạn có thể dùng câu lệnh sau để dịch:
+```
+npm run typings install
+```
+hoặc, xem những tệp typings đã được cài đặt:
+```
+npm run typings list
+```
+Đọc thêm typings ở: https://github.com/typings/typings/blob/master/README.md
