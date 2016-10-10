@@ -52,6 +52,17 @@ tsc
 - "sourceMap": true/false định nghĩa tùy chọn muốn tạo ra tệp .map (tệp .map này dùng để khai báo những tệp .ts sang tệp .js, các IDE dùng tệp này để nhận biết các tệp .js hỗ trợ các nhà phát triển trong quá trình debug)
 - "removeComments": true/false xóa các dòng bình luận (comment) trong.
 
+##TypeScript Typings
+
+Rất nhiều thư viện Javascript, ví dụ như Jquery, Jasmine testing và Angular, mở rộng môi trường JavaScript với những đặc điểm, cú pháp mà trình biên dịch Typescript không hỗ trợ. Khi trình biên dịch không công nhận, nó sẽ báo lỗi
+
+Sử dụng TypeScript files (d.ts files) để báo với trình biên dịch về thư viện mà bạn sử dụng.
+
+TypeScript-aware editors nhận biết những file định dạng tương tự để  hiển thị dạng thông tin về các tính năng của thư viện.
+
+Rất nhiều thư viện bao gồm tệp định nghĩa trong npm packages nơi mà cả trình biên dịch TypeScript và editor có thể tìm thấy. Angular là 1 thư viện như thế, node_modules/@angular/core/ folder của mỗi ứng dụng Angular bao gồm vài d.ts file mô tả những phần của Angular.
+
+Bạn không cần làm gì để có Typings file cho gói thư viện bao gồm d.ts file như tất cả các gói Angular.
 
 ###Cài đặt tệp typings:
 Rất nhiều thư viện JavaScript thông dụng (jQuery, Lodash, Jasmine) không chứa tệp d.ts trong gói npm. May mắn thay, những tác giả của những bộ thư viện này đã cung cấp tệp riêng biệt d.ts. Tool typings có thể tìm và nạp những tệp .js giúp bạn
