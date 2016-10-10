@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng nền tảng Messenger Chatbot
 
-## 1. Mục tiêu & Các nội dung sẽ trình bày
+## 1. Mục tiêu và các nội dung sẽ trình bày
 ### 1.1 Mục tiêu
 #### Sau khi đọc wiki này, bạn sẽ có thể:
 * Hiểu biết cơ bản về nền tảng Messenger Chatbot và ứng dụng của nó
@@ -22,14 +22,14 @@
 ## 2. Giới thiệu về nền tảng Messenger Chatbot
 ### 2.1 Nền tảng Messenger Chatbot là gì?
 * Chatbot: là một chương trình máy tính có khả năng tiến hành hội thoại thông qua phương thức văn bản (textual) hoặc thính giác (auditory) [\[1\]](https://en.wikipedia.org/wiki/Chatterbot). Hiểu một cách đơn giản hơn: Thay vì trò chuyện (text/voice chat) với người, bạn có thể trò chuyện với một chương trình máy tính đã được lập trình sẵn, có khả năng hiểu câu nói của bạn ở một mức độ nhất định, và tự động trả lời bạn.
-* Messenger Chatbot: Trong hội thảo F8 [\[2\]](http://newsroom.fb.com/news/2016/04/messenger-platform-at-f8), Facebook giới thiệu Chatbot trên nền tảng Messenger. Theo đó, Facebook Messenger sẽ cung cấp các API của Messenger, cho phép người dùng có thể  lập trình những Chatbots có khả năng hội thoại với con người thông qua ứng dụng này.
+* Messenger Chatbot: Trong hội thảo F8 [\[2\]](http://newsroom.fb.com/news/2016/04/messenger-platform-at-f8), Facebook giới thiệu Chatbot trên nền tảng Messenger. Theo đó, Facebook Messenger sẽ cung cấp các giao diện lập trình ứng dụng (API) của Messenger, cho phép người dùng có thể  lập trình những Chatbots có khả năng hội thoại với con người thông qua ứng dụng này.
 
 ### 2.2 Ứng dụng của Chatbot trong cuộc sống hiện tại và tương lai?
-* Ứng dụng của Chatbot: chia làm  4 use cases chính [\[3\]](http://tomtunguz.com/bot-use-cases/)
-  * Support - Hỗ trợ (dịch vụ chăm sóc khách hàng,...)
-  * Alert - Thông báo, cảnh báo (thời tiết, gửi tin tức đã được cá nhân hóa theo sở thích cho độc giả,...)
-  * Booking - Đặt hàng trực tuyến (đặt vé máy bay, shopping,...)
-  * Search/Input - Tìm kiếm (địa điểm ăn uống, du lịch,...)
+* Ứng dụng của Chatbot: chia làm  4 ca sử dụng (use cases) chính [\[3\]](http://tomtunguz.com/bot-use-cases/)
+  * Hỗ trợ (Support): dịch vụ chăm sóc khách hàng,...
+  * Thông báo, cảnh báo (Alert) : thời tiết, gửi tin tức đã được cá nhân hóa theo sở thích cho độc giả,...
+  * Đặt hàng trực tuyến (Booking): đặt vé máy bay, shopping,...
+  * Tìm kiếm (Search/Input): địa điểm ăn uống, du lịch,...
 * Tham khảo thêm các ý tưởng cụ thể [tại đây](https://blog.exponea.com/full-guide-chatbot-use-cases-brands)
 
 * Ví dụ: 
@@ -42,13 +42,13 @@
 * Tương lai có khả năng thay thế các ứng dụng hiện tại. Người dùng không còn phải phân vân là nên tải ứng dụng nào trên store để dùng nữa.
 * Chatbot cho phép người dùng tương tác bằng cách sử dụng hội thoại bằng ngôn ngữ tự nhiên.
 * Chatbot thực sự đang tạo ra một cuộc cách mạng trong chăm sóc khách hàng (customer service)
-* Hơn 10000 lập trình viên đã sử dụng Facebook API để phát triển Chatbot. Hơn 11000 Chatbot đã được xây dựng. [\[5\]](http://venturebeat.com/2016/06/30/facebook-messenger-now-has-11000-chatbots-for-you-to-try/)
+* Hơn 10000 lập trình viên đã sử dụng Facebook API để phát triển Chatbot. Hơn 11000 Chatbots đã được xây dựng. [\[5\]](http://venturebeat.com/2016/06/30/facebook-messenger-now-has-11000-chatbots-for-you-to-try/)
 
 ## 3. Bắt tay làm một thử một Chatbot đơn giản
 ### 3.1 Các thành phần cần thiết
-* 1 Facebook page: tất nhiên rồi. Để giao tiếp được với người dùng cuối, bạn cần một trang Facebook để  người dùng chat thông qua messenger.
-* 1 Facebook app: App là trung gian giao tiếp giữa Page và back-end server của bạn. Tại đây bạn sẽ đăng ký messenger platform để sử dụng Chatbot
-* 1 Back-end server: Facebook app sẽ gửi dữ liệu tin nhắn của người dùng lên back-end server này. Tại đây, dữ liệu sẽ được xử lý, sau đó gửi trả lại cho Facebook app, và chuyển đến người dùng cuối. Back-end server hoạt động dưới dạng API. Facebook hỗ trợ một số công nghệ để làm API. Trong phạm vi bài hướng dẫn này, chúng ta sẽ sử dụng Nodejs. Tất nhiên, trên server sẽ cần cài đặt nhiều thứ hơn nữa, chúng ta sẽ tìm hiểu cụ thể ở phần sau.
+* 1 Facebook page: Để giao tiếp được với người dùng cuối, bạn cần một trang Facebook để người dùng trò chuyện thông qua ứng dụng facebook chat hoặc facebook messenger.
+* 1 Facebook app: App là trung gian giao tiếp giữa Page và máy chủ (back-end server) của bạn. Tại đây bạn sẽ đăng ký sử dụng nền tảng messenger (messenger platform) để dùng cho Chatbot.
+* 1 máy chủ (Back-end server): Facebook app sẽ gửi dữ liệu tin nhắn của người dùng lên máy chủ này. Tại đây, dữ liệu sẽ được xử lý, sau đó gửi trả lại cho Facebook app, và chuyển đến người dùng cuối. Máy chủ hoạt động dưới dạng API. Facebook hỗ trợ một số công nghệ để làm API. Trong phạm vi bài hướng dẫn này, chúng ta sẽ sử dụng Nodejs. Tất nhiên, trên server sẽ cần cài đặt nhiều thứ hơn nữa, chúng ta sẽ tìm hiểu cụ thể ở phần sau.
 
 ### 3.2 Cơ chế hoạt động của Chatbot
 Quá trình từ khi người dùng cuối gửi một tin nhắn đến Chatbot, đến lúc Chatbot trả lời lại:
