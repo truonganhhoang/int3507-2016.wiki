@@ -6,8 +6,7 @@ TypeScript là một dự án kéo dài hơn 3 năm của Microsoft nhằm tạo
 TypeScript là một ngôn ngữ mở rộng cho JavaScript, cung cấp các tính năng hỗ trợ lập trình hướng đối tượng (giống như hướng đối tượng ở các ngôn ngữ C#, Java, ...)
 
 ##Tại sao dùng TypeScript?
-Là một loại ngôn ngữ do Microsoft phát triển để viết những đoạn code dịch ra Javascript hỗ trợ cho nhiều phiên bản trình duyệt
-Trình biên dịch TypeScript sẽ giúp biên dịch từ mã TypeScript ra mã JavaScript nên bạn không cần lo lắng tính tương thích của nó với những gì bạn đang dùng. Mã JavaScript được sinh ra bởi TypeScript có thể chạy trên mọi môi trường có hỗ trợ JavaScript mà không cần chỉnh sửa. Mã JavaScript được tạo ra nhỏ gọn và đúng chuẩn nên bạn hoàn toàn yên tâm về chất lượng. Bên cạnh đó, TypeScript hỗ trợ kiểu tĩnh (static type) so với kiểu động (dynamic type) trong JavaScript. Việc này rất có lợi trong quá trình debug và test các ứng dụng lớn.
+Là một loại ngôn ngữ do Microsoft phát triển để viết những đoạn code dịch ra Javascript hỗ trợ cho nhiều phiên bản trình duyệt, trình biên dịch TypeScript sẽ giúp biên dịch từ mã TypeScript ra mã JavaScript nên bạn không cần lo lắng tính tương thích của nó với những gì bạn đang dùng. Mã JavaScript được sinh ra bởi TypeScript có thể chạy trên mọi môi trường có hỗ trợ JavaScript mà không cần chỉnh sửa. Mã JavaScript được tạo ra nhỏ gọn và đúng chuẩn nên bạn hoàn toàn yên tâm về chất lượng. Bên cạnh đó, TypeScript hỗ trợ kiểu tĩnh (static type) so với kiểu động (dynamic type) trong JavaScript. Việc này rất có lợi trong quá trình debug và test các ứng dụng lớn.
 
 ###Một số ưu điểm chính của TypeScript:
 - Hỗ trợ biên dịch ra các phiên bản của JavaScript phổ biến và hiện đại hơn (ES5, ES6)
