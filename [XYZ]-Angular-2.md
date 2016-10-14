@@ -1,53 +1,97 @@
-# Angular 2 là gì
+# Mục lục
+1. [Angular2 là gì](#whatisangular2)
+
+2. [Các đặc tính của Angular2 ] (#feature)
+
+3. [Các thành phần chính trong Angular2] (#achitect)
+
+4. [Ngôn ngữ Typescript trên Angular2] (#typescript)
+
+5. [Ứng dụng demo] (#demo)
+
+6. [Tài liệu tham khảo](#document)
+
+<a name="whatisangular2"/>
+# 1. Angular 2 là gì
 - một bộ Javascript Framework rất mạnh
 - một Framework mã nguồn mở hoàn toàn miễn phí 
 - thường được sử dụng để xây dựng project Single Page Application (SPA)
 - Phiên bản mới nhất: 2.0.0 beta 9, xem tại https://code.angularjs.org/
 
-# Các tính năng mới của Angular 2 
-## Phát triển các ứng dụng di động
-Các thư viện module và định tuyến trong angular được nạp ưu tiên giúp ứng dụng của bạn được nạp đầy đủ các thư viện cần thiết, kể cả khi sử dụng các mạng có băng thông thấp cũng không cần phải chờ đợi lâu. Các tính năng đầu tiên trên di động bao gồm hỗ trợ cảm ứng, điều chỉnh hiệu suất và cách sử dụng tối thiểu bộ nhớ trên nền tảng di động, và các thành phần thiết kế giao diện người dùng thích nghi với nhiều thiết bị.
+<a name="feature"/>
+# 2. Các đặc tính của Angular 2 
+## Cross Platform
+Angular 2 đã trở thành platform, hỗ trợ đa nền tảng
+Với Angular2 Bạn có thể 
+- Xây dựng ứng dụng web hiện đại với hiệu năng cao, offline và không cần cài đặt.
+- Xây dựng ứng dụng di động mobile app giống như Ionic Framework, NativeScript hay React Native
+- Xây dựng ứng dụng cài đặt trên hệ điều hành Mac, Windows, Linux với những phương thức sử dụng dành cho ứng dụng web cùng với khả năng truy cập vào API gốc của hệ điều hành
 
-##Future Ready
-Angular phiên bản 2.0 được viết trong nền tảng ES6 (ECMAScript 6), với việc bổ sung thêm các kiểu và chú thích. ES6 cho phép Angular được hưởng lợi từ các sản phẩm tốt nhất của JavaScript giúp mã viết ra dễ đọc và rõ ràng hơn.
+##Tốc độ, hiệu năng và hiệu suất
+- So sánh với với ứng dụng Angular 1, lần đầu render của Angular2 nhanh gấp 2.5 lần, re-rendering thay đổi thành gấp 4.2 lần. Và hiện nay phần view được render trước từ server-side, biên dịch offline và view caching giúp giao diện mượt hơn và tốc độ của Angular2 nhanh hơn gấp 5 lần so với AngularJS nhờ tính năng tuning Của JavaScript.
+- Ngôn ngữ phù hợp với ngữ nghĩa, cú pháp viết dễ dàng. Giảm độ phức tạp cho code: cấu trúc mới đơn giản, dễ học, nhiều template mẫu.
+- Đơn giản trong việc định tuyến các URL. Angular 2.0 hỗ trợ nav, animated hiệu ứng, và lazy loading cho trình duyệt di động. Nếu bạn đang sử dụng route ở phiên bản trước, bạn cũng có thể dễ dàng chuyển đổi sang angular 2.0.
 
-##Phát triển linh hoạt hơn
-Sự lựa chọn ngôn ngữ nào là tùy thuộc vào bạn. Ngoài việc cung cấp hỗ trỡ đầy đủ tính năng của ES6 và TypeScript, Angular 2.0 vẫn hoạt động tốt ngay cả trên các nền tảng ES5, Dart, CoffeScript, và các ngôn ngữ khác để biên dịch JavaScript. Như vậy đừng quá lo lắng về môi trường phát triển Angular 2.0.
+##Hỗ trợ phát triển toàn diện
+- Kiểm thử: trở nên dễ dàng hơn
+- Hiệu ứng chuyển động: 
+* + cung cấp chức năng tạo ra hiệu ứng chuyển động phức tạp một cách dễ dàng thông qua API
+* + Cho phép xử lý thay đổi hiệu ứng đáp ứng với những sự kiện mà người dùng tương tác
+- Khả năng truy cập: 
+nâng cao khả năng truy cập thông qua màn hình và các thiết bị hỗ trợ
+- Hỗ trợ đa ngôn ngữ: dễ dàng đưa ứng dụng trở nên dễ tiếp cận thông qua trình đọc màn hình và các thiết bị trợ giúp bằng cách tự tạo ra các aria thích hợp.
 
-##Tốc độ và hiệu năng
-Tốc độ được cải thiện nhanh hơn gấp 5 lần, nhờ tính năng tuning Của JavaScript. Nếu bạn muốn đảm bảo tốc độ cho ứng dụng hiện tại của bạn thì Angular phiên bản 2.0 sẽ là lựa chọn tốt nhất.
-
-##Đơn giản và dễ viết
-Ngôn ngữ phù hợp với ngữ nghĩa, cú pháp viết dễ dàng. Giảm độ phức tạp cho nhóm của bạn: cấu trúc mới đơn giản, dễ học, nhiều template mẫu.
-
-##Đơn giản việc định tuyến
-Đơn giản trong việc định tuyến các URL. Angular 2.0 hỗ trợ nav, animated hiệu ứng, và lazy loading cho trình duyệt di động. Nếu bạn đang sử dụng route ở phiên bản trước, bạn cũng có thể dễ dàng chuyển đổi sang angular 2.0.
-
-##Hiệu ứng animations
-Hỗ trợ các hiệu animation trên thiết bị di động và ứng dụng desktop bằng cách sử dụng các event Angular. Bạn có thể sử dụng CSS, JavaScript và các dịch vụ cung cấp animate khi người dùng tương tác. Tính năng animations được sắp xếp trên một timeline.
-
-##Injection
-Angular 2.0 tạo liên hết mạnh mẽ, đơn giản để sử dụng khai báo injection. Khai báo injection giúp bạn viết kiểm thử dễ dàng hơn.
-
-##Hỗ trợ các thành phần web
-Cung cấp thêm các thành phần web, được xây dựng bằng cách sử dụng các thư viện khác, cho phép bạn truyền dữ liệu qua lại dễ dàng. Các thành phần Angular sử dụng các tiêu chuẩn web HTML 5 trong trình duyệt hỗ trợ.
-
-##Hỗ trợ đa ngôn ngữ
-Dễ dàng đưa ứng dụng trở nên dễ tiếp cận thông qua trình đọc màn hình và các thiết bị trợ giúp bằng cách tự tạo ra các thuộc aria thích hợp.
-# Các thành phần chính trong Angular 2 
+<a name="achitect" />
+# 3. Các thành phần chính trong Angular 2 
+## Kiến trúc tổng quan
 ![angular2](https://angular.io/resources/images/devguide/architecture/overview2.png)
-- **Module:** mỗi ứng dụng có ít nhất một module
-- **Component:** dữ liệu trong các lớp component cho phép hiển thị với template (mẫu) hay được điều khiển cách hiển thị
-- **Templates:** cho phép component render HTML trên trang web (cần khai báo các directives được sử dụng )
-- **Metadata** cho Angular biết cách để thực thi một class
-- **Data binding:** là cách thức tự đồng bộ hóa dữ liệu giữa template và component
-- **Directives:** một thành phần mở rộng HTML, hay nói cách khác là các thuộc tính (properties) của các thẻ HTML mà Angular nó định nghĩa thêm
-- **Services:**  khái niệm chỉ bất kỳ giá trị, chức năng, tính năng mà ứng dụng cần, một service thường là một class nhỏ, có mục đích rõ ràng
-- **Dependency injection:** Thay vì việc có một injector duy nhất cho cả application thì giờ trong Angular 2, mỗi component sẽ có một injector riêng
+- Module là thành phần quan trọng giúp ứng dụng trở thành một khối liên kết
+- Service cung cấp các dữ liệu cần thiết cho Component. 
+- Component hiển thị các thuộc tính qua Template.
+- Template hiển thị view cho người dùng, bắt các sự kiện của người dùng và trả về cho Component
+- Directive giúp định nghĩa các thẻ html, giúp cho việc hiển thị template
+
+##Module
+ - Giúp tổ chức một ứng dụng thành các khối chức năng liên kết
+ - Mỗi ứng dụng phải có ít nhất một module, thường tên là App Module
+
+##Component: 
+![component](https://angular.io/resources/images/devguide/architecture/component-tree.png)
+- Là cách thức chính xây dựng và xác định thành phần trên trang
+- Ứng dụng sẽ được cấu trúc như một cây Component
+- Root Component là thành phần cao nhất chứa các thành phần còn lại
+
+##Templates: 
+ - giống như HTML + cú pháp của Angular’s Template
+ - cho phép component render HTML trên trang web 
+
+##Metadata: 
+- cho Angular biết cách để thực thi một class
+- các  metadata decorators thường dùng là @Component, @Injectable, @Input và @Output
+
+##Databinding: 
+![databinding](https://angular.io/resources/images/devguide/architecture/component-databinding.png)
+- Là cách thức tự đồng bộ hóa dữ liệu giữa template và component
+- Component gửi các giá trị, truyền các thuộc tính cho DOM hiển thị
+- DOM bắt các sự kiện của người dùng như click…. để gửi về cho Component thực hiện
+- Two-way binding: giá trị từ Component được hiển thị trên DOM và khi người dùng tác động, thay đổi giá trị này trên DOM thì trong Component giá trị sẽ được cập nhật
+
+##Directives: 
+ một thành phần mở rộng HTML, hay nói cách khác là các thuộc tính (properties) của các thẻ HTML mà Angular định nghĩa thêm
+
+##Services:
+ - cung cấp các phương thức lưu trữ dữ liệu xuyên suốt vòng đời của ứng dụng 
+ - cung cấp phương thức truy xuất dữ liệu một cách nhất quán
+
+##Dependency injection:
+- Là một mô hình thiết kế phần mềm mà trong đó các thành phần được đưa ra từ những phần phụ thuộc
+- Angular2  sử dụng dependency injection để cung cấp services cho các components mới cần khởi tạo service
+- Angular2 tạo liên kết mạnh mẽ, dễ dàng sử dụng khai báo Injection
 
 Chi tiết xem tại: https://angular.io/docs/ts/latest/guide/architecture.html#
 
-#Ngôn ngữ TypeScript trên Angular2
+<a name="typescript"/>
+# 4. Ngôn ngữ TypeScript trên Angular2
 ## TypeScript là gì?
 - ngôn ngữ lập trình open source được Microsoft nghiên cứu và phát triển, phiên bản đầu tiên được phát hành vào tháng 10-2012. 
 - là tập cha của ECMAScript (tên gọi khác của JavaScript), nó hỗ trợ tất cả cú pháp cũng như câu lệnh Javascript, đồng thời phát triển thêm nhiều tính năng vượt trội.
@@ -64,9 +108,13 @@ Chi tiết xem tại: https://angular.io/docs/ts/latest/guide/architecture.html#
 ### Tìm hiểu thêm về TypeScript
 Chi tiết xem tại https://www.typescriptlang.org/docs/handbook/basic-types.html
 
+<a name="demo" />
+# 5. Ứng dụng Demo
+- Slide thuyết trình: https://goo.gl/zLiRQj
+- Source code và hướng dẫn chi tiết (README.md): https://github.com/truonganhhoang/int3507-2016/tree/master/xyz/helloworld
 
-#Ứng dụng Demo
-- Xem hướng dẫn tại đây: https://angular.io/docs/ts/latest/quickstart.html
-
-#Tài liệu tham khảo 
-- https://angular.io/
+<a name="document" />
+# 6. Tài liệu tham khảo 
+- https://angular.io/features.html
+- https://angular.io/docs/ts/latest/guide/architecture.html
+- https://angular.io/docs/ts/latest/quickstart.html
