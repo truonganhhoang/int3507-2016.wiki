@@ -51,3 +51,12 @@ _AngularJS là một framework có cấu trúc cho các ứng dụng web động
 * Nâng cao về performance: là một nhiệm vụ trọng tâm dẫn đến nhiều thay đổi như về cách binding dữ liệu, nghe nói performance tốt hơn 5- 10 lần. NG1 $watch nhiều quá do binding tự động 2 chiều, điều này đã được điều chỉnh trong NG2.
 * Cải tiến về DI, modular, testability, binding.. những chi tiết kĩ thuật này sẽ được bạn cảm nhận qua thực hành.
 * Migration path với NG1: hiện cũng có chiến lược cho việc hỗ trợ cho các ứng dụng trên NG1 có thể chuyển đổi lên NG2, về cơ bản đó là việc xây dựng phiên bản trung gian cho phép chạy lẫn kiểu code của cả hai phiên bản.
+
+# Giới thiệu Structural Directives trong Angular 2
+Mục đích : structural directives thay đổi cách phân bổ của DOM bằng cách thêm, thay thế và xóa các phần tử. Có các dạng structural directives mà chúng ta hay gặp sau:
+NgFor : chạy vòng lặp và hiện thị dữ liệu. Chúng ta thường dùng để hiện thỉ danh sách của 1 danh sách hay mảng .
+NgIf : tùy vào điều kiện mà chúng ta thêm hay xóa bỏ các phần tử trong cây DOM.
+NgSwitchCase : giống như NgIf nhưng sẽ dùng khi chúng ta có nhiều biểu thức cần so sánh.
+
+Đây là ví dụ minh họa về NgIF
+https://angular.io/resources/images/devguide/structural-directives/heavy-loader-toggle.gif
