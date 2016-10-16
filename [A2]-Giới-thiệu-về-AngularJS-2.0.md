@@ -60,11 +60,11 @@ NgSwitchCase : giống như NgIf nhưng sẽ dùng khi chúng ta có nhiều bi�
 
 Đây là ví dụ minh họa về NgIf:
 
-> <p *ngIf="condition">
->   condition is true and ngIf is true.
-> </p>
-> <p *ngIf="!condition">
->   condition is false and ngIf is false.
-> </p>
+`<p *ngIf="condition">
+  condition is true and ngIf is true.
+</p>
+<p *ngIf="!condition">
+  condition is false and ngIf is false.
+</p>`
 
 
