@@ -59,4 +59,5 @@ NgIf : tùy vào điều kiện mà chúng ta thêm hay xóa bỏ các phần t�
 NgSwitchCase : giống như NgIf nhưng sẽ dùng khi chúng ta có nhiều biểu thức cần so sánh.
 
 Đây là ví dụ minh họa về NgIF
-https://angular.io/resources/images/devguide/structural-directives/heavy-loader-toggle.gif
+
+![Đây](<p *ngIf="condition">   condition is true and ngIf is true. </p> <p *ngIf="!condition">   condition is false and ngIf is false. </p>)
