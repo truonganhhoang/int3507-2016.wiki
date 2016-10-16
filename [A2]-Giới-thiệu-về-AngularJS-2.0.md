@@ -2,7 +2,7 @@
 ![](https://1.bp.blogspot.com/-ns1tQ1-Aw4E/VnZPOxT1x7I/AAAAAAAAMGI/0am16xApXRU/s1600/angularjs_logo.svg_-650x401.png)
 ## I. Mở đầu về AngularJs
 ###  AngulagJS là gì ?
-Đây là một mã nguồn mở, 1 framwork cho các ứng dụng web. Được phát triển từ năm 2009, hiện tại được duy trì bởi google và đã ra mắt phiên bản 2.0
+Đây là một mã nguồn mở, 1 framework cho các ứng dụng web. Được phát triển từ năm 2009, hiện tại được duy trì bởi google và đã ra mắt phiên bản 2.0
 
 Định nghĩa chính thức được đưa ra như sau :
 
