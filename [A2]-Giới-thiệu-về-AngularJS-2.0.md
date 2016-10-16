@@ -71,6 +71,7 @@ Một ví dụ trực quan:
 Dưới đây là ví dụ về NgFor
 
 `<div *ngFor="let hero of heroes">{{hero}}</div>`
+
 Với ví dụ về ngFor này: chương trình sẽ lần lượt in ra các phần tử của mảng hay danh sách heroes.
 
 # Giới thiệu về NgModule trong Angular 2
