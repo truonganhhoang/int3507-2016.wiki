@@ -1,4 +1,4 @@
-# Giới thiệu về AngularJS 2.0
+Giới thiệu về AngularJS 2.0
 ![](https://1.bp.blogspot.com/-ns1tQ1-Aw4E/VnZPOxT1x7I/AAAAAAAAMGI/0am16xApXRU/s1600/angularjs_logo.svg_-650x401.png)
 ## I. Mở đầu về AngularJs
 ###  AngulagJS là gì ?
@@ -62,6 +62,8 @@ NgSwitchCase : giống như NgIf nhưng sẽ dùng khi chúng ta có nhiều bi�
 
 `<div *ngIf="hero">{{hero}}</div>`
 Trong biểu thức ngIf trên: chương trình sẽ kiểm tra giá trị của hero. Nếu nó không rỗng thì giá trị hero sẽ được hiển thị ra màn hình và ngược lại.
+Một ví dụ trực quan :+1: 
+![Test](https://angular.io/resources/images/devguide/structural-directives/heavy-loader-toggle.gif)
 
 Dưới đây là ví dụ về NgFor
 
