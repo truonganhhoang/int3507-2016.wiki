@@ -62,12 +62,15 @@ NgSwitchCase : giống như NgIf nhưng sẽ dùng khi chúng ta có nhiều bi�
 
 `<div *ngIf="hero">{{hero}}</div>`
 Trong biểu thức ngIf trên: chương trình sẽ kiểm tra giá trị của hero. Nếu nó không rỗng thì giá trị hero sẽ được hiển thị ra màn hình và ngược lại.
-Một ví dụ trực quan :+1: 
+
+Một ví dụ trực quan:
+
+
 ![Test](https://angular.io/resources/images/devguide/structural-directives/heavy-loader-toggle.gif)
 
 Dưới đây là ví dụ về NgFor
 
-<div *ngFor="let hero of heroes">{{hero}}</div>
+`<div *ngFor="let hero of heroes">{{hero}}</div>`
 Với ví dụ về ngFor này: chương trình sẽ lần lượt in ra các phần tử của mảng hay danh sách heroes.
 
 # Giới thiệu về NgModule trong Angular 2
