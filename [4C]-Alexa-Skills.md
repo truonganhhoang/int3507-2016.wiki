@@ -2,7 +2,6 @@
 Alexa Skill
 
 I. Giới thiệu về Alexa
-
 	Alexa là dịch vụ riêng của Amazon nó được biết đến giống như Siri của Apple hay Google Now. Đó là một trợ lý bằng giọng nói cho phép bạn đặt câu hỏi, tạo ra nhiệm vụ và danh sách mua sắm từ Amazon, nghe tin tức và thời tiết, chơi nhạc, bộ tính giờ và báo động, và thậm chí kiểm soát một số thiết bị "nhà thông minh" như đèn và chuyển mạch.
 
 	Alexa được ứng dụng trong các thiết bị thông minh như nhà thông minh giúp bạn có thể điều khiển hệ thống đèn, hệ thống sưởi, và cửa ra vào bằng giọng nói. Alexa cũng được tích hợp trong, máy đo sức khỏe, điện thoại thông minh, các thiết bị di động thông minh khác có thể kết nối internet. 
@@ -14,7 +13,6 @@ I. Giới thiệu về Alexa
 	Alexa được sử dụng trong các ứng dụng Workout sức khỏe tập trung; TV từ xa bằng giọng nói hỗ trợ từ AnyMote; tin tức và thời tiết các ứng dụng từ các tên tuổi lớn như AccuWeather, AOL, HuffPost, oh, và TechCrunch;  một ứng dụng nhắc nhở bạn nơi bạn đã đậu xe của bạn và bao nhiêu khí bạn đã để lại từ tự động; một công cụ tìm công thức từ Campbell; hướng dẫn của một bartender để trộn đồ uống; các ứng dụng khác nhau để kiểm tra lịch trình quá cảnh tại địa phương; hướng dẫn sự kiện từ Bandsintown.com và StubHub nêu trên; báo giá cổ phiếu từ Fidelity; một bộ định vị gia đình từ Glympse; một ứng dụng dịch thuật chung; và thậm chí cả trò chơi tương tác bạn chơi với Alexa như Word Master, Bingo, hoặc động vật trò chơi. Đến nay, các kỹ năng của Alexa là một add-ons miễn phí. Nhưng như các hệ sinh thái phát triển, Amazon có khả năng có thể cung cấp khả năng cho các nhà phát triển để kiếm tiền từ ứng dụng của họ thông qua tải trả hay - những người hiểu biết? - Mua hàng bằng giọng nói kiểm soát - trong tương lai.
 
 II. Alexa Skills Kit(ASK) 
-
 	Dịch vụ giọng nói cho phép người dùng tương tác với các thiết bị thông qua giọng nói. VD: khả năng chơi nhạc, trả lời câu hỏi chung, thiết lập báo động hoặc hẹn giờ,…ASK là một bộ các self-service( tự phục vụ) API, các công cụ, tài liệu và mã nguồn giúp bạn nhanh chóng và dễ dàng cho bạn để thêm kỹ năng mới cho Alexa. ASK là dịch vụ chạy trên Cloud - không được lập trình trên thiết bị của người dùng, 1 thể loại thiết bị mới được thiết kế xung quanh giọng nói của bạn. Chỉ với 1 vài dòng code bạn có thể dễ dàng tích hợp các dịch vụ web có sẵn với Alexa hoặc trong 1 vài giờ bạn có thể xây dựng được những trải nghiệm hoàn toàn mới xung quanh giọng nói của bạn. Amazon thực hiện tất cả các công việc để nghe, hiểu, và xử lý yêu cầu của khách hàng
 
 	Bạn có thể mở rộng các dịch vụ có sẵn của bạn hoặc tạo ra 1 thứ hoàn toàn mới. Người dùng không nhất thiết phải dùng tay hoặc mắt, họ có thể “hỏi” theo lệnh được định nghĩa của họ
