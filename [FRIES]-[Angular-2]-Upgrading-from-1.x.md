@@ -135,3 +135,131 @@ upgradeAdapter.bootstrap(document.body, ['heroApp'], {strictDi: true});
 ## Using Angular 2 Components from Angular 1 Code
 
 (tobe continue)
+
+
+#3. PhoneCat Upgrade Tutorial
+
+Trong phần này chúng ta sẽ xem một ví dụ hoàn thiện về nâng cấp ứng dụng sử dụng upgrade module. Chúng ta sẽ làm việc trên Angular PhoneCat từ nguyên gốc Angular 1 tutorial.
+
+Trong suốt tiến trình chúng ta sẽ học cách áp dụng từng bước một dựa trên Preparation guide. 
+
+Clone kho angular-phonecat
+<screenshot_1>
+
+- Mỗi component, service và filter đều chứa source file.
+- core, phone-detail và phone-list modules đều chứa subdirectory. Những subdirectory này bao gồm JavaScript code.
+- Unit tests đặt cạnh application code nơi chúng dễ dàng được tìm thấy.
+
+##3.1. Switching to TypeScript
+
+Chúng ta sẽ bắt đầu cài đặt TypeScript project:
+```html
+npm i typescript typings --save-dev
+```
+Thêm run scripts cho tsc trình dịch TypeScript và typings tool và package.json:
+```html
+{
+	"scripts": {
+		"tsc": "tsc",
+		"tsc:w": "tsc -w"
+	}
+}
+```
+Bây h chúng ta có thể sử dụng Typings để cài đặt định nghĩa cho các thư viện có sẵn:
+```html
+npm run typings install dt~jquery dt~angular dt~angular-route \
+dt~angular-resource dt~angular-mocks dt~angular-animate \
+dt~jasmine -- --save --global
+```
+Nó sẽ thêm typings vào typings.json file
+
+Chúng ta thêm tsconfig.json file vào project directory. tsconfig.json:
+```html
+{
+	"compilerOptions": {
+		"target": "es5",
+		"module": "commonjs",
+		"moduleResolution": "node",
+		"sourceMap": true,
+		"emitDecoratorMetadata": true,
+		"experimentalDecorators": true,
+		"removeComments": false,
+		"noImplicitAny": false,
+		"suppressImplicitAnyIndexErrors": true
+	}
+}
+```
+Chạy TypeScript compiler từ commnand line:
+```html
+npm rung tsc:w
+```
+Thêm type annotations 
+app/core/checkmark/checkmark.filter.ts
+```html	
+angular.
+module('core').
+filter('checkmark', function() {
+	return function(input: boolean) {
+		return input ? '\u2713' : '\u2718';
+	};
+});
+```
+Trong Phone service chúng ta có thể chú thích rõ ràng $resource service dependency
+app/core/phone/phone.service.ts :
+```html
+angular.
+  module('core.phone').
+  factory('Phone', ['$resource',
+    function($resource: angular.resource.IResourceService) {
+      return $resource('phones/:phoneId.json', {}, {
+        query: {
+          method: 'GET',
+          params: {phoneId: 'phones'},
+          isArray: true
+        }
+      });
+    }
+  ]);
+
+```
+File app.config.ts : 
+```html 
+angular.
+  module('phonecatApp').
+  config(['$locationProvider', '$routeProvider',
+    function config($locationProvider: angular.ILocationProvider,
+                    $routeProvider: angular.route.IRouteProvider) {
+      $locationProvider.hashPrefix('!');
+      $routeProvider.
+        when('/phones', {
+          template: '<phone-list></phone-list>'
+        }).
+        when('/phones/:phoneId', {
+          template: '<phone-detail></phone-detail>'
+        }).
+        otherwise('/phones');
+    }
+  ]);
+
+```
+New class cho phone list component controller: 
+app/phone-list/phone-list.component.ts: 
+```html 
+class PhoneListController {
+  phones: any[];
+  orderProp: string;
+  query: string;
+  static $inject = ['Phone'];
+  constructor(Phone: any) {
+    this.phones = Phone.query();
+    this.orderProp = 'age';
+  }
+}
+angular.
+  module('phoneList').
+  component('phoneList', {
+    templateUrl: 'phone-list/phone-list.template.html',
+    controller: PhoneListController
+  });
+```
+----to be continue....
