@@ -29,16 +29,25 @@ II. Alexa Skills Kit(ASK)
 III. Các bước tạo một kỹ năng tùy chỉnh.
 
 1. Thiết kế một Voice User Interface.
+
 	Thiết kế một giao diện người sử dụng giọng nói cho các kỹ năng của bạn là một bước quan trọng đầu tiên mà bạn nên làm trước khi viết bất kỳ mã nào. Đây là cách mà người dùng sẽ tương tác với các kỹ năng của bạn.
+
 •	Tạo một flow diagram cho biết cách người dùng sẽ tương tác với kỹ năng của bạn. Nó nên biểu thị những yêu cầu của người dùng đưa ra và đáp ứng những yêu cầu đó là gì. Bạn sử dụng biểu đồ này khi thiết kế chi tiết các thành phần trong giao diện của bạn.
+
 •	Tạo một intent schema (lược đồ ý định). Đó là một cấu trúc JSON để công bố các thiết lập của yêu cầu (“ý định”) mà dịch vụ của bạn có thể xác nhận và xử lý. Sau đó sử dụng flow diagram để xác định các yêu cầu mong muốn.
+
 •	Tạo một tập hợp các phát biểu mẫu từ các “ý định” của bạn. Đây là những cụm từ mà người dùng nói khi tương tác với kỹ năng bạn tạo ra.
 
 2. Cài đặt kỹ năng.
+
 	Việc cài đặt kỹ năng bao gồm việc tạo mới một kỹ năng trong cổng thông tin nhà phát triển (Developer Portal) và tạo ra dịch vụ để lưu trữ mã nguồn của bạn.
+
 2.1. Đăng ký kỹ năng mới trên các cổng thông tin nhà phát triển. Tại thời điểm này, bạn có thể nhập tên và gọi tên cho kỹ năng mới.
+
 •	Đăng ký và quản lý các kỹ năng tùy chỉnh của bạn trong cổng thông tin nhà phát triển.
+
 •	Chọn tên gọi cho một kỹ năng tùy chỉnh của bạn
+
 2.2. Để bắt đầu nhanh, tạo ra một chức năng AWS Lambda. AWS Lambda (một dịch vụ Web của Amazon cung cấp) là một dịch vụ cho phép bạn chạy mã trong lưu trữ đám mây.
 
 3. Viết và kiểm tra mã nguồn cho kỹ năng của bạn.
