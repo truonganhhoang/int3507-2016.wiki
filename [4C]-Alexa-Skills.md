@@ -3,9 +3,7 @@ Alexa Skill
 
 I. Giới thiệu về Alexa
 	Alexa là dịch vụ riêng của Amazon nó được biết đến giống như Siri của Apple hay Google Now. Đó là một trợ lý bằng giọng nói cho phép bạn đặt câu hỏi, tạo ra nhiệm vụ và danh sách mua sắm từ Amazon, nghe tin tức và thời tiết, chơi nhạc, bộ tính giờ và báo động, và thậm chí kiểm soát một số thiết bị "nhà thông minh" như đèn và chuyển mạch.
-
 	Alexa được ứng dụng trong các thiết bị thông minh như nhà thông minh giúp bạn có thể điều khiển hệ thống đèn, hệ thống sưởi, và cửa ra vào bằng giọng nói. Alexa cũng được tích hợp trong, máy đo sức khỏe, điện thoại thông minh, các thiết bị di động thông minh khác có thể kết nối internet. 
-
 	Ví dụ sử dụng Alexa đển bật đèn phòng khách : Khi nói “ turn on the… “ là một cụm từ được xác nhận bời thiết bị tích hợp Alexa. Alexa nhận rằng đây là một yêu cầu để bật một thiết bị chiếu sáng. Nói cụm từ đầy đủ là  “turn on the  living room lights” alexa nhận diện được bật bóng đèn phòng khách đây là thiết bị cụ thể đã được người dùng cấu hình và đặt tên trước. Alexa gửi chỉ thị thiết bị đến các bộ chuyển đổi kỹ năng cụ thể mà có thể kiểm soát thiết bị đèn phòng khách, bộ chuyển đổi này bật đèn quy định bằng cách giao tiếp với các thiết bị điện toán đám mây qua Internet, sau đó trả về một phản ứng chỉ thị nó đã thành công.
 
 	Khi người dùng nói chuyện với một thiết bị Alexa-kích hoạt, những bài phát biểu được truyền tới các dịch vụ Alexa trong đám mây. Alexa nhận bài phát biểu, xác định những gì người dùng muốn, và sau đó sẽ gửi một yêu cầu cấu trúc để các kỹ năng đặc biệt mà có thể đáp ứng yêu cầu của người dùng. Tất cả các nhận dạng giọng nói và chuyển đổi được xử lý bởi Alexa trong đám mây. Mỗi kỹ năng Alexa có một mô hình tương tác (thiết bị tương tác) xác định các từ và cụm từ người sử dụng có thể nói để làm cho các kỹ năng làm những gì họ muốn. Các loại kỹ năng bạn xây dựng sẽ áp đặt với thiết bị tích hợp Alexa  để người dùng giao tiếp điều khiển nó.
