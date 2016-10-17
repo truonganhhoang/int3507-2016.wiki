@@ -207,10 +207,12 @@ Những input và output có thể cung cấp từ template của Angular 1, và
 
 Lưu ý rằng mặc dù ta đang ở trong template của Angular 1, **Chúng ta vẫn sử dụng các cú pháp attribute của Angular 2 để bind các input và output**. Đó là yêu cầu cho việc downgrade các component. 
 
-> Trong Angular 2, ta nên cú pháp sử dụng nên là:
-> [myHero]="hero"
-> Trong khi đó, khi sử dụng cú pháp trong template của Angular 1, ta nên dùng:
-> [my-hero]="hero"
+```html
+Trong Angular 2, ta nên cú pháp sử dụng nên là:
+[myHero]="hero"
+Trong khi đó, khi sử dụng cú pháp trong template của Angular 1, ta nên dùng:
+[my-hero]="hero"
+```
 
 Do vẫn ở trong template của Angular 1, chúng ta vẫn sử dụng các directive khác của Angular 1 trên element, Angular 2 binding các thuộc tính vào nó. Ví dụ, ta có thể dễ dàng tạo nhiều bản sao của component sử dụng `ng-repeat`:
 
