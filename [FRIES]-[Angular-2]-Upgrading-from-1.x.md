@@ -134,7 +134,98 @@ upgradeAdapter.bootstrap(document.body, ['heroApp'], {strictDi: true});
 
 ## Using Angular 2 Components from Angular 1 Code
 
-(tobe continue)
+Một khi chạy ứng dụng hybrid, chúng ta có thể bắt đầu quá trình nâng cấp code dần dần. Một trong những mô hình phổ biến cho công việc này là sử dụng một component của Angular 2 trong context của Angular 1. Từ đó ta sẽ có một component mới hoặc component của Angular 1 đã được viết lại bởi Angular 2.
+
+Một component đơn giản của Angular 2 hiển thị thông tin của Hero:
+
+```html
+import { Component } from '@angular/core';
+@Component({
+  selector: 'hero-detail',
+  template: `
+    <h2>Windstorm details!</h2>
+    <div><label>id: </label>1</div>
+  `
+})
+export class HeroDetailComponent {
+}
+```
+
+Nếu muốn sử dụng component này của Angular 1, chúng ta cần `downgrade` nó sử dụng UpgradeAdapter. Ta thực hiện trên *directive* của Angular 1, có thể đăng kí tring module Angular 1:
+
+```html
+import { HeroDetailComponent } from './hero-detail.component';
+/* . . . */
+angular.module('heroApp', [])
+  .directive('heroDetail', upgradeAdapter.downgradeNg2Component(HeroDetailComponent));
+```
+
+Bởi vì `HeroDetailComponent` là một component của Angular 2, chúng ta cũng phải thêm nó vào `declarations` trong `AppModule`.
+
+```html
+import { HeroDetailComponent } from './hero-detail.component';
+@NgModule({
+  imports: [ BrowserModule ],
+  declarations: [ HeroDetailComponent ]
+})
+export class AppModule {}
+```
+
+> Tất cả component của Angular 2, directive và pipe phải được khai báo trong NgModule.
+
+Hầu hết các component không phải đơn giản. Trong đó có nhiều *input* và *output* kết nối chúng từ bên ngoài. Một component cho HeroDetail của Angular 2 có các input và output như sau:
+
+```html
+import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Hero } from '../hero';
+@Component({
+  selector: 'hero-detail',
+  template: `
+    <h2>{{hero.name}} details!</h2>
+    <div><label>id: </label>{{hero.id}}</div>
+    <button (click)="onDelete()">Delete</button>
+  `
+})
+export class HeroDetailComponent {
+  @Input() hero: Hero;
+  @Output() deleted = new EventEmitter<Hero>();
+  onDelete() {
+    this.deleted.emit(this.hero);
+  }
+}
+```
+
+Những input và output có thể cung cấp từ template của Angular 1, và `UpgradeAdapter` làm nhiệm vụ kết nối chúng:
+
+```html
+<div ng-controller="MainController as mainCtrl">
+  <hero-detail [hero]="mainCtrl.hero"
+               (deleted)="mainCtrl.onDelete($event)">
+  </hero-detail>
+</div>
+```
+
+Lưu ý rằng mặc dù ta đang ở trong template của Angular 1, **Chúng ta vẫn sử dụng các cú pháp attribute của Angular 2 để bind các input và output**. Đó là yêu cầu cho việc downgrade các component. 
+
+> Trong Angular 2, ta nên cú pháp sử dụng nên là:
+> [myHero]="hero"
+> Trong khi đó, khi sử dụng cú pháp trong template của Angular 1, ta nên dùng:
+> [my-hero]="hero"
+
+Do vẫn ở trong template của Angular 1, chúng ta vẫn sử dụng các directive khác của Angular 1 trên element, Angular 2 binding các thuộc tính vào nó. Ví dụ, ta có thể dễ dàng tạo nhiều bản sao của component sử dụng `ng-repeat`:
+
+```html
+<div ng-controller="MainController as mainCtrl">
+  <hero-detail [hero]="hero"
+               (deleted)="mainCtrl.onDelete($event)"
+               ng-repeat="hero in mainCtrl.heroes">
+  </hero-detail>
+</div>
+```
+
+## Using Angular 1 Component Directives from Angular 2 Code
+
+(to be continue)
 
 
 #3. PhoneCat Upgrade Tutorial
