@@ -4,12 +4,12 @@
 
 Module `upgrade` trong Angular 2 là tool rất hữu dụng cho việc nâng cấp mọi thứ nhỏ nhất trong ứng dụng. Với nó, chúng ta có thể kết hợp các Component của Angular 1 và 2 trong cùng một ứng dụng mà vẫn có thể hoạt động trơn tru. Như vậy, chúng ta không cần phải nâng cấp toàn bộ ứng dụng trong một lần, giai đoạn chuyển đổi này, Angular 1 và 2 vẫn chạy cùng nhau dễ dàng.
 
-## How the Upgrade Adapter works
+## 2.1. How the Upgrade Adapter works
 
 Các tool chính được cung cấp bởi module `upgrade` gọi là `UpgradeAdapter`. Đây là một `service` có thể tự bật và quản lý các ứng dụng hybrid hỗ trợ trên cả Angular 1 và 2
 Khi chúng ta sử dụng `UpgradeAdapter`, mỗi phiên bản của Angular đều chạy song song cùng một lúc. Những thứ có thể giúp cho các component và service ở hai phiên bản hoạt động được với nhau đó là: Dependency injection, DOM và Change dectection.
 
-### Dependency injection
+### 2.1.1. Dependency injection
 Dependency injection nằm ở trước và trung tâm của cả Angular 1 và 2, nhưng ngoài ra vẫn có một vài điểm khác nhau về cách thức hoạt động giữa hai frameworks này.
 
 Angular 1 | Angular 2
@@ -25,7 +25,7 @@ Dù khác biệt nhưng `UpgradeAdapter` vẫn giải quyết được:
 
 ![alt text](https://angular.io/resources/images/devguide/upgrade/injectors.png "injectors")
 
-### Component và DOM
+### 2.1.2. Component và DOM
 
 Những gì chúng ta thấy trong DOM của một ứng dụng hybrid là các Components và Directives của cả hai frameworks. Các component giao tiếp với nhau bằng cách sử dụng các ràng buộc input và output binding được nối với nhau bởi `UpgradeAdapter`. Chúng có thể giao tiếp thông qua chia sẻ dependency injection.
 
@@ -42,7 +42,7 @@ Ngoài ra, chúng ta có thể xen vào giữa hai frameworks nếu cần, vư�
 ![alt text](https://angular.io/resources/images/devguide/upgrade/dom.png "DOM")
 
 
-### Change dectection
+### 2.1.3. Change dectection
 
 Change dectection trong Angular 1 là tất cả về `scope.$apply()`. Sau mỗi sự kiện được xảy ra, `scope.$apply()` được gọi.
 
@@ -54,7 +54,7 @@ Trong ứng dụng hybrid, `UpgradeAdapter` kết nối Angular 1 và 2:
  
 ![alt text](https://angular.io/resources/images/devguide/upgrade/change_detection.png "DOM")
 
-## Using the Upgrade Adapter with Angular 2 NgModules
+## 2.2. Using the Upgrade Adapter with Angular 2 NgModules
 
 Cả Angular 1 và 2 đều có những khái niệm riêng về các module để tổ chức một ứng dụng thành khối gắn kết.
 
@@ -62,7 +62,7 @@ Cả Angular 1 và 2 đều có những khái niệm riêng về các module đ�
 
 Trong một ứng dụng hybrid, chúng ta chạy song song cả hai phiên bản Angular. Có nghĩa là ta cần ít nhất một module trong mỗi frameworks. Chúng ta sẽ gửi module Angular 2 tới `UpgradeAdapter` trong khi sử dụng module Angular 1 cho việc tự khởi động.
 
-## Bootstrapping Hybrid Angular 1+2 Applications
+## 2.3. Bootstrapping Hybrid Angular 1+2 Applications
 
 Đây là bước đầu tiên để nâng cấp ứng dụng sử dụng `UpgradeAdapter`.
 
@@ -132,7 +132,7 @@ import { upgradeAdapter } from './upgrade_adapter';
 upgradeAdapter.bootstrap(document.body, ['heroApp'], {strictDi: true});
 ```
 
-## Using Angular 2 Components from Angular 1 Code
+## 2.4. Using Angular 2 Components from Angular 1 Code
 
 Một khi chạy ứng dụng hybrid, chúng ta có thể bắt đầu quá trình nâng cấp code dần dần. Một trong những mô hình phổ biến cho công việc này là sử dụng một component của Angular 2 trong context của Angular 1. Từ đó ta sẽ có một component mới hoặc component của Angular 1 đã được viết lại bởi Angular 2.
 
@@ -225,7 +225,7 @@ Do vẫn ở trong template của Angular 1, chúng ta vẫn sử dụng các di
 </div>
 ```
 
-## Using Angular 1 Component Directives from Angular 2 Code
+## 2.5. Using Angular 1 Component Directives from Angular 2 Code
 
 (to be continue)
 
