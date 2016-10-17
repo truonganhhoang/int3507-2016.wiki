@@ -262,4 +262,45 @@ angular.
     controller: PhoneListController
   });
 ```
-----to be continue....
+Trong Phone detail controller t có 2 thành phần: 1 cho the phone mà người dùng nhìn vào và thành phần còn lại cho URL của curently displayed image. 
+```html
+ class PhoneDetailController {
+  phone: any;
+  mainImageUrl: string;
+  static $inject = ['$routeParams', 'Phone'];
+  constructor($routeParams: angular.route.IRouteParamsService, Phone: any) {
+    let phoneId = $routeParams['phoneId'];
+    this.phone = Phone.get({phoneId}, (phone: any) => {
+      this.setImage(phone.images[0]);
+    });
+  }
+  setImage(imageUrl: string) {
+    this.mainImageUrl = imageUrl;
+  }
+}
+angular.
+  module('phoneDetail').
+  component('phoneDetail', {
+    templateUrl: 'phone-detail/phone-detail.template.html',
+    controller: PhoneDetailController
+  });
+```
+##3.2 Cài đặt Angular 2
+Cài đặt Angular 2 vào project với SystemJs module loader. (Quickstart)
+- Thêm Angular 2 và các dependencies mới vào package.json
+- Thêm new typings và typings.json
+- Thêm SystemJs configuration file systemjs.config.js vào thư mục root.
+Sau đó chạy:
+```html 
+npm install
+npm run typings install
+```
+
+Chuyển file app/index.html đến thư mục root. Sau đó thay đổi server root path trong package.json: 
+```html 
+{
+  "scripts": {
+    "start": "http-server -a localhost -p 8000 -c-1 ./"
+  }
+}
+```
