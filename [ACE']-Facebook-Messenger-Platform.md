@@ -7,7 +7,7 @@ Tại sự kiện F8 của Facebook diễn ra vào ngày 12/04/2016, Mark Zucker
 Messenger Platform cung cấp cho người phát triển, doanh nghiệp hay các công ty, cửa hàng, người kinh doanh lớn, vừa và nhỏ
 triển khai chat bot tự động tương tác với các tùy biến phù hợp với từng khách hàng.
 
-###Lợi ích của chat bot
+1.Lợi ích của chat bot
 Lợi ích của việc chat với bot so với việc bạn phải tự mình lên website / gọi điện / xài app để tra cứu thông tin là gì?
 
 Thứ nhất, bot được áp dụng trực tiếp trong Facebook Messenger, một dịch vụ đang có đến 1 tỷ người dùng trên toàn thế giới và cũng đang có mặt trên một số lượng rất lớn thiết bị di động, cho dù đó là máy Android, iOS, Windows Phone hay gì đi nữa. Bot này không đòi hỏi bạn phải cài đặt bất kì phần mềm nào đặc biệt cả, vậy nên khả năng tiếp cận của nó là cực kì rộng lớn. Ngoài ra, bot của Messenger cũng hoạt động trên cả Facebook nền web nữa, tức là cả PC lẫn mobile đều có thể truy cập đến bot.
