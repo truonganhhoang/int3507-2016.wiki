@@ -108,7 +108,7 @@ Với những doanh nghiệp nào không kinh doanh sản phẩm vật lý và k
 
 Chung quy lại, bot có thể được xài như một cách để tiếp cận người dùng hiệu quả hơn, nhanh hơn, dễ hơn và vui vẻ hơn bao giờ hết nhờ vào lượng user cực lớn của Facebook Messenger và con số này đang không ngừng gia tăng. Tất cả đều sẽ phục vụ cho mục tiêu phát triển mối quan hệ với khách hàng và khuyến khích họ tiếp tục sử dụng dịch vụ / sản phẩm của các doanh nghiệp.
 
-###2.So với các "trợ lý cá nhân"
+###2. So với các "trợ lý cá nhân"
 Nghe qua thì Facebook Messenger bot có vẻ giống với Siri, Google Voice Search hay Cortana, cũng là lấy thông tin truy vấn từ người dùng rồi trả về kết quả. Tuy nhiên, Messenger bot rất khác ở chỗ nó có thể áp dụng cho từng doanh nghiệp, từ lớn đến nhỏ, và không đòi hỏi phải viết tích hợp gì nhiều. Các doanh nghiệp có thể xài sẵn hạ tầng và các hàm lập trình của mình để đưa kết quả cho bot. Kết quả đưa về khi đó cũng rất khác nhau cho từng doanh nghiệp một.
 
 Trong khi đó, Siri, Google Voice Search hay Cortana thì chỉ tìm kiếm ở mức độ chung chung hơn và thông tin cũng thường chỉ áp dụng cho những doanh nghiệp lớn có mức độ tích hợp thông tin cao. Ví dụ, bạn mua hàng từ các store lớn như Google Play hay Amazon thì bạn có thể hỏi Siri và Cortana về món hàng của bạn đang ở đâu, chứ bạn mua của một cửa hàng bé bé tại Việt Nam thì các trợ lý ảo đều chịu thua hết do thiếu sự tích hợp thông tin. Tương tự, nếu bạn hỏi Siri hay Cortana rằng cửa hàng nón còn mẫu mã bạn thích hay không thì nhiều khả năng là kết quả trả về cũng không đúng như bạn muốn.
