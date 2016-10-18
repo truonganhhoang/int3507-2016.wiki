@@ -61,3 +61,40 @@ Dưới đây là một số các phương thức component lifecycle hook<br>
 ## Thực hành với Lifecycle
 - Example: [https://angular.io/resources/live-examples/lifecycle-hooks/ts/plnkr.html](https://angular.io/resources/live-examples/lifecycle-hooks/ts/plnkr.html)
 - Đọc thêm tại đây: [https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html)
+
+Ví dụ dưới đây giải thích các thức hoạt động của các lifecycle hooks thông qua một series các ví dụ được biểu diễn bằng các components dưới sự điều khiển của `App Component`.
+
+Dưới đây là mô tả ngắn gọn cho các ví dụ nhỏ:
+
+| Component       | Description          |
+| ------------- |-------------| 
+|Peek-a-book | Giải thích từng lifecycle hook. Mỗi phương thức hook được in ra trên màn hình |
+|Spy  | Các directives cũng có các lifecycle hook. `SpyDirective` thể hiện khi các phần tử spies được tạo ra hoặc hủy bỏ, bằng cách sử dụng `ngOnInit` và `ngOnDestroy`. Ví dụ này áp dụng `SpyDirective` cho thẻ `div` trong `ngFor` khi lặp các `hero` bởi `SpyComponent`|
+| OnChanges | Hiểu cách Angular gọi `ngOnChanges` hook với một `changes` object mỗi khi một thuộc tính đầu vào của component thay đổi. |
+|Do Check| Thực hiện phương thức `ngDoCheck` khi phát hiện thay đổi. Hiểu cách Angular gọi hook này và xem nó thực hiện thay đổi |
+|AfterView| Thể hiện cách Angular định nghĩa một view. Giải thích phương thức `ngAfterViewInit` và `ngAfterViewChecked`|
+|AfterContent| Thể hiện cách ánh xạ content ra một component và cách phân biệt các content được ánh xạ từ các view con. Giải thích phương thức `ngAfterContentInit` và `ngAfterContentChecked`|
+|Counter| Giải thích sự tổ hợp của một component và một directive và từng hooks của nó. Trong ví du này, `CounterComponent` hiển thị sự thay đổi mỗi khi component cha tăng thuộc tính đầu vào. Trong lúc đó, `SpyDirective` sẽ được thực hiện để `CounterComponet` thấy nơi nó đi vào, được khởi tạo và hủy bỏ. |
+
+## Peek-a-boo: tất cả các hook
+![peek](https://angular.io/resources/images/devguide/lifecycle-hooks/peek-a-boo.png)
+## Spying OnInit and OnDestroy
+![spy](https://angular.io/resources/images/devguide/lifecycle-hooks/spy-directive.gif)
+
+###OnInit
+###OnDestroy
+
+##OnChanges
+![onChanges](https://angular.io/resources/images/devguide/lifecycle-hooks/on-changes-anim.gif)
+
+##DoCheck
+![docheck](https://angular.io/resources/images/devguide/lifecycle-hooks/do-check-anim.gif)
+
+##AfterView
+![afterview](https://angular.io/resources/images/devguide/lifecycle-hooks/after-view-anim.gif)
+
+##AferContent
+
+### Content projection
+![aftercontent](https://angular.io/resources/images/devguide/lifecycle-hooks/projected-child-view.png)
+### AfterContent hooks
