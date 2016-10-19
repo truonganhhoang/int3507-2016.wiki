@@ -16,13 +16,13 @@
 - một bộ Javascript Framework rất mạnh
 - một Framework mã nguồn mở hoàn toàn miễn phí 
 - thường được sử dụng để xây dựng project Single Page Application (SPA)
-- Phiên bản mới nhất: 2.0.0 beta 9, xem tại https://code.angularjs.org/
+- Phiên bản mới nhất: 2.1, xem tại https://code.angularjs.org/
 
 <a name="feature"/>
 # 2. Các đặc tính của Angular 2 
 ## Cross Platform
-Angular 2 đã trở thành platform, hỗ trợ đa nền tảng
-Với Angular2 Bạn có thể 
+Angular 2 đã trở thành platform, hỗ trợ đa nền tảng.
+Với Angular2, bạn có thể 
 - Xây dựng ứng dụng web hiện đại với hiệu năng cao, offline và không cần cài đặt.
 - Xây dựng ứng dụng di động mobile app giống như Ionic Framework, NativeScript hay React Native
 - Xây dựng ứng dụng cài đặt trên hệ điều hành Mac, Windows, Linux với những phương thức sử dụng dành cho ứng dụng web cùng với khả năng truy cập vào API gốc của hệ điều hành
@@ -33,7 +33,7 @@ Với Angular2 Bạn có thể
 - Đơn giản trong việc định tuyến các URL. Angular 2.0 hỗ trợ nav, animated hiệu ứng, và lazy loading cho trình duyệt di động. Nếu bạn đang sử dụng route ở phiên bản trước, bạn cũng có thể dễ dàng chuyển đổi sang angular 2.0.
 
 ##Hỗ trợ phát triển toàn diện
-- Kiểm thử: trở nên dễ dàng hơn
+- Kiểm thử: trở nên dễ dàng hơn. Với Karma dành cho unit test, bạn có thể dễ dàng phát hiện lỗi mỗi lần bạn lưu lại sự thay đổi của source code. Và Protractor giúp các kịch bản kiểm thử chạy nhanh hơn và ổn định hơn
 - Hiệu ứng chuyển động: 
 * + cung cấp chức năng tạo ra hiệu ứng chuyển động phức tạp một cách dễ dàng thông qua API
 * + Cho phép xử lý thay đổi hiệu ứng đáp ứng với những sự kiện mà người dùng tương tác
@@ -66,8 +66,10 @@ nâng cao khả năng truy cập thông qua màn hình và các thiết bị h�
  - cho phép component render HTML trên trang web 
 
 ##Metadata: 
-- cho Angular biết cách để thực thi một class
-- các  metadata decorators thường dùng là @Component, @Injectable, @Input và @Output
+- là dạng siêu dữ liệu cho Angular biết cách để thực thi một class
+- các  metadata decorators thường dùng là @Component, @Injectable, @Input và @Output...
++ `@Component`: lấy đối tượng cấu hình cần thiết với dữ liệu mà Angular cần để tạo và thể hiện component và phần view tương ứng
++ `@Input/@Output`: các Component sẽ giao tiếp với nhau thông qua input và output. Nếu chạy trên browser thì input, output chính là các yếu tố thuộc tính (properties) và sự kiện (events)
 
 ##Databinding: 
 ![databinding](https://angular.io/resources/images/devguide/architecture/component-databinding.png)
@@ -77,15 +79,20 @@ nâng cao khả năng truy cập thông qua màn hình và các thiết bị h�
 - Two-way binding: giá trị từ Component được hiển thị trên DOM và khi người dùng tác động, thay đổi giá trị này trên DOM thì trong Component giá trị sẽ được cập nhật
 
 ##Directives: 
- một thành phần mở rộng HTML, hay nói cách khác là các thuộc tính (properties) của các thẻ HTML mà Angular định nghĩa thêm
+- Angular templates là dynamic. Khi Angular render ra templates, nó làm thay đổi các phần tử DOM qua sự hướng dẫn của directive
+- Directive là một thành phần mở rộng HTML, hay nói cách khác là các thuộc tính (properties) của các thẻ HTML mà Angular định nghĩa thêm
+- Có 2 kiểu directive: `structural`(cấu trúc) và `attribute` (thuộc tính).
++ `Structural directive`: làm thay đổi layout bằng cách thêm, sửa, xóa các phần tử DOM như `*ngFor`, `*ngIf`.
++ `Attribute directive`: làm thay đổi giao diện hoặc hành vi của một phần tử đã xuất hiện như `ngModel`, `ngSwitch`, `ngStyle`, `ngClass`.
 
 ##Services:
  - cung cấp các phương thức lưu trữ dữ liệu xuyên suốt vòng đời của ứng dụng 
  - cung cấp phương thức truy xuất dữ liệu một cách nhất quán
 
 ##Dependency injection:
+![dependency](https://angular.io/resources/images/devguide/architecture/injector-injects.png)
 - Là một mô hình thiết kế phần mềm mà trong đó các thành phần được đưa ra từ những phần phụ thuộc
-- Angular2  sử dụng dependency injection để cung cấp services cho các components mới cần khởi tạo service
+- Angular2  sử dụng dependency injection để cung cấp services cho các components mới cần khởi tạo service. Ví dụ như trên hình, component `Hero` cần phải lấy dữ liệu từ `HeroService` để xử lý. Khi đó, trước khi khởi tạo component, mọi yêu cầu tới `HeroService` sẽ được resolve và trả về. Sau đó, Angular có thể gọi hàm khởi tạo với các service đóng vai trò như tham số.
 - Angular2 tạo liên kết mạnh mẽ, dễ dàng sử dụng khai báo Injection
 
 Chi tiết xem tại: https://angular.io/docs/ts/latest/guide/architecture.html#
