@@ -35,6 +35,7 @@ tsconfig.json giúp ta biên dịch mã TypeScript của project hiệu quả h�
 ```
 tsc --init
 ```
+Tệp `tsconfig.json` sẽ được tạo ở thư mục root của project
 
 `
 tsconfig.json
