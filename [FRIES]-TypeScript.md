@@ -14,6 +14,18 @@ Là một loại ngôn ngữ do Microsoft phát triển để viết những đo
 - Tương thích với đa số các thư viện sẵn có của JavaScript
 - TypeScript cho phép xây dựng mô hình mã nguồn dựa trên mô hình hướng đối tượng
 
+###Cài đặt
+- Trước tiên, bạn phải cài đặt npm (node package manager) (trình quản lí các gói phụ thuộc (dependency package) của nodejs). npm là một thành phần trong phần cài đặt nodejs nên bạn chỉ cần cài đặt gói nodejs là đủ:
+
+Đường dẫn tải nodejs: https://nodejs.org/en/download/
+
+- Tiếp theo, cài đặt gói TypeScript thông qua npm:
+
+Mở của sổ cmd(windows) hoặc terminal(linux/unix) và thực thi đoạn mã sau:
+```
+npm install -g typescript
+```
+
 ##tsconfig.json là gì?
 tsconfig.json là tệp configuration cho trình dịch của TypeScript
 
@@ -24,6 +36,9 @@ tsconfig.json giúp ta biên dịch mã TypeScript của project hiệu quả h�
 tsc --init
 ```
 
+`
+tsconfig.json
+`
 ```
 {
   "compilerOptions": {
