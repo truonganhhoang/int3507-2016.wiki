@@ -108,4 +108,4 @@ hoặc, xem những tệp typings đã được cài đặt:
 ```
 npm run typings list
 ```
-Đọc thêm: https://github.com/typings/typings/blob/master/README.md
+Đọc thêm: https://github.com/typings/typings
