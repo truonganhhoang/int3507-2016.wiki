@@ -15,7 +15,9 @@ Là một loại ngôn ngữ do Microsoft phát triển để viết những đo
 - TypeScript cho phép xây dựng mô hình mã nguồn dựa trên mô hình hướng đối tượng
 
 ##tsconfig.json là gì?
-tsconfig.json là tệp configuration cho trình dịch của TypeScript (để hiểu sâu hơn, các bạn có thể tìm hiểu ở đây: http://www.typescriptlang.org/docs/handbook/tsconfig-json.html)
+tsconfig.json là tệp configuration cho trình dịch của TypeScript
+
+tsconfig.json giúp ta biên dịch mã TypeScript của project hiệu quả hơn
 
 ###Ta có thể tạo nhanh tệp tsconfig.json cho project bằng cách
 ```
@@ -51,6 +53,8 @@ tsc
 - "target": phiên bản JavaScript theo chuẩn ECMA Script muốn dịch
 - "sourceMap": true/false định nghĩa tùy chọn muốn tạo ra tệp .map (tệp .map này dùng để khai báo những tệp .ts sang tệp .js, các IDE dùng tệp này để nhận biết các tệp .js hỗ trợ các nhà phát triển trong quá trình debug)
 - "removeComments": true/false xóa các dòng bình luận (comment) trong.
+
+Đọc thêm: http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
 
 ##TypeScript Typings
 
@@ -104,4 +108,4 @@ hoặc, xem những tệp typings đã được cài đặt:
 ```
 npm run typings list
 ```
-Đọc thêm typings ở: https://github.com/typings/typings/blob/master/README.md
+Đọc thêm: https://github.com/typings/typings/blob/master/README.md
