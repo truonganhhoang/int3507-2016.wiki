@@ -64,8 +64,6 @@ Trước khi chúng ta bắt đầu nói chuyện về AngularJs 2.0 cũng như 
 
 AngularJS 1.4 là phiên bản tốt nhất của Angular Team và được Google khuyên dùng . Nó chứa đầy đủ các bản và lỗi, nâng cấp tính năng và cải tiến hiệu suất. Nếu bạn đang sử dụng Angular, bạn nên nâng cấp lên 1.4 còn nếu bạn đang bắt đầu một dự án mới với Angular, đây là phiên bản bạn sẽ muốn được sử dụng. Để tìm hiểu thêm về nó, mọi người có thể xem trên trang chủ của AngularJS. 
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14329028_1810148535881909_2077152901_n.png?oh=7fec5c3039019ddde08417226ab45b7c&oe=57D61196)
-
 Hiện tại Angular 2 – framework của Google dùng để xây dựng các ứng dụng web và di động bằng HTML và JavaScript, hiện đã có phiên bản beta.
 
 ![](https://ngoduchai.gitbooks.io/angularjs-2-0/content/angularjs-20-7-638.jpg)
@@ -77,12 +75,25 @@ Bên cạnh đó, Google cũng chú trọng đến tốc độ. Theo Google, Ang
 ## 3.Những thay đổi trong AngularJS 2.0
 Qua việc giới thiệu ở trên, mọi người đã có cái nhìn tổng quan về AngularJS 2.0 và để có một cái nhìn cụ thể hơn về những đặc trưng của AngularJS 2.0 thì chúng ta sẽ đi sâu vào từng đặc trưng của nó ở chương này và cùng nhau tìm hiểu Angular đã thay đổi Web như thế nào?
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14256628_1810155492547880_455761541_n.png?oh=1c832aee9bb80146f57165ebde99fdf8&oe=57D662FB)
-
 ### 3.1. AtScript
 AtScript được đưa vào sử dụng trong Angular 2.0, AtScript được xử lí bởi trình biên dịch Traceur.Tuy nhiên bạn vẫn có thể sử dụng JavaScript / ES5 thay vì AtScript để viết các ứng dụng trong Angular 2.0
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14269709_1810160072547422_705480967_n.png?oh=0146df462acf219e8707af590fb58b55&oe=57D658F0)
+`import {Component} from 'angular';`
+  
+`import {Server} from './server';`
+
+`@Component({selector: 'foo'})`
+
+  `export class MyComponent {  `
+
+    `constructor(server:Server) {`
+
+       `this.server = server;`
+
+    `}`
+
+  `}`
+
 
 ### 3.2. Improved Dependency Injection (DI)
 Thay vì việc có một injector duy nhât cho cả application thì giờ trong Angular 2, mỗi component sẽ có một injector riêng.
@@ -98,11 +109,85 @@ Trong Angular 2.0 có 3 loại directives:
 * Component Directives – directive này sẽ tạo ra các thành phần được tái sử dụng bằng cánh đóng gói các logic bên trong JavaScript, HTML hoặc CSS
 * Decorator Directives – các directives sẽ được dùng để trang trí các elements (ví dụ dùng cho các tooltip, hoặc ẩn hiện các elements thông qua các ng-show/ng-hide).
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14281418_1810161402547289_80246523_n.png?oh=8c4b210aed3fd3b5b9d79642e6eba793&oe=57D69079)
+`@DecoratorDirective({`
+
+`selector:'[ng-show]',`
+
+`bind: { 'ngShow': 'ngShow' },`
+
+`observe: {'ngShow': 'ngShowChanged'}`
+
+`})`
+
+`export class NgShow { `
+ 
+`constructor(element:Element) {`
+
+    `this.element = element;`
+
+`}`
+
+`ngShowChanged(newValue){`
+
+    `if(newValue){`
+
+        `this.element.style.display = 'block';`
+
+    `}else{`
+
+        `this.element.style.display = 'none';`
+
+    `}`
+`}`
+
+`}`
+
 
 * Template Directives – directive sẽ tái sử dụng lại các HTML template. instantce của template sẽ được chèn vào DOM để có thể kiểm soát đươc toàn bộ các directive
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14269650_1810161735880589_22024133_n.png?oh=90f887fa2accf3daf9d55b8f511c3e50&oe=57D69198)
+`@TemplateDirective({`
+
+`selector: '[ng-if]',`
+
+`bind: {'ngIf': 'ngIf'},`
+
+`observe: {'ngIf': 'ngIfChanged'}`
+
+`})`
+
+`export class NgIf {  `
+
+`constructor(viewFactory:BoundViewFactory, viewPort:ViewPort) {`
+
+    `this.viewFactory = viewFactory;`
+
+    `this.viewPort = viewPort;`
+
+    `this.view = null;`
+
+`}`
+
+`ngIfChanged(value) {`
+
+    `if (!value && this.view) {`
+
+        `this.view.remove();`
+
+        `this.view = null;`
+
+    `}`
+
+    `if (value) {`
+
+        `this.view = this.viewFactory.createView();`
+
+        `this.view.appendTo(this.viewPort);`
+
+    `}`
+`}`
+
+`}`
+
 
 ### 3.6. Routing Solution
 Bao gồm các chức năng cơ bản :
@@ -140,7 +225,40 @@ Sau khi đã cài đặt các phần mềm yêu cầu : node.js, npm ,typescript
 Chúng ta cần tạo thư mục dự án mới.
 Sau đó thêm mới file tsconfig.json. File này để thiết lập các cấu hình biên dịch TypeScript:
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14269512_1810193829210713_1347199967_n.png?oh=6e70e591ec7c3727aaf6c1eadb35b799&oe=57D65590)
+`{
+
+  "compilerOptions": {
+
+    "target": "es5",
+
+    "module": "system",
+
+    "moduleResolution": "node",
+
+    "sourceMap": true,
+
+    "emitDecoratorMetadata": true,
+
+    "experimentalDecorators": true,
+
+    "removeComments": false,
+
+    "noImplicitAny": false
+
+  },
+
+  "exclude": [
+
+    "node_modules",
+
+    "typings/main",
+
+    "typings/main.d.ts"
+
+  ]
+
+}
+`
 
 Tiếp tục thêm file typings.json vào thư mục của dự án. Bởi vì có rất nhiều thư viện JavaScript mở rộng trong môi trường JavaScript với các tính năng và cú pháp khiến TypeScript nhầm lẫn khi biên dịch. Do đó chúng ta cần định nghĩa rõ ràng chúng trong file này.
 
