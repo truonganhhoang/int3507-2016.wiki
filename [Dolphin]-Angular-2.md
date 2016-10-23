@@ -1,8 +1,8 @@
 ![](https://www.devbattles.com/images/upload/sand/2015-08/1438677279.jpg)
 #  A.Tổng quan về AngularJS
-## 1. AngularJS là gì ?
+##1. AngularJS là gì ?
  Angular là một bộ JavaScript Framework rất mạnh và thường được sử dụng để xây dựng project Single Page Application (SPA). Nó hoạt động dựa trên các thuộc tính mở rộng HTML (các attributes theo quy tắc của Angular). Đây là một Framework mã nguồn mở hoàn toàn miễn phí và được hàng ngàn các lập trình viên trên thế giới ưa chuộng và sử dụng. Framework này được thế hệ Web 2.0 phát triển khá mạnh ở nước ngoài, tuy nhiên ở Việt Nam thì vẫn chưa thông dụng lắm.
-## 2. Những ai cần nắm bắt AngularJS
+##2. Những ai cần nắm bắt AngularJS
  Về thành phần đối tượng học serie AngularJS căn bản đến nâng cao này là những bạn muốn đi theo nghề lập trình web nói chung và những bạn muốn sử dụng AngularJS để làm dự án nói riêng. Mình cam đoan rằng sau khi seri này hoàn thành bạn có thể tự mình làm ứng dụng Angular căn bản, hay thậm chí là ứng dụng Angular nâng cao nếu như bạn có tâm huyết tìm hiểu đến cùng.
 ## 3. Bạn cần chuẩn bị những kiến thức gì để học AngularJS[sửa | sửa mã nguồn]
  Để học được Angular thì bạn phải có kiến thức cơ bản về JavaScript, biết cách xử lý object, string, … Hay thậm chí nếu như bạn biết chuyên sâu JavaScript thì đó là một lợi thế rất nhiều. Vì bản chất Angular hoạt động dạng Single Page, sử dụng dạng API để lấy dữ liệu, vì vậy bạn phải biết các kỹ thuật xử lý DHTML, Ajax.
@@ -44,13 +44,13 @@ AngularJS được chia làm ba thành phần chính sau đây:
 * ng-model: Chỉ thị này liên kết với dữ liệu của ứng dụng Angular.
 * ng-bind: Chỉ thị này dùng đưa dữ liệu vào HTML tags.
 .....
-# B.Có gì mới trong AngularJS 2?
+#  B.Có gì mới trong AngularJS 2?
 Nếu bạn đã trực tiếp làm các dự án trên AngularJS 1.0 thì chắc chắn bạn đã thấy rất nhiều kiến trúc, tư tưởng và các kỹ thuật được áp dụng, công việc phát triển ứng dụng trở nên nhẹ nhàng và dễ dàng hơn bao giờ hết.
 Thời đại của Web 2.0, thế hệ HTTP 2 đã ra đời, dường như những gì AngularJS 1 đem lại chưa đủ?
 Bạn cần một Framework thực sự đầy đủ mà AngularJS đã làm được, nhưng còn về yếu tố mạnh mẽ đa nền tảng, đa thiết bị thì hẳn AngularJS 1 chưa làm được. Với lý do tương tác với DOM quá nhiều, kiến trúc và hiệu năng chưa thực sự tối ưu.
 Vậy, AngularJS 2.0 đã làm được gì? Có gì mới trong phiên bản nâng cấp này? Nó thực sự đủ hấp dẫn để chúng di chuyển sang, sẵn sàng đánh đổi để lấy trải nghiệm mới?
 Tư tưởng của Angular 2 đó là: Một nền tảng cho cả Mobile và Desktop.
-# C.Một số tính năng mới trong AngularJS 2.0
+#  C.Một số tính năng mới trong AngularJS 2.0
 ## 1. Tập trung vào Mobile
 Đây là một hướng phát triển khá là táo bạo của AngularJS Team khi họ hướng đến bài toán thiết kế cho ứng dụng di động, giải quyết các vấn đề về thời gian tải, hiệu năng và các thách thức lớn trên nền tảng di động trước khi quay lại với Desktop và biến nó trở thành một bài toán đơn giản.
 Hướng đến mobile, Angular Team thiết kế các thư viện và các routing đặc biệt cho mobile giúp lập trình viên có thể xây dựng các ứng dụng di động một cách nhỏ gọn, tối ưu nên người sử dụng có lưu lượng băng thông thấp có thể sử dụng mà không cần chờ đợi.
