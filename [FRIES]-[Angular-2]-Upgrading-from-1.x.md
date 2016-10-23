@@ -1,5 +1,101 @@
 # 1. Preparation
-...
+Các ứng dụng Angular 1 có cấu trúc khác biệt hoàn toàn so với ứng dụng Angular 2, có một ứng dụng Angular 1 không có nghĩa là có thể sử dụng những thành phần mới của Angular 2 vào một cách dễ dàng. Bởi vậy, Angular 2 đã cho ra đời "build-in tool" để di chuyển project sử dụng Angular 1 sang Angular 2
+
+Một số ứng dụng có thể dễ dàng nâng cấp hơn, và có nhiều cách để giúp chúng ta thực hiện nó dễ dàng. Những bước đầu tiên trong việc chuẩn bị là cho mã tách biệt hơn, dễ bảo trì. Điều này không chỉ giúp việc nâng cấp dễ dàng hơn mà còn khiến ứng dụng Angular 1 tốt hơn.
+
+Một trong những điều nâng cấp tốt là làm nó dần dần, chạy 2 framework cùng trong một ứng dụng, và nâng cấp từng Component một. Điều này khiến việc nâng cấp trở nên dễ dàng hơn với các ứng dụng lớn mà không gây gián đoạn việc kinh doanh, bởi vì việc nâng cấp toàn bộ sẽ tốn một khoảng thời gian tương đối.
+
+##Chuẩn bị:
+
+Có nhiều cách tổ chức một ứng dụng Angular 1. Khi chúng ta bắt đầu việc nâng cấp, một số thành phần có thể khó hơn một số còn lại. Có nhiều cách chúng ta có thể áp dụng và hãy lựa chọn trước khi thực hiện nó
+
+
+###Đi theo hướng dẫn Angular
+
+Có một số những luật riêng khiến việc nâng cấp trở nên dễ dàng hơn:
+- Luật 1 là nên để một Component trong một file. Nó không chỉ giúp các Components dễ dàng "navigate" và tìm kiếm, mà còn cho phép ta di chuyển giữa 2 ngôn ngữ và framework một lần. Ví dụ: mỗi Controller, Component, Service và filter nên để riêng 1 file
+- Luật 2: Những phần khác của ứng dụng nên để ở một thư mục khác và Angular modules
+
+
+###Sử dụng Module Loader
+
+Sử dụng một Module Loader như SystemJS, Webpack, Browerify cho phép chúng ta sẻ dụng những module hệ thống của TypeScript hoặc ES6 trong ứng dụng.
+
+Khi chúng ta đưa ứng dụng vào sử dụng, Module Loader giúp việc đóng gói dễ dàng hơn thành các gói với các tùy chỉnh
+
+
+##Di chuyển sang TypeScript
+
+Nếu ta quyết định sử dụng TypeScript để viết Angular 2, chúng ta phải đưa trình biên dịch TypeScript chạy đúng như ta mong muốn
+Một số bước sau:
+- Với ứng dụng sử dụng Module Loader, TypeScript imports và exports có thể sử dụng trong các modules
+- Thêm Type annotations và các hàm và biến để dễ dàng cho việc sửa lỗi
+- Sử dụng các tính năng mới của ES6 như Arrow function, let, const cho mã dễ hiểu hơn, chuẩn hơn
+- Services và Controllers có thể phân thành các classes
+
+
+###Sử dụng Component Directives
+
+Trong Angular 2, Components là thành phần chính giao diện người dùng được xây dựng nên. Chúng ta định nghĩa những phần của UI thành các Components.
+
+Để tương thích với Angular 2, một thành phần Angular 1 có thể cấu hình những thuộc tính sau;
+- restrict: Components dùng như những elements
+- scope: Trong Angular 2, Components luông được bọc trong scope
+- bindToController: Component nên được bọc trong controller thay vì $scope
+- controller và controllerAs: Components có riêng Controller của nó
+- template hoặc templateUrl: Components có riêng template của nó
+
+Component directives có thể không sử dụng những thuộc tính sau:
+- compile: Angular 2 không hỗ trợ
+- replace: true: Angular 2 không thay thế một component element bằng một component template. Thuộc tính này cũng bị bỏ ở Angular 1
+- priority và terminal: Trong khi Angular 1 component vẫn có thể sử dụng, Angular 2 không còn sử dụng nữa
+
+Một component Angular 1 directive chuyển sang Angular 2 có thể giống như:
+```
+export function heroDetailDirective() {
+  return {
+    restrict: 'E',
+    scope: {},
+    bindToController: {
+      hero: '=',
+      deleted: '&'
+    },
+    template: `
+      <h2>{{ctrl.hero.name}} details!</h2>
+      <div><label>id: </label>{{ctrl.hero.id}}</div>
+      <button ng-click="ctrl.onDelete()">Delete</button>
+    `,
+    controller: function() {
+      this.onDelete = () => {
+        this.deleted({hero: this.hero});
+      };
+    },
+    controllerAs: 'ctrl'
+  };
+}
+```
+Component directive trên có thể viết lại sử dụng component API:
+```
+export const heroDetail = {
+  bindings: {
+    hero: '<',
+    deleted: '&'
+  },
+  template: `
+    <h2>{{$ctrl.hero.name}} details!</h2>
+    <div><label>id: </label>{{$ctrl.hero.id}}</div>
+    <button ng-click="$ctrl.onDelete()">Delete</button>
+  `,
+  controller: function() {
+    this.onDelete = () => {
+      this.deleted(this.hero);
+    };
+  }
+};
+```
+Controller lifecycle hook như $onInit(), $onDestroy(), $onChanges() được giới thiệu ở Angular 1.5. Nó có nét tương đồng với Angular 2, do đó việc tổ chức lại sẽ giảm bớt trong quá trình nâng cấp lên Angular 2
+
+
 # 2. Upgrading with The Upgrade Adapter
 
 Module `upgrade` trong Angular 2 là tool rất hữu dụng cho việc nâng cấp mọi thứ nhỏ nhất trong ứng dụng. Với nó, chúng ta có thể kết hợp các Component của Angular 1 và 2 trong cùng một ứng dụng mà vẫn có thể hoạt động trơn tru. Như vậy, chúng ta không cần phải nâng cấp toàn bộ ứng dụng trong một lần, giai đoạn chuyển đổi này, Angular 1 và 2 vẫn chạy cùng nhau dễ dàng.
