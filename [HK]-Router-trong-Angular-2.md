@@ -50,7 +50,7 @@ Ta có thêm một **RouterLinkActive** chỉ thị cho mỗi thẻ neo để th
 
   `selector: 'demo-app',`
 
-  `template: ``
+  `template: `
 
     `<a [routerLink]="['/']">Home</a>`
 
@@ -61,7 +61,7 @@ Ta có thêm một **RouterLinkActive** chỉ thị cho mỗi thẻ neo để th
       `<router-outlet></router-outlet>`
 
     `</div>`
-  ```
+  
 `})`
 
 `export class AppComponent { }`
@@ -70,6 +70,6 @@ Ta có thêm một **RouterLinkActive** chỉ thị cho mỗi thẻ neo để th
 Sau khi kết thúc vòng đời của mỗi điều hướng thành công, router xây dựng một cây **ActivateRoute** các đối tượng, tạo nên tình trạng hiện nay của router. Chúng ta có thể  truy cập **Router State** từ bất cứ vị trí nào của ứng dụng.
 Các **Router State** cung cấp cho ta phương pháp để đi lên và xuống cây ActivateRoute từ bất cứ hướng nào để lấy thông tin ta cần từ routes parent, child.
 
-### Link tham khảo
+Link tham khảo
 https://angular.io/docs/ts/latest/guide/router.html.                             
 https://coryrylan.com/blog/introduction-to-angular-2-routing.
