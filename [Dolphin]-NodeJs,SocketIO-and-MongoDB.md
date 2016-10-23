@@ -1,3 +1,4 @@
+![NodeJS](http://devpro.edu.vn/wp-content/uploads/2015/06/CaiDatNode.jpeg)
 # A.Tổng quan về NodeJS
 ## NodeJS là gì?
 Node.js là một mã nguồn được xây dựng dựa trên nền tảng Javascript V8 Engine. Node.js được phát triển bởi Ryan Dahl vào năm 2009 và phiên bản mới nhất của nó là v0.10.36. Định nghĩa của Node.js như được cung cấp bởi các tài liệu chính thức của nó là như sau:
@@ -95,5 +96,3 @@ Khi có yêu cầu thêm/sửa/xóa bản ghi, để đảm bảo hiệu suất 
 •	Dữ liệu được caching, lấy RAM làm trọng tâm hoạt động vì vậy khi hoạt động yêu cầu một bộ nhớ RAM lớn.
 
 •	Mọi thay đổi về dữ liệu mặc định đều chưa được ghi xuống ổ cứng ngay lập tức vì vậy khả năng bị mất dữ liệu từ nguyên nhân mất điện đột xuất là rất cao.
-
-Nguồn: ![NodeJS](http://devpro.edu.vn/wp-content/uploads/2015/06/CaiDatNode.jpeg)
