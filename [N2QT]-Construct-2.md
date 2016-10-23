@@ -1,7 +1,14 @@
 
 
 ![](http://ercdata.com/images/Construct_2_Banner.jpg) 
- 
+> #NỘI DUNG
+### 1. Tìm hiểu về phần mềm làm game Construct 2
+### 2. Tài liệu tham khảo
+### 3. Hướng dẫn làm game đơn giản bằng Construct 2
+
+
+
+
 # 1. Tìm hiểu về phần mềm làm game Construct2
  
 ## 1.1 Construct2 là gì?
