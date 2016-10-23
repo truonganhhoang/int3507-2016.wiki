@@ -28,13 +28,25 @@ Có 3 dạng DI đó là:
 
 Có thể xem tóm tắt về những ưu và khuyết điểm của DI theo hình dưới đây:
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14409301_1815408115355951_997716605_n.png?oh=043ad6ccbcaab29c280b05753551bc28&oe=57E50106)
+![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14800805_1831565480406881_1564155347_n.jpg?oh=5cecc7f01f63d66c4f1b572dc4466dc3&oe=580FBC44)
 
 ## **Dependency Injection là một pattern**
 
 Xem xét ví dụ dưới đây:
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/Car.png)
+`class Car {`
+
+  `constructor() {`
+
+    `this.engine = new Engine();`
+
+    `this.tires = Tires.getInstance();`
+
+    `this.doors = app.get('doors');`
+
+  `}`
+
+`}`
 
 Tất cả những gì tạo ra class Car đều được khởi tạo ở constructor nên :
 * Khó để thay đổi và phát triển.
@@ -44,15 +56,43 @@ Tất cả những gì tạo ra class Car đều được khởi tạo ở const
 
 Vì vậy, chúng ta cần loại bỏ bớt các phụ thuộc ở bên trên và được kết quả khả quan hơn.
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/Car2.png)
+`class Car {`
+
+  `constructor(engine, tires, doors) {`
+
+    `this.engine = engine;`
+
+    `this.tires = tires;`
+
+    `this.doors = doors;`
+
+  `}`
+
+`}`
 
 Chúng ta đã chuyển các phụ thuộc ở constructor đi và mở rộng các chức năng mới. Và khi cần tạo 1 Car, ta chỉ cần:
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/newCar.png)
+`var car = new Car(`
+
+  `new Engine(),`
+
+  `new Tires(),`
+
+  `new Doors()`
+
+`);`
 
 Các phụ thuộc đã được tách ra trong Class qua đó giả quyết vấn đề về phụ thuộc. Chúng ta cũng có thể dừng các bài kiểm tra thông qua Mock
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/mock.png)
+`var car = new Car(`
+
+  `new MockEngine(),`
+
+  `new MockTires(),`
+
+  `new MockDoors()`
+
+`);`
 
 Đây chính là DI và là constructor injection - một trong 3 loại của DI
 
@@ -60,11 +100,25 @@ Các phụ thuộc đã được tách ra trong Class qua đó giả quyết v�
 
 Như chúng ta đều biết, Angular 1 nó là hệ thống DI riêng mà cho phép chúng ta để chú thích các dịch vụ và các thành phần khác để cho các DI, những gì phụ thuộc cần phải được khởi tạo. Ví dụ, các mã sau đây cho thấy làm thế nào chúng ta có thể chú thích lớp Car ở Angular 1 
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/fww.png)
+`class Car {`
+
+  `...`
+
+`}`
+
+`Car.$inject = ['Engine', 'Tires', 'Doors'];`
 
 Ta sẽ sử dụng chúng khi cần:
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/fww2.png)
+`var app = angular.module('myApp', []);`
+
+`app.service('Car', Car);`
+
+`app.service('OtherService', function (Car) { `
+
+  `// instance of Car available`
+
+`});`
 
 DI hiện vẫn có vấn đề mặc dù:
 
@@ -86,7 +140,27 @@ Trong Angular 2 DI gồm 3 thành phần cơ bản đó là:
 
 ### Ví dụ về Dependency Injection trong Angular 2
 
-![](https://scontent-hkg3-1.xx.fbcdn.net/v/t34.0-12/14442674_1815399075356855_365646013_n.png?oh=a9b72f833f27ab627ab6ca4c895e96fe&oe=57EA1F60)
+`class Engine {...}`
+
+`class Transmission {...}`
+
+`@Injectable ()`
+
+`class Car {`
+
+    `engine;`
+
+    `trasmission;`
+    
+    `constructor (engine Engine, transmission Transmission) {`
+
+        `this.engine = engine;`
+
+        `this.transmission = transmission;`
+
+    `}`
+
+`}`
 
 Angular 1 sử dụng một số API để hỗ trợ dependences injection, hẳn chúng ta còn nhớ những khái niệm dễ gây nhầm lẫn như factory, services, provider, hay constant và value. Một số đối tượng phải injector theo position(ví dụ element), số khác lại dùng name (registrationService). Một số dependences được config bằng required, số khác lại dùng parameter name.
 
@@ -96,11 +170,23 @@ Chính vì vậy mà phiên bản Angular 2 đã được cải tiến và chỉ
 
 Dependencies tạm thời Nếu chúng ta cần một Dependencies tạm thời, một cái gì đó mà chúng ta muốn có một trường hợp mới mỗi khi chúng ta yêu cầu cho một sự phụ thuộc, chúng ta có hai lựa chọn: Factories có thể quay trở lại trường hợp của các lớp. 
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/DIcon.png)
+`provide(Engine, {useFactory: () => {`
+
+    `return () => {`
+
+        `return new Engine () ;`
+
+    `}`
+
+`}})`
 
 Chúng ta có thể tạo Child Injectors dùng Injector.resolveAndCreateChild().Một Child Injectors giới thiệu các ràng buộc riêng của mình và một thể hiện của một đối tượng sẽ khác nhau từ dụ các Parent Injectors.
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/Child%20Injection.png)
+`var injector = ReflectiveInjector.resolveAndCreate([Engine]);`
+
+`var childInjector = injector.resolveAndCreateChild([Engine]);`
+
+`injector.get(Engine) !== childInjector.get(Engine);`
 
 Nó chỉ ra rằng một Child Injectors sẽ tìm kiếm một mã thông báo ràng buộc vào nó là Parent Injectors nếu không có tính ràng buộc đối với các token cung cấp đăng ký trên child injector .
 
@@ -112,27 +198,83 @@ Khi Child Injection dưới cùng khi được gọi sẽ sử dụng Engine c�
 
 Như các phần trước chúng ta có một Class đơn giản như sau : 
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/DI%20A2.png)
+`@Component({`
+
+  `selector: 'app',`
+
+  `template: '<h1>Hello !</h1>'`
+
+`})`
+
+`class App {`
+
+  `name = 'World';`
+
+`}`
 
 Và có 1 service:
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/service.png)
+`class NameService {`
+
+  `name = 'Pascal';;`
+
+  `getName() {`
+
+    `return this.name;`
+
+  `}`
+
+`}`
 
 Muốn sử dụng được service cần thêm vào boostrap như sau:
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/b%C3%B4t.png)
+`bootstrap(App, [NameService]);`
 
 Sau đó gọi Service qua Contructor Injection.
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/booooo.png)
+`class App {`
+
+  `constructor(@Inject(NameService) NameService) {`
+
+    `this.name = NameService.getName();`
+
+  `}`
+
+`}`
 
 Hoặc có thể theo cấu trúc của TypeScript:
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/type.png)
+`class App {`
+
+  `constructor(NameService: NameService) {`
+
+    `this.name = NameService.getName();`
+
+  `}`
+
+`}`
 
 Hoặc là qua Provider:
 
-![](https://truonganhhoang.gitbooks.io/mot-so-van-de-hien-dai-2015/content/end.png)
+`@Component({`
+
+    `selector: 'app',`
+
+    `providers: [NameService],`
+
+`})`
+
+`@View({`
+
+    `template: '<h1>Hello!</h1>'`
+
+`})`
+
+`class App {`
+
+    `...`
+
+`}`
 
 
 ***
