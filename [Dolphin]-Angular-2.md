@@ -123,4 +123,5 @@ Một số ứng dụng của Angular 2 component cho các loại câu hỏi tr�
 ·       Phát triển website ngân hàng đề thi trắc nghiệm đại học các môn toán,lý,hóa,sinh,anh,v..v.
 ·       Phát triển website các dạng đề trắc nghiệm khi thi lấy bằng Tiếng Anh Ielts, Toiec, Thi đánh giá năng lực Vstep (ĐHNN), v..v.
 ·       Phát triển website ngân hàng đề thi trắc nghiệm lấy bằng lái xe máy,ôtô:  A1,A2,B1,B2,C1, cùng những đề thi trắc nghiệm an toàn giao thông đường bộ,đường biển,đường hàng không .
+
 # Slide online của nhóm tại [đây](https://sway.com/mlJJz860JoOlOFDJ)
