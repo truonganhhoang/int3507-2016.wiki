@@ -112,3 +112,5 @@ Nói chung thì phần mềm tạo game HTML5 Construct 2 chưa thể giúp bạ
 #2. Các tài liệu tham khảo về Construct2
 * Download: https://www.scirra.com/construct2/releases/r233
 * Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
+
+#3. Hướng dẫn làm một game đơn giản bằng Construct 2
