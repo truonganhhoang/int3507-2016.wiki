@@ -18,7 +18,7 @@
 ![webpack](https://webpack.github.io/assets/what-is-webpack.png)
 - Webpack là một bộ công cụ đóng gói module mạnh mẽ (module bundler).
  _(Một gói (bundler)  là một tệp tin JavaScript kết hợp từ nhiều thành phần (javascript, css, html...) có liên quan tới nhau, được đưa tới client trong một response từ một request tới server.)_
-- Webpack thông qua mã nguồn của ứng dụng, tìm những câu lệnh import, xây dựng một biểu đồ phụ thuộc và tạo ra một (hoặc nhiều) gói.
+- Webpack thông qua mã nguồn của ứng dụng, tìm những câu lệnh import, xây dựng một biểu đồ phụ thuộc và tạo ra một (hoặc nhiều) gói. Với plugin "loadeds" Webpack có thể tiền xử lý và tối giản hóa các tệp tin non-JavaScript (không phải tệp tin JavaScript) như các tệp tin TypeScript, SASS và LESS.
 
 <a name="inout"/>
 ## Entries và Outputs
@@ -51,7 +51,7 @@ Tệp tin đóng gói app.js là một tệp tin JavaScript chứa mã nguồn �
 
 <a name="multi"/>
 ## MULTIPLE BUNDLES
-Đôi khi chúng ta không muốn đóng gói cả một ứng dụng. Chúng ta có thể đóng gói mã nguồn với các module hoạt động tương đối ổn định. Ta thay đổi cấu hình với 2 entry app.ts và vendor.ts: <br>
+Đôi khi chúng ta không muốn đóng gói cả một ứng dụng lớn. Chúng ta có thể phân chia mã nguồn cùng với các module thư viện hoạt động tương đối ổn định. Ta thay đổi cấu hình với 2 entry app.ts và vendor.ts: <br>
 **webpack.config.js (two entries)**
 ```
 entry: {
@@ -64,12 +64,27 @@ output: {
 }
 ```
  
-Webpack cấu trúc hai biểu đồ phụ thuộc riêng biệt và tạo ra hai file đóng gói app.js chỉ chứa mã nguồn và vendor.js với tất cả các module phụ thuộc.
+Webpack cấu trúc hai biểu đồ phụ thuộc riêng biệt và tạo ra hai file đóng gói app.js chỉ chứa mã nguồn và vendor.js với tất cả các module phụ thuộc (thư viện).
 
 ![multi bundler](http://survivejs.com/webpack/images/bundle_01.png)
 
-Phần [name] trong file ouput là một Webpack Placeholder có thể thay thế cho tên entry: lần lượt là app và vendor. 
- 
+Phần [name] trong file ouput là một Webpack Placeholder có thể thay thế cho tên entry: lần lượt là app và vendor. Ta cần cài plugin để phần đặt tên file này hoạt động (sẽ giới thiệu trong phần sau).<br>
+**src/vendor.ts**
+ ```
+ // Angular
+import '@angular/platform-browser';
+import '@angular/platform-browser-dynamic';
+import '@angular/core';
+import '@angular/common';
+import '@angular/http';
+import '@angular/router';
+
+// RxJS
+import 'rxjs';
+
+// Other vendors for example jQuery, Lodash or Bootstrap
+// You can import js, ts, css, sass, ...
+ ```
 <a name="loaders"/>
 ## Loaders
 - Webpack có thể đóng gói bất cứ kiểu file nào: JavaScript, TypeScript, CSS, SASS, LESS, images, html, fonts
@@ -87,7 +102,7 @@ loaders: [
   }
 ]
 ```
-Do Webpack gặp câu lệnh import như sau …
+Khi Webpack gặp câu lệnh import như sau …
 ```
 import { AppComponent } from './app.component.ts';
 import 'uiframework/dist/uiframework.css';
@@ -98,8 +113,12 @@ import 'uiframework/dist/uiframework.css';
 
 <a name="plugins"/>
 ## Plugins
-Webpack có pipeline tích hợp với các giai đoạn được định nghĩa rõ ràng. Ta có thể bắt gặp pipeline với plugin như uglify (tối giản hóa tệp tin, loại bỏ dấu cách,các kí tự thừa..)
-
+Webpack có pipeline (bộ lọc) tích hợp sẵn với các giai đoạn được định nghĩa rõ ràng. Ta có thể bắt gặp pipeline với plugin như uglify (tối giản hóa tệp tin, loại bỏ dấu cách, các kí tự thừa..)
+  ```
+  plugins: [
+  new webpack.optimize.UglifyJsPlugin()
+]
+  ```
 <a name="config"/>
 # Cấu hình Webpack
 Xem tại [https://angular.io/docs/ts/latest/guide/webpack.html#!#configure-webpack](https://angular.io/docs/ts/latest/guide/webpack.html#!#configure-webpack)
@@ -111,11 +130,60 @@ Webpack là một công cụ NodeJS-based do đó cấu hình của nó là mộ
 File cấu hình xuất ra một vài đối tượng, bắt đầu từ những entry<br>
 **config/webpack.common.js**
 ```
-entry: {
-  'polyfills': './src/polyfills.ts',
-  'vendor': './src/vendor.ts',
-  'app': './src/main.ts'
-},
+var webpack = require('webpack');
+var HtmlWebpackPlugin = require('html-webpack-plugin');
+var ExtractTextPlugin = require('extract-text-webpack-plugin');
+var helpers = require('./helpers');
+
+module.exports = {
+  entry: {
+    'polyfills': './src/polyfills.ts',
+    'vendor': './src/vendor.ts',
+    'app': './src/main.ts'
+  },
+
+  resolve: {
+    extensions: ['', '.js', '.ts']
+  },
+
+  module: {
+    loaders: [
+      {
+        test: /\.ts$/,
+        loaders: ['awesome-typescript-loader', 'angular2-template-loader']
+      },
+      {
+        test: /\.html$/,
+        loader: 'html'
+      },
+      {
+        test: /\.(png|jpe?g|gif|svg|woff|woff2|ttf|eot|ico)$/,
+        loader: 'file?name=assets/[name].[hash].[ext]'
+      },
+      {
+        test: /\.css$/,
+        exclude: helpers.root('src', 'app'),
+        loader: ExtractTextPlugin.extract('style', 'css?sourceMap')
+      },
+      {
+        test: /\.css$/,
+        include: helpers.root('src', 'app'),
+        loader: 'raw'
+      }
+    ]
+  },
+
+  plugins: [
+    new webpack.optimize.CommonsChunkPlugin({
+      name: ['app', 'vendor', 'polyfills']
+    }),
+
+    new HtmlWebpackPlugin({
+      template: 'src/index.html'
+    })
+  ]
+};
+
 ```
 Ta chia ứng dụng  hành 3 gói:
 - Polyfill: Đây là thuật ngữ dùng để chỉ các đoạn code được dùng để cung cấp một chức năng (hoặc công nghệ) của các trình duyệt hiện đại cho các trình duyệt cũ. Thông qua đó, các trang web sử dụng các công nghệ mới (như HTML5) có thể chạy ổn định trên các trình duyệt cũ chưa hỗ trợ.
@@ -183,7 +251,11 @@ plugins: [
   })
 ]
 ```
-
+### COMMONSCHUNKPLUGIN
+Plugin này giúp đóng gói app.js chỉ chứa mã nguồn ứng dụng và vendor.js chỉ chứa phần thư viện.
+Phần mã nguồn ứng dụng imports mã nguồn thư viện. Webpack không đủ thông minh để phân loại chúng nên ta cần sử dụng plugin này.
+### HTMLWEBPACKPLUGIN
+Wepack tạo ra rất nhiều tệp tin js và css. Ta có thể tự thêm vào tệp tin index.html thủ công. Nhưng điều này gây ra nhiều phiền toái và có thể có lỗi. Webpack tự động thêm vào thẻ script và link thông qua plugin HtmlWebpackPlugin.
 ## Cấu hình hệ môi trường đặc thù
 Tệp tin cấu hình wepack.commom.js đã thưc hiện hầu hết công việc. Ta tạo ra một tệp tin cấu hình riêng biệt dựa trên webpack.common bằng cách gọi đến các môi trường cụ thể
 
