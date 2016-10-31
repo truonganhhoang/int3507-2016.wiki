@@ -114,3 +114,4 @@ Nói chung thì phần mềm tạo game HTML5 Construct 2 chưa thể giúp bạ
 * Hướng dẫn sử dụng: https://www.scirra.com/manual/1/construct-2
 
 #3. Hướng dẫn làm một game đơn giản bằng Construct 2
+* Link tutorial : https://www.youtube.com/watch?v=Pr3Ri6qnRC8
