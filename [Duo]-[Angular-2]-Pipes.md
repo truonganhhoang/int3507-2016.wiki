@@ -1,5 +1,3 @@
-_Bài viết này chưa hoàn chỉnh._
-
 _Pipes thay đổi giá trị hiển thị trong một template._
 
 Mọi ứng dụng bắt đầu với các nhiệm vụ có vẻ đơn giản: lấy dữ liệu, biến đổi chúng, hiển thị tới người dùng.
@@ -167,23 +165,3 @@ _Nếu ta **thay đổi** mảng, pipe không thực hiện và cập nhật hi�
 ![](https://angular.io/resources/images/devguide/pipes/flying-heroes-anim.gif)
 
 Thông thường ta không biết khi nào dữ liệu thay đổi, nhất là khi ứng dụng thay đổi dữ liệu theo nhiều cách. Hơn nữa, không nên phá vỡ thiết kế của cả một component để hỗ trợ pipe. Ta làm mọi cách để giữ cho component class độc lập với HTML.
-
-Lúc này ta nên xem xét kiểu pipe khác để lọc flying hero, _impure pipe_.
-
-## Pure and Impure Pipes
-Có hai loại pipe: **pure** và **impure**. Pipe mặc định là pure. Ta xác định một pipe là impure bằng việc cài pure flag là false.
-
-    @Pipe({
-      name: 'flyingHeroesImpure',
-      pure: false
-    })
-
-Nhưng trước hết hãy tìm hiểu sự khác biệt giữa _pure_ và _impure_.
-
-### Pure pipes
-### Impure pipes
-### An impure _FlyingHeroesPipe_
-### An impure _AsyncPipe_
-### An impure caching pipe
-### _JsonPipe_
-### Pure pipes and pure functions
