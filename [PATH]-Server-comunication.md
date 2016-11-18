@@ -5,6 +5,7 @@ RX (Reactive Extensions) là một project C# do microsoft phát triển còn Rx
 * Thư viện RxJS rất rộng, nó bao gồm nhiều thư viện con khác. Nói đến đây chúng ta có thể hình dung về vấn đề dung lượng khi mà chúng ta build một ứng dụng và deploy nó vào thiết bị di động. Do vậy chúng ta chỉ nên add một vài thư viện mà chúng ta thực sự cảm thất cần thiết.
 * Theo đó, angular cung cấp các version nhỏ hơn của Observable trong rxjs/Observable module.
 * Cú pháp để import các thư viện nhỏ đó vào được đặt trong file app/rxjs-operators.ts.  
+
 ![1](https://github.com/truonganhhoang/int3507-2016/blob/master/PATH/images/Server%20comunication/1.png)  
 Và sau đó chúng ta import rxjs/operators vào app.component.ts.  
 ![2](https://github.com/truonganhhoang/int3507-2016/blob/master/PATH/images/Server%20comunication/2.png)  
@@ -35,6 +36,7 @@ Nó sẽ gọi lên server và trả về heroes (là đối tượng).
 # Xem demo phần này mô tả cách server giao tiếp  
 ![7](https://github.com/truonganhhoang/int3507-2016/blob/master/PATH/images/Server%20comunication/7.png)  
 * Providing Http Services  
+
 Chúng ta sử dụng Angular Http client để giao tiếp với server sử dụng giao thức Http request/response. Http client là một trong những dịch vụ trong  Angular HTTP library.  
 SystemJ biết làm thế nào để load dịch vụ từ Angular HTTP library khi chúng ta import từ @angular/http vì chúng ta đã đăng kí module đó trong file system.config  
 Trước khi sử dụng Http client chúng ta sẽ đăng kí ở service provider với Dependency Injection system  
