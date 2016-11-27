@@ -24,11 +24,6 @@ Chatbot có thể được tích hợp vào các channel như Skype, Slack, Face
 
 ![Bot Directory](https://docs.botframework.com/en-us/images/faq-overview/bot_directory_july.png)
 
-## Why should i write a bot?
-> Conversational User Interface(CUI) -Giao diện người dùng bằng hội thoại đã xuất hiện.  
-CUI hiện nay cho phép làm mọi thứ từ gọi taxi, thanh toán hóa đơn tiền điện hay gửi tiền cho một người bạn. Cortana, Siri, Google Now đã chứng minh giá trị cho hàng triệu người mỗi ngày, đặc biệt là trên các thiết bị di động, nơi CUI có thể tốt hơn GUI hoặc bổ sung cho nó.  
-Bot đang nhanh chóng trở thành một phần không thể tách rời của trải nghiệm kỹ thuật số của mỗi người. Chúng tồn tại như một cách để người dùng tương tác với một dịch vụ hay ứng dụng như là một trang web hay một trải nghiệm di động.
-
 ## Who are the target users for the Bot Framework? How will they benefit?
 > Bot Framework là mục tiêu của những người phát triển muốn tạo ra một dịch vụ với giao diện bot tuyệt vời.  
 Là một người tham gia vào Bot Framework, bạn có thể tận dụng:
@@ -65,19 +60,27 @@ Là một người tham gia vào Bot Framework, bạn có thể tận dụng:
   Khởi động Bot Framework Emulator lên
   ![](https://github.com/Microsoft/BotFramework-Emulator/wiki/content/Connect_Localhost_Credentials.png)
 
+## Xem hướng dẫn tạo bot đơn giản qua video:
+[![](http://i3.ytimg.com/vi/spj9YOsKKXc/maxresdefault.jpg)](https://www.youtube.com/watch?v=spj9YOsKKXc)
 ## Reuse our project
 ### Requirement
 * Bạn cần có tài khoản Microsoft, sử dụng nó để đang nhập vào Bot Framework và [Microsoft Azure](https://portal.azure.com)
-* Cài đặt Visual Studio như đã hướng dẫn ở trên.
+* Cài đặt Visual Studio 2015.
 * Cài đặt Emulator và Skype để test bot.
-* Cài đặt Sql Server của Microsoft
+* Cài đặt Sql Server của Microsoft. Xem hướng dẫn cài tại [đây](https://opalisman.wordpress.com/2015/12/16/mssql-cai-dat-mssql-server-2016/).
 
 ### Source code overview
 * Mở file 'FAQ Bot.sln', chương trình Visual Studio khởi động và chạy FAQ Bot project.
-* Phần xử lý của bot tập trung chủ yếu ở file FaqDialog.cs
+* Phần xử lý của bot tập trung chủ yếu ở file FaqDialog.cs. 
+
+> Hàm **StartAsync** được gọi đầu tiên khi người dùng lần đầu trò chuyện với bot, sau đó được chuyển tới hàm **MessageReceivedAsync** qua lệnh **context.Wait(this.MessageReceivedAsync)**. Hàm này đóng vai trò xử lý của bot, được chia ra các trường hợp bằng if else. </br>
+Khi người dùng gõ "faq" thì bot trả lại danh sách các danh mục thông qua việc kết nối với database và câu lệnh sql, list danh mục được hiển thị theo kiểu carousel (list theo chiều ngang) - do tổng số danh mục là 15 nên để theo kiểu này sẽ hợp lý hơn, do max 1 list carousel là 10 nên được tách làm 2, danh mục thì được hiển thị bằng [HeroCard](https://docs.botframework.com/en-us/csharp/builder/sdkreference/attachments.html). </br>
+Sau khi chọn danh mục, bot nhận tên danh mục rồi trả lại các câu hỏi của danh mục đó cũng thông qua database như khi lấy danh sách danh mục. Sau khi chọn câu hỏi, bot trả về câu trả lời kèm theo link, đối với các câu hỏi có các câu hỏi nhỏ hơn, bot liệt kê các câu hỏi nhỏ ra cho người dùng, còn đối với các câu hỏi không nằm trong database sẽ được tìm kiếm trên google sử dụng google custum search api. </br>
+Các câu lệnh if else còn lại xử lý khi người dùng cần hỗ trợ, hay cảm ơn, hoặc cần trò chuyện với con người.
+
 * Bot Configure: 
 File Web.config chứa các thành phần cần config của bot. </br>
-Quan trọng ở phần <appSettings>, bạn cần điền BotId, MicrosoftAppId, MicrosoftAppPassword. Giá trị của chúng mặc định là null, sau khi bạn register bot của bạn lên Bot Directory, các giá trị đó sẽ được cấp cho bạn.
+Quan trọng ở phần **appSettings**, bạn cần điền BotId, MicrosoftAppId, MicrosoftAppPassword. Giá trị của chúng mặc định là null, sau khi bạn register bot của bạn lên Bot Directory, các giá trị đó sẽ được cấp cho bạn.
 * Sql Database: 
 được lưu trên Azure, bạn có thể làm việc với nó thông qua Visual Studio hoặc Microsoft Sql Server Management Studio (đăng nhập với tài khoản bạn dùng với Azure).
 Database diagram gồm 2 table:
@@ -103,7 +106,7 @@ Table: help
 
 Xem hướng dẫn add database vào bot tại [đây](http://aihelpwebsite.com/Blog/EntryId/13/Implementing-A-SQL-Server-Database-With-The-Microsoft-Bot-Framework).
 
-* Google Search: sử dụng Google Custom Search API. Xem thêm tại [đây](http://hintdesk.com/c-how-to-use-google-custom-search-api/)
+* Google Search: sử dụng Google Custom Search API. Xem thêm tại [đây](http://hintdesk.com/c-how-to-use-google-custom-search-api/). Api được config để chỉ tìm kiếm kết quả trên trang [support của MS](https://support.microsoft.com/en-us). Kết quả tìm kiếm được hiển thị bằng HeroCard theo carousel, các thông tin được lấy về gồm Title, DisplayLink, Snippet, Link.
 
 **Tìm hiểu kỹ hơn về Bot Framework tại [đây](http://docs.botframework.com/).**  
 **Xem slide online tại [đây](https://sway.com/6ApyolUYm4tv76HA).**
