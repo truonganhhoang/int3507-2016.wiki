@@ -26,7 +26,7 @@ Bản beta của Angular 2 được đưa ra vào  tháng 3 năm 2014. Và chỉ
 * Angular 2 hỗ trợ mạnh mẽ cho việc xây dựng các ứng dụng mobile.
 * Cấu trúc code đơn giản hơn Angularjs 1.
 
-##Ưu điểm
+## Ưu điểm
 * Nếu một ứng dụng cần tải một lượng lớn dữ liệu, thì Angular 2 vẫn giữ đầy đủ UI responsive.
 * Angular 2 sử dụng server side rendering giúp tăng tốc độ view trên mobile
 * Làm việc tốt với ECMAScript và những ngôn ngữ có thể compile sang JavaScript.
